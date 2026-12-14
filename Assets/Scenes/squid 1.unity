@@ -1219,12 +1219,10 @@ MonoBehaviour:
         _actionList:
           _list:
           - rid: 5317367204395090780
-          - rid: 5317367205672779828
           Expanded: 1
           _editorOnlyList:
             _items:
             - rid: 5317367204395090781
-            - rid: 5317367205672779829
             _locked: 0
         _transitions:
         - _name: FINISHED
@@ -1489,30 +1487,6 @@ MonoBehaviour:
         _action:
           rid: 5317367204395090780
         _fullTypeName: HutongGames.PlayMaker.Actions.Rigidbody2DAddForce
-    - rid: 5317367205672779828
-      type: {class: InputGetAxis, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
-      data:
-        IsEnabled: 1
-        UpdateMode: 3
-        _expanded: 1
-        _customName: 
-        ShowDebugInfo: 0
-        _axisName:
-          _variable:
-            rid: -2
-          _isWriteOnly: 0
-          _value: Vertical
-          _isConstant: 1
-        _result:
-          _variable:
-            rid: -2
-          _isWriteOnly: 1
-    - rid: 5317367205672779829
-      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
-      data:
-        _action:
-          rid: 5317367205672779828
-        _fullTypeName: HutongGames.PlayMaker.Actions.InputGetAxis
 --- !u!58 &193500795
 CircleCollider2D:
   m_ObjectHideFlags: 0
