@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 119efd75eafa4c119567ac2e631628a1
+timeCreated: 1769021739
+AssetOrigin:
+  serializedVersion: 1
+  productId: 391026
+  packageName: PlayMaker 2
+  packageVersion: 2.0.2
+  assetPath: Packages/com.hutonggames.playmaker/Install/Installer/UnityVersionCheck.cs
+  uploadId: 1078934

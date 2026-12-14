@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: b721f474f21f1944f93bfff2eb18f15c
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 13804, guid: 0000000000000000e000000000000000, type: 0}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 391026
+  packageName: PlayMaker 2
+  packageVersion: 2.0.2
+  assetPath: Packages/com.hutonggames.playmaker/Install/InstallWindow/InstallWindow.uxml
+  uploadId: 1078934
