@@ -420,7 +420,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 1.2
   m_AngularDamping: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 0.5
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -481,13 +481,11 @@ MonoBehaviour:
       - rid: 780738245783454170
       _locked: 1
   _outputVariables:
-    _outputs:
-    - rid: 780738245783454138
+    _outputs: []
     Expanded: 0
     Locked: 0
     _editorOnlyList:
-      _items:
-      - rid: 780738245783454139
+      _items: []
       _locked: 1
   _disableLogging: 0
   _disableVariableDiffs: 0
@@ -566,8 +564,7 @@ MonoBehaviour:
           _owner: {fileID: 193500792}
           Expanded: 0
           _editorOnlyList:
-            _items:
-            - rid: 780738245783454140
+            _items: []
             _locked: 0
         _outEvents:
           _owner: {fileID: 193500792}
@@ -737,31 +734,6 @@ MonoBehaviour:
         _action:
           rid: 780738245783454109
         _fullTypeName: HutongGames.PlayMaker.Actions.Rigidbody2DAddForce__XY
-    - rid: 780738245783454138
-      type: {class: FloatOutput, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
-      data:
-        _variable:
-          rid: 780738245783454063
-        _variableGuid:
-          _value0: 13412507435398034106
-          _value1: 17772181151325155824
-        _variableName: playerSpeed
-        _managedReferenceId: 780738245783454063
-        _targetOwner: {fileID: 193500792}
-        _output:
-          _variable:
-            rid: -2
-          _isWriteOnly: 1
-    - rid: 780738245783454139
-      type: {class: VariableOutputItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
-      data:
-        _variableOutput:
-          rid: 780738245783454138
-    - rid: 780738245783454140
-      type: {class: VariableItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
-      data:
-        _variable:
-          rid: 780738245783454063
     - rid: 780738245783454141
       type: {class: FloatVariable, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
       data:
@@ -817,7 +789,7 @@ MonoBehaviour:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: 1.5
+          _value: 5
           _isConstant: 1
     - rid: 780738245783454170
       type: {class: VariableOverrideItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}

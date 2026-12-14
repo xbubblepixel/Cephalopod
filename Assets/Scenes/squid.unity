@@ -648,6 +648,7 @@ MonoBehaviour:
           - rid: 780738245783454157
           - rid: 780738245783454245
           - rid: 780738245783454109
+          - rid: 3584454419142148118
           Expanded: 1
           _editorOnlyList:
             _items:
@@ -656,6 +657,7 @@ MonoBehaviour:
             - rid: 780738245783454158
             - rid: 780738245783454246
             - rid: 780738245783454110
+            - rid: 3584454419142148119
             _locked: 0
         _transitions: []
         _isEndState: 0
@@ -894,6 +896,61 @@ MonoBehaviour:
         _action:
           rid: 780738245783454245
         _fullTypeName: HutongGames.PlayMaker.Actions.FloatMultiply
+    - rid: 3584454419142148118
+      type: {class: Rigidbody2DLookAtMouse, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 0
+        UpdateMode: 5
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        _rigidbody2D:
+          _variable:
+            rid: 780738245783453739
+          _isWriteOnly: 0
+          _value: {fileID: 0}
+          _isConstant: 0
+        _camera:
+          _variable:
+            rid: 3584454419142148120
+          _isWriteOnly: 0
+          _value: {fileID: 0}
+          _isConstant: 0
+        _facingAxis:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 0
+          _isConstant: 1
+        _smoothTime:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 0
+          _isConstant: 1
+        _maxSpeed:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 0
+          _isConstant: 1
+    - rid: 3584454419142148119
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 3584454419142148118
+        _fullTypeName: HutongGames.PlayMaker.Actions.Rigidbody2DLookAtMouse
+    - rid: 3584454419142148120
+      type: {class: MainCameraValue, ns: HutongGames.PlayMaker, asm: HutongGames.PlayMaker}
+      data:
+        _guid:
+          _value0: 2147097516651439413
+          _value1: 17759993509397591144
+        _debug: 0
+        _saveMode: 0
+        _description: 
+        _name: 
+        _value: {fileID: 0}
     - rid: 5906249139497992410
       type: {class: Vector2Variable, ns: HutongGames.PlayMaker, asm: HutongGames.PlayMaker}
       data:
