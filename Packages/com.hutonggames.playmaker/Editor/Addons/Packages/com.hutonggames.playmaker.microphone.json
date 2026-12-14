@@ -1,0 +1,58 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.microphone",
+    "_displayName": "Microphone",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Microphone"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to control a microphone.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Microphone.html",
+    "_icon": "Audio/Microphone",
+    "_tags": [
+        "Actions",
+        "Audio"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Microphone/MicrophoneEnd.cs",
+            "_guid": "26ebe17c8d873f14baa95b139bb09081",
+            "_checkSum": "1fbec225f36406ffd5196a3da63c30b9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Microphone/MicrophoneGetDevices.cs",
+            "_guid": "526cf05ec18182d4698952fd929b6273",
+            "_checkSum": "1433400d5206458b091fbf464012b43a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Microphone/MicrophoneGetPosition.cs",
+            "_guid": "c3d3f54dad3935f48bd013932bb22309",
+            "_checkSum": "da4d6e2b0439435cc28300df8c7cd5ae"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Microphone/MicrophoneIsRecording.cs",
+            "_guid": "854e4630f0ff5c846a3e87b82b481cc0",
+            "_checkSum": "b852b94416eaa641f7b339b759dde36d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Microphone/MicrophoneStart.cs",
+            "_guid": "9b4bea42ef52f2240a4214e1674f870e",
+            "_checkSum": "358e35ebe95a2da7a9f02642736d67e5"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361723740455
+}

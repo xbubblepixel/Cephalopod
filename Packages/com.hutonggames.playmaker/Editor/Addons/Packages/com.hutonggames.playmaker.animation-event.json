@@ -1,0 +1,113 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.animation-event",
+    "_displayName": "Animation Event",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to change animation event settings at runtime.",
+    "_description": "In most cases animation events are setup at edit time. These actions allow you to get or set animation event properties at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AnimationEvent.html",
+    "_icon": "Animation/AnimationEvent",
+    "_tags": [
+        "Actions",
+        "Animation"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventGetFloatParameter.cs",
+            "_guid": "6cb9f7ae5c45d3d4ab2ab9dc7537fc13",
+            "_checkSum": "d6122d7d5624b329579892bb1833e121"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventGetFunctionName.cs",
+            "_guid": "1c00b16da37485d438013d1b668422bb",
+            "_checkSum": "1e414d740deff131c2b699879a515aa6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventGetIntParameter.cs",
+            "_guid": "be1a62bb5ea79894d923d029a30bc1aa",
+            "_checkSum": "7b10769317963a61d83c5f9f751c728e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventGetIsFiredByAnimator.cs",
+            "_guid": "faa551b77b111dc4e8331c45810a9f72",
+            "_checkSum": "6b8a950ca20691d5f4f78a3fd8ff7597"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventGetIsFiredByLegacy.cs",
+            "_guid": "d7cda89c19d613742af2305b29cd0e36",
+            "_checkSum": "d4d0fda90656c9941f66774ca8f62df1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventGetMessageOptions.cs",
+            "_guid": "dd05762e69840a944806abc96cf98cc4",
+            "_checkSum": "871b1d105c632c4a3d7fce2effd9bd94"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventGetObjectReferenceParameter.cs",
+            "_guid": "d977bd98929aa9c4290b6d4af801f3df",
+            "_checkSum": "c8c87ef8874db4450cdf7640b5f1c47d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventGetStringParameter.cs",
+            "_guid": "0cea950c39ce4bb4098cc4e1a01e32b3",
+            "_checkSum": "20c30b5a506b833ddb62aeb3394c1364"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventGetTime.cs",
+            "_guid": "0856d6f5a2c2ed6448de40bd6b7626d0",
+            "_checkSum": "3694c2712309c9b383b24dc4fda7641c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventSetFloatParameter.cs",
+            "_guid": "6edfd2ae4a39de646a7f163bfb05eb79",
+            "_checkSum": "188c12488ef4b11965f55981181cdc65"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventSetFunctionName.cs",
+            "_guid": "8563f09c3ecc3be4680a7fcca372ff16",
+            "_checkSum": "39a4c45cd5a8de0a19d8fe6e108f4f56"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventSetIntParameter.cs",
+            "_guid": "03bc05025ccbc274eb9209a68ffbe4f9",
+            "_checkSum": "42051b630fd78a577095d504c3ef0098"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventSetMessageOptions.cs",
+            "_guid": "565791ddb87f2ff4aafa521560f9038b",
+            "_checkSum": "19ee426a7e710f4d4b16bb07a11e3bca"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventSetObjectReferenceParameter.cs",
+            "_guid": "e075a9db97ede804cadc5cbf5971ad36",
+            "_checkSum": "0938e6465043444edd9ad808ea0b9dc2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventSetStringParameter.cs",
+            "_guid": "b645291e71c239f429fef2747ff40a06",
+            "_checkSum": "75df4e7b0806e2b90c6ada4bcca10519"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationEvent/AnimationEventSetTime.cs",
+            "_guid": "6268ca0feb5b2a0498396f67eaa6d278",
+            "_checkSum": "cc7780528977ac9efd2964f9f7c04a99"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361677929169
+}

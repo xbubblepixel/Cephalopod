@@ -1,0 +1,49 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.proximity-sensor",
+    "_displayName": "ProximitySensor",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/ProximitySensor"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Input System ProximitySensor actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.ProximitySensor.html",
+    "_icon": "InputSystem/ProximitySensor",
+    "_tags": [
+        "Actions",
+        "InputSystem",
+        "Mobile"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/ProximitySensor/Actions/ProximitySensorGetDistance.cs",
+            "_guid": "9dbe044695d54e529716b76ed3c1c194",
+            "_checkSum": "dbf53c6a62fd504347998ec12b843654"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/ProximitySensor/Constants/ProximitySensorCurrentValue.cs",
+            "_guid": "4f486472042145d59f9bd703fe8b73be",
+            "_checkSum": "b854532a2c62807b9bd890e607eebbf8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/ProximitySensor/Variables/ProximitySensor.cs",
+            "_guid": "88766a1d731f4ceca253077befd7e00a",
+            "_checkSum": "244c125a4aa6b947d6908e58ffdf7e50"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361434682479
+}

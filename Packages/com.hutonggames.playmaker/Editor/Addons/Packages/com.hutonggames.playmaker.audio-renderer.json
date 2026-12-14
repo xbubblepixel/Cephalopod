@@ -1,0 +1,48 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.audio-renderer",
+    "_displayName": "Audio Renderer",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioRenderer"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Allow recording the main output of the game or specific groups in the AudioMixer.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AudioRenderer.html",
+    "_icon": "Audio/AudioRenderer",
+    "_tags": [
+        "Actions",
+        "Audio"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioRenderer/AudioRendererGetSampleCountForCaptureFrame.cs",
+            "_guid": "0e4914570dd464542ad28c14de1169aa",
+            "_checkSum": "4f82a7c98f916fd4f5876262d63147a0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioRenderer/AudioRendererStart.cs",
+            "_guid": "11cfbf4b410a2984290a0d78804bf664",
+            "_checkSum": "da088a66c0721a6be2ce4068bb258628"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioRenderer/AudioRendererStop.cs",
+            "_guid": "5c7c1aca2fa93bc41aec2f40024112aa",
+            "_checkSum": "bc7a975688d51ce9e703acd03d75cea2"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361697679687
+}

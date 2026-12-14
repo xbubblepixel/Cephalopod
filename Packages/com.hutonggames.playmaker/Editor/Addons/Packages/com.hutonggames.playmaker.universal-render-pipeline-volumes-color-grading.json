@@ -1,0 +1,162 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.universal-render-pipeline-volumes-color-grading",
+    "_displayName": "URP Volume Color Grading",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading"
+    ],
+    "_dependencies": [
+        "com.hutonggames.playmaker.universal-render-pipeline-volumes"
+    ],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [
+        {
+            "Name": "com.unity.render-pipelines.universal",
+            "MinimumVersion": "14.0.0",
+            "MaximumVersionExclusive": ""
+        }
+    ],
+    "_minimumUnityVersion": "",
+    "_summary": "Color grading actions for URP Volumes.",
+    "_description": "Adds PlayMaker support for URP Volume color grading overrides including white balance, tonemapping, split toning, and channel mixer controls.",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@latest/manual/VolumeOverrides.html",
+    "_icon": "Rendering/URP Volumes",
+    "_tags": [
+        "Actions",
+        "Render",
+        "URP"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/HutongGames.PlayMaker.UniversalRenderPipelineVolumesColorGrading.asmdef",
+            "_guid": "fb23fe5712db498595659c42f25a3b97",
+            "_checkSum": "141a76ef164682ea748106eb983ac5c2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/ChannelMixerGetParameters.cs",
+            "_guid": "d49be28c59024b08a7fd5751608f9802",
+            "_checkSum": "5f0dd35676b4366799767602d6502eac"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/ChannelMixerSetParameters.cs",
+            "_guid": "6ea88a284efe459f8f38f6c7a26987da",
+            "_checkSum": "f3f392073ea58a4cf00277429cef416a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/ColorLookupGetParameters.cs",
+            "_guid": "091f596a94894c608afff2eb98d16fc3",
+            "_checkSum": "ae95f580dcb7b48b063ae7764d2a660e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/ColorLookupSetParameters.cs",
+            "_guid": "306bf749c1334a929da3664ae5bd16a4",
+            "_checkSum": "51140e96df3448c5b242022b985e8f17"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/LiftGammaGainGetParameters.cs",
+            "_guid": "213cfa9260604ae98cffb659bbfcc76a",
+            "_checkSum": "ac00e7b7bfd2ca71752bdb284a4418f5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/LiftGammaGainSetParameters.cs",
+            "_guid": "15f3359f7b5d47fb88da49a180bf4d4b",
+            "_checkSum": "51370910e8d2d5cd98ac666060f3b6f6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/ShadowsMidtonesHighlightsGetParameters.cs",
+            "_guid": "1635a209a77d4a2e862d271b8ca43376",
+            "_checkSum": "d62f3c4856a557ac8f2dfc984454f3b1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/ShadowsMidtonesHighlightsSetParameters.cs",
+            "_guid": "d9ff554f0ec44ebe972807be8706482a",
+            "_checkSum": "e46fe5acf1c5a691cd68c8ccb8a594bf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/SplitToningGetParameters.cs",
+            "_guid": "6d04c9b00f57427f871f335518c4540d",
+            "_checkSum": "1a6c9f876dcba2898046f533369403d8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/SplitToningSetParameters.cs",
+            "_guid": "18afc48e9d39410fbf4556251732786a",
+            "_checkSum": "60f4582bff4d4dac1c56de3835b71487"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/TonemappingGetParameters.cs",
+            "_guid": "1d2fc1dc0fb64ee1885726438ab8aaee",
+            "_checkSum": "1aaff2104d8a98a9afdd25995cc108cd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/TonemappingSetParameters.cs",
+            "_guid": "21543995c72b4c44979b22de21076a11",
+            "_checkSum": "6744906f642dd4505e568b05c9681ab0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/VolumeAddChannelMixer.cs",
+            "_guid": "7494bab9df59420d8502cb39d32915a7",
+            "_checkSum": "98031eea2d8c2c89eba098c54bde7fb4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/VolumeAddColorLookup.cs",
+            "_guid": "8eae820e6c3e49608ca3c5ba38f6e0c9",
+            "_checkSum": "8fd40abf9df72b1ec0144e7799c9539a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/VolumeAddLiftGammaGain.cs",
+            "_guid": "adb4cb07bcea4a8fbcd8e9bdd0872a17",
+            "_checkSum": "e57ef5d395e596d085d101653842ee06"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/VolumeAddShadowsMidtonesHighlights.cs",
+            "_guid": "c3826e71ea2b4557b222f8f131029be3",
+            "_checkSum": "a7779d52b58b8c843b7a929b73680f65"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/VolumeAddSplitToning.cs",
+            "_guid": "43efc866c6864172a5048c3e514e21a7",
+            "_checkSum": "7bcb9ba4b266ced954a82d2bf9431e85"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/VolumeAddTonemapping.cs",
+            "_guid": "6514932b2f66482b8133758131222697",
+            "_checkSum": "bda9f1afd7b1d5e902991715cadb86f7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/VolumeAddWhiteBalance.cs",
+            "_guid": "2b92c322736840b99974d79c5990554c",
+            "_checkSum": "49cbe4db4b6a3dd42558dd16667f16f4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/WhiteBalanceGetParameters.cs",
+            "_guid": "0fd26b2d804b434ebeefff9937e84b41",
+            "_checkSum": "d74d84e60107207d93cafa0fe19e47f4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/WhiteBalanceSetParameters.cs",
+            "_guid": "bb49c21f35be46afbe66e138d0b8ae00",
+            "_checkSum": "f058e72d67e1cb3e1f94d1406b856d9b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/WhiteBalanceSetTemperature.cs",
+            "_guid": "8b56bd68b11149b7a030bfd4a0ca17a5",
+            "_checkSum": "c55dc705f30238fdb0ab5714b6304643"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGrading/Actions/WhiteBalanceSetTint.cs",
+            "_guid": "4d5d397865644d8ca8a9aad847ab3b9f",
+            "_checkSum": "a7a54103360833f646f33597eaab8494"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361567184768
+}

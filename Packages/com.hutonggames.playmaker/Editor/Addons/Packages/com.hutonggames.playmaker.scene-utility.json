@@ -1,0 +1,42 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.scene-utility",
+    "_displayName": "Scene Utility",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SceneManagement/SceneUtility"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Scene and Build Settings related utilities.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/SceneManagement.SceneUtility.html",
+    "_icon": "Scenes/SceneUtility",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SceneManagement/SceneUtility/SceneUtilityGetBuildIndexByScenePath.cs",
+            "_guid": "fde69ce7ea9b4e16b013ac77145ef665",
+            "_checkSum": "919712b8ad80cae7c8378955e3230831"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SceneManagement/SceneUtility/SceneUtilityGetScenePathByBuildIndex.cs",
+            "_guid": "9c28e4dc225d4965bcb9d3779cc7cd46",
+            "_checkSum": "6932ecd5ec8d24a244d4633b533ddd9d"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361574451738
+}

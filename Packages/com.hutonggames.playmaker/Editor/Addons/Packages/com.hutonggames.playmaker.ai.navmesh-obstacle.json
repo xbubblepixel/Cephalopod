@@ -1,0 +1,143 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.ai.navmesh-obstacle",
+    "_displayName": "NavMeshObstacle",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to access MavMeshObstacle information at runtime.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AI.NavMeshObstacle.html",
+    "_icon": "AI/NavMeshObstacle",
+    "_tags": [
+        "Actions",
+        "AI"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleGetCarveOnlyStationary.cs",
+            "_guid": "f178a00e6064792408ed5b5c015335f9",
+            "_checkSum": "f4710e3de8a9ac4a6639599ecf691b0f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleGetCarving.cs",
+            "_guid": "c847df2bbdce55a489eaf397225c588b",
+            "_checkSum": "44a20af37742fb445dc9410d2ce106cc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleGetCarvingMoveThreshold.cs",
+            "_guid": "6f55ed449b79eb4458da76d38083d98a",
+            "_checkSum": "bef64332f275f833a89784630b8e1251"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleGetCarvingTimeToStationary.cs",
+            "_guid": "a32a6f1591c50f0469a03c2bbb6b8721",
+            "_checkSum": "95e93502274f4583fe53d35ed3cfede0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleGetCenter.cs",
+            "_guid": "2de96414b2309a2478fe713754ea485a",
+            "_checkSum": "720ae9eb2ba45d82bbbd7c23cce25fd3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleGetHeight.cs",
+            "_guid": "94774eb7b62ddc04c8d36aa470c4ada5",
+            "_checkSum": "f18c36a7b56416d3be47932718361ad0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleGetRadius.cs",
+            "_guid": "0a046f9232b1be1488dba987378d5f04",
+            "_checkSum": "ac7985751d832f5ab84ebe418f568c28"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleGetShape.cs",
+            "_guid": "13306981b13f72a43aa225abdf2bd94f",
+            "_checkSum": "a95376825980c9b931b33ab3da810fbc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleGetSize.cs",
+            "_guid": "966352b0ec02eab49a376c3420265dd2",
+            "_checkSum": "9197875cba21cc48ebc0463adccb63b2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleGetVelocity.cs",
+            "_guid": "c877cfc74af3d654b8e070aeec30a2af",
+            "_checkSum": "af56b71c6334225aef26412825f75122"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleSetCarveOnlyStationary.cs",
+            "_guid": "c20e915fd5ddb404292c304407164799",
+            "_checkSum": "0078adfbd2bcc8dbdbd401ea9af5d61f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleSetCarving.cs",
+            "_guid": "478e4f01f3d72534dac89916f4f7ab18",
+            "_checkSum": "906dea14ba1ae2ac72ab67b06eb629e9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleSetCarvingMoveThreshold.cs",
+            "_guid": "6643a753bb292534792b04ba1f0e971f",
+            "_checkSum": "e511547dc318342b409399b147fb08d5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleSetCarvingTimeToStationary.cs",
+            "_guid": "c84f058be3609554d981601d7c49bfdd",
+            "_checkSum": "ba419c17296ecfa4044f25a67e1ad257"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleSetCenter.cs",
+            "_guid": "1cbb6a3ad44e3534db48a0e73416d2ee",
+            "_checkSum": "dfc53171e3e1832e9908b392b6f44c7f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleSetHeight.cs",
+            "_guid": "e9fadf3f80fece9438c8b06ae11b3c68",
+            "_checkSum": "cd85a4e29299e77a4190116f5fc31eeb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleSetRadius.cs",
+            "_guid": "6fc50fecb08db2143a22a97cc7ac10ee",
+            "_checkSum": "0f753e4466a962bd885431dcab2d3f63"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleSetShape.cs",
+            "_guid": "5ecac840d51c3a1449df46f3f8e70e42",
+            "_checkSum": "4762ba6b84f07cbfed6709e16f5c6ca4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleSetSize.cs",
+            "_guid": "255e1133edb9b0f4e86d4dad4b9ce769",
+            "_checkSum": "0a0cdf96099fa38ac525b7cb5fe0331b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/NavMeshObstacleSetVelocity.cs",
+            "_guid": "4ea14b12d1b8ce1448917269c770025a",
+            "_checkSum": "c639bcea29cdbce4d8b329e6a74e9c0e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/Variables/NavMeshObstacle.cs",
+            "_guid": "e93f6cc71840b9641b3d6625802c5b8b",
+            "_checkSum": "b2fbc597927a601a97f1adaf7effde53"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshObstacle/Variables/NavMeshObstacleShape.cs",
+            "_guid": "3e0318b3251c01144a559f85d7fdbc33",
+            "_checkSum": "03cb580ec8e98b69275b92197304893a"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361606471510
+}

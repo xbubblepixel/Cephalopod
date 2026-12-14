@@ -1,0 +1,163 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.proc-gen",
+    "_displayName": "Procedural Generation",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Procedural generation actions.",
+    "_description": "",
+    "_helpUrl": "",
+    "_icon": "Procedural",
+    "_tags": [
+        "Actions",
+        "2D"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Maps/FilterCellsBridgeDiagonals.cs",
+            "_guid": "3628411fa592416c9dd20b1ada4af997",
+            "_checkSum": "48514d5ca6c7e3dc2d1f7220f42f0c74"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Maps/FilterCellsJoinAllRegions.cs",
+            "_guid": "32332a89ab514a26993184cdb7c13ba8",
+            "_checkSum": "030f8ec10af06de3555bb279e5e77c1b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Maps/FilterCellsKeepLargestRegions.cs",
+            "_guid": "d22588284fa74dbdb4d995f12ef56ed7",
+            "_checkSum": "c3a60eda68d8886c85ac767b88544ffe"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Maps/FilterCellsRemoveSmallRegions.cs",
+            "_guid": "b9113d408e8a42f283ecb42f0b5184fe",
+            "_checkSum": "bb52732545a7ba4bfaec014a545ac5f7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Maps/GenerateCellularAutomataCells.cs",
+            "_guid": "b5fac370de29466c91ad8504ac87b3e2",
+            "_checkSum": "b236ff4aca979c60f3198e876319b139"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Maps/GenerateDLACells.cs",
+            "_guid": "e4d36fae48a34178a2c7103bfb2c36ee",
+            "_checkSum": "548865e96a420f808ac0b1eeb892fd40"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Maps/GenerateDrunkenWalkCells.cs",
+            "_guid": "a43cf3437f9f43a88d949aae716753c2",
+            "_checkSum": "7434b0c21c4576c98e8d45f964d1432e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Rects/BuildRandomRects.cs",
+            "_guid": "e2ba920ee2924271aead5699e101f45d",
+            "_checkSum": "3665125387c9ef0389520a215519b51c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Rects/BuildRectConnections.cs",
+            "_guid": "e9814d89ce3747079a687232f0d8cb9e",
+            "_checkSum": "f4351ec7ed44531dc2cd2ebe54ec0744"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Rects/BuildRectConnectors.cs",
+            "_guid": "d2132e9857524c3fbbcf14eab5d077bd",
+            "_checkSum": "f104fc9bd24d6e5e8325b0d7b819907d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Sprites/BuildRandomSpriteFromLayers.cs",
+            "_guid": "8ca66a88a1b94ad2a77d28ef8f505193",
+            "_checkSum": "09a2806a9847b21195cd44c15b5c610a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Strings/BuildRandomFakeCode.cs",
+            "_guid": "c2e60121fa8e416d8d8d5b4031398de2",
+            "_checkSum": "c4aad5217d218c5cc2be885dd6190cff"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Strings/BuildRandomName.cs",
+            "_guid": "e4072185b4474751a2bb899cb1ca70cc",
+            "_checkSum": "365c57783edb46c5f416745b57932bb4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Strings/BuildRandomPassword.cs",
+            "_guid": "93b536823d1a4652bcbb47a2f6c7f781",
+            "_checkSum": "3f3a053eeee086cd1027d7e7375399b4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Strings/BuildRandomString.cs",
+            "_guid": "4215235eaa3640039f325bd4e78cde28",
+            "_checkSum": "36468af35e09f12eaff5ea894e87fab4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Strings/BuildRandomUsername.cs",
+            "_guid": "2b8bdb2bc087452c862d6574babb92fe",
+            "_checkSum": "2e443809f025095188ca1f7d92f3183d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Tilemaps/TilemapBakeAllRuleTiles.cs",
+            "_guid": "ad15c2ffe9c84c9c8338b4ee10f52f54",
+            "_checkSum": "cd6de1e62ce00e861aaf24fa1781dac5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Tilemaps/TilemapBakeRuleTile.cs",
+            "_guid": "c5c02943f4c543618b78347628cc73ec",
+            "_checkSum": "c7473cebcda0fc52b5991958313652a5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Tilemaps/TilemapFillRectPattern.cs",
+            "_guid": "d9f223269b0946c4b7de883fe36002e6",
+            "_checkSum": "185111d918ab6f3cc31ed8efe1b7bd23"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Tilemaps/TilemapReplaceTile.cs",
+            "_guid": "a8dc59db6c3c4be3820d9313c5323adf",
+            "_checkSum": "e1232fd72bd93feac49ffd30795d222a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Tilemaps/TilemapReplaceTilePattern.cs",
+            "_guid": "85a0de556f12446d923401c6404f0b69",
+            "_checkSum": "5c61c7be26ec4e9abd9646083a3a36d4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Utility/CellularAutomataCaveGenerator.cs",
+            "_guid": "0255c52791c10b8498735d706ea1c893",
+            "_checkSum": "c79919b1b18989c9264d175a9ec6618a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Utility/DLAGenerator.cs",
+            "_guid": "a5b6f4a97265e8c4188cb9d43b67f85b",
+            "_checkSum": "0a3ce511098486bb33989f6bf969698b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Utility/DrunkenWalkGenerator.cs",
+            "_guid": "c2e3443204ea4396b5f48c8877a379ff",
+            "_checkSum": "3437b25274e661919b13230038be7157"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Utility/MakeTilesFromRuleTileSprites.cs",
+            "_guid": "6eff09479f3249129d9e45cabf6b039e",
+            "_checkSum": "d66b31d3f90681ac02ff6044348bd742"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/ProcGen/Utility/PatternUtil.cs",
+            "_guid": "91f6a4fad14a4e68a825fb3ed8326d9c",
+            "_checkSum": "bf6818743fa6738ca6c5ec7a9f1dae7e"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361462055034
+}

@@ -1,0 +1,64 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-acceleration",
+    "_displayName": "Input Device Acceleration",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Acceleration"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to get device acceleration information.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Input-accelerationEvents.html",
+    "_icon": "Input/Acceleration",
+    "_tags": [
+        "Actions",
+        "Mobile",
+        "Input"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Acceleration/InputGetAcceleration.cs",
+            "_guid": "cb81dfdb943d06e4b9961200464955af",
+            "_checkSum": "36977f775939f862b962c7d58de21975"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Acceleration/InputGetAccelerationEventCount.cs",
+            "_guid": "728ca17dc96c1be4cb4bf4829e948437",
+            "_checkSum": "9d1808d534fc4fb9eeca34c37d7ad9ab"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Acceleration/InputGetAccelerationEvents.cs",
+            "_guid": "637768af105f3fc45bbca8a8280654db",
+            "_checkSum": "1386509fa7d8b84ac9d79f7060e3a198"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Acceleration/InputGetDeviceOrientation.cs",
+            "_guid": "25c35f47ebb05094c9b0420c66d3f034",
+            "_checkSum": "85a827587f8fea2a3ccd3980b129ccd1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Acceleration/AccelerationEvent/AccelerationEventGetAcceleration.cs",
+            "_guid": "312ef4389a49dad4bafbb1320af01924",
+            "_checkSum": "088fd87c70b96f21631ce6d187719c06"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Acceleration/AccelerationEvent/AccelerationEventGetDeltaTime.cs",
+            "_guid": "039deb3b5d3136145849a59e50bbf6d6",
+            "_checkSum": "6557a7d70fa2ce06ff99ab2cba282424"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361644332794
+}

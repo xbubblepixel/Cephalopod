@@ -1,0 +1,525 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.tilemaps",
+    "_displayName": "Tilemaps",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps",
+        "Packages/com.hutonggames.playmaker/Editor/Actions/Editors/Tilemaps"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Action to work with Tilemaps at runtime.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Manual/tilemaps/tilemaps.html",
+    "_icon": "Tilemaps",
+    "_tags": [
+        "Actions",
+        "2D",
+        "Render"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Assets/TilemapRestoreSnapshot.cs",
+            "_guid": "0c4bb9f404834fcaa91cc7016a28b096",
+            "_checkSum": "b956de7d7deb3f91b60a0d811728d74a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Assets/TilemapSaveSnapshot.cs",
+            "_guid": "ed0e08bd9fc54eee8712fa1f5b70db82",
+            "_checkSum": "a39eb4bb11b2baf429750356a4f5890f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Assets/TilemapSnapshot.cs",
+            "_guid": "06240961e27d41eea3d67e266202a0c9",
+            "_checkSum": "04f2d6fcffd08dbf2a1ff79d3aeb1d42"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Variables/TileChangeData.cs",
+            "_guid": "83ea2b69eba14b6094a4300304da60a7",
+            "_checkSum": "d41a1a32700f9c15772e97c6ada1b077"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Variables/TileData.cs",
+            "_guid": "6c5547e7e64e4ae4913b25757d4d51f6",
+            "_checkSum": "92b155ade4ec561939b805ffc6c32151"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Variables/TileFlags.cs",
+            "_guid": "051eaf7ac68d4c9da51153a48133f85a",
+            "_checkSum": "4b77bf48e0721b9e3658a7d636ab93df"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Variables/TilemapCollider2D.cs",
+            "_guid": "16851bcfaa7947f4ebaa0e2bb1c1b12c",
+            "_checkSum": "38fcd2f2f42a79ff644449867f7d8f20"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Variables/TilemapSnapshot.cs",
+            "_guid": "fcf334963acf45209c7848e5547187c9",
+            "_checkSum": "5afbaf3187b5a40a388a99736e129a56"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Variables/TilemapSyncTile.cs",
+            "_guid": "84df380001a246538efb81519a25ddcd",
+            "_checkSum": "c9fd27dcf424266631e0d5aad8345f9e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tile/readme.txt",
+            "_guid": "3d832028b4bb1a44c87934e1038f79d9",
+            "_checkSum": "320a4ecb8393eaed542db310ed621d5f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tile/Tile.cs",
+            "_guid": "9e1a9c21cf86414d81cd8a2a90a947f6",
+            "_checkSum": "9ca88f9bbd914b2221c61b35ab73d241"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tile/TileGetColliderType.cs",
+            "_guid": "9fa322b609cf1d84590350cd172ee118",
+            "_checkSum": "69a19a275bc2e2aa74ecd2836656c113"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tile/TileGetColor.cs",
+            "_guid": "0c5130ab338278344b153257b6c86564",
+            "_checkSum": "2ee0ae25f8ee741d8624062766e38174"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tile/TileGetFlags.cs",
+            "_guid": "efe8462f19d208c40a4829513de0877f",
+            "_checkSum": "226b60e9e8fd395a4bd43eabb2fde88b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tile/TileGetGameObject.cs",
+            "_guid": "d6ecf769e0c96014d95c4a22a092b69f",
+            "_checkSum": "a56650faf91253ddf07886b88e8ffe27"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tile/TileGetSprite.cs",
+            "_guid": "e4cb362d7a83bfe48b4a54299d210cfe",
+            "_checkSum": "47c7fe8a86873846ebf1b6646e12addb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tile/TileGetTransform.cs",
+            "_guid": "c7e09a0b5e1c96c4ab32e62f2a11829e",
+            "_checkSum": "5a8ca6ce01b307291d51bdfa8dcaf1f8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tile/TileSetColliderType.cs",
+            "_guid": "11e11571b85269f4d858a7c151ac61f6",
+            "_checkSum": "57566e15e09536a756122e0e02af0433"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tile/TileSetColor.cs",
+            "_guid": "26156a2682b68c74a8daf2b58c36c435",
+            "_checkSum": "dfa146f223d0ecf7cd4369c2f1824662"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tile/TileSetFlags.cs",
+            "_guid": "ce5680ca026ba294c897738031b6e1a2",
+            "_checkSum": "8439d98bac359942e6845ed054ab7957"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tile/TileSetGameObject.cs",
+            "_guid": "936936dbbad8c134496cbbdba7121333",
+            "_checkSum": "26e9e534b80388dd5b2be94f76af20ae"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tile/TileSetSprite.cs",
+            "_guid": "e93ad4f0f392adf429132df8a6851a92",
+            "_checkSum": "1d6af01ae39b4a94db3b51fa65cd2e9f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tile/TileSetTransform.cs",
+            "_guid": "383a657a3ec44dc4ca55445378918115",
+            "_checkSum": "4aa376430cf870b0867d082403cc6fcd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapAddTileAnimationFlags.cs",
+            "_guid": "c9efa4f233ae6144790b8f09b0022278",
+            "_checkSum": "bac469889eeba46149be902bc06b7304"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapAddTileFlags.cs",
+            "_guid": "a1b13664f61014243bb342966e34bd7b",
+            "_checkSum": "e9994848168bd25b77b06bc702cac226"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapBetterBoxFill.cs",
+            "_guid": "fd3362b39bfc4e26a6a8bdb76bf863d8",
+            "_checkSum": "fbfc396f7cdb94e72b1525a3017f9b86"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapBoxFill.cs",
+            "_guid": "85760cf0d29bc294dab7b32bc86e2ff5",
+            "_checkSum": "bb7004d0b0c02c6b5408a99bda7c3572"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapClearAllTiles.cs",
+            "_guid": "6dade91c32c2ec244888a51fb2e1265e",
+            "_checkSum": "76d6bae71a979950b851e436545117e1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapCompressBounds.cs",
+            "_guid": "eb36d5475d11bf1439620a5f8f3bc44a",
+            "_checkSum": "56f15558ef82726a28a8b40b942de4b3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapContainsTile.cs",
+            "_guid": "f4f8ff0a0878e0c409061dc19e49ef35",
+            "_checkSum": "a558f6d990f07c70b372aa7a1524b239"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapConvertWorldRectToBounds.cs",
+            "_guid": "d82bf735e6944270a015dcea399d38d8",
+            "_checkSum": "ec838b5d81a6bedbb24ba1c8db99dd3e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapCountTiles.cs",
+            "_guid": "96c6be0c54f24817a0dc5acccf23b803",
+            "_checkSum": "eae4c0978e08c97ac7cf374ed4e6d07e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapCountTilesFiltered.cs",
+            "_guid": "d11274881b87437cbe412265f015e311",
+            "_checkSum": "1b2b39ba28877dccf4ee8b83d27d98ad"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapDeleteCells.cs",
+            "_guid": "15c80dbfe6bbfab48b6ea0a1b09a2aba",
+            "_checkSum": "8c65ee0453ddfd985a7a94e33a4d4f91"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapDeleteCells__Advanced.cs",
+            "_guid": "148ba1ceba921aa4ea12448c003fc186",
+            "_checkSum": "cf386b8e60b12aeb6adcf39bbca8c38c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapFloodFill.cs",
+            "_guid": "d1281d9d0ec92fe42a6817102376405a",
+            "_checkSum": "9a9b5871443c845650e72df1162b4c15"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetAnimationFrame.cs",
+            "_guid": "5a92b2116a555534692cfd11b489deef",
+            "_checkSum": "30bc5bd46811a7880ec2750d79ad662c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetAnimationFrameCount.cs",
+            "_guid": "1fa057d4a323edd49a5cd18c9e5d5d0c",
+            "_checkSum": "cb7aa576cf544a9e0445afab4077cc1a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetAnimationFrameRate.cs",
+            "_guid": "9858b0e09ee540f429963b2cc2988bbc",
+            "_checkSum": "154ebc3243fc5efbc16bd8a967d1a033"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetAnimationTime.cs",
+            "_guid": "e816fb97c42f77d4a90903e80707371b",
+            "_checkSum": "7151010aa5933c76721d5e2185dc4368"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetCellBounds.cs",
+            "_guid": "8a25d09017cc90249bd5d31d26fb2147",
+            "_checkSum": "e1d12bd1e65b16105a8724a343377d16"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetCellCenterLocal.cs",
+            "_guid": "9e85d45e46188d34a8fb25d14e860549",
+            "_checkSum": "932c73f4bcb7921f7098882d94a2d630"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetCellCenterWorld.cs",
+            "_guid": "e460ab911dd985d499357eb0a1d90423",
+            "_checkSum": "643a2aacee6604e9b8b38a93caa3cc58"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetColliderType.cs",
+            "_guid": "d2b92b69cd2e89e4989f670b6d2a9b95",
+            "_checkSum": "ff123464f4d2e9cf845ad30312e1f769"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetColor.cs",
+            "_guid": "1396ff10e0d924e49b72424c118102ea",
+            "_checkSum": "a16299bd6b4420e861d0ef72f606dfbc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetColorAtPosition.cs",
+            "_guid": "c850667e0caf80e41ba7b0a34c88f863",
+            "_checkSum": "3c9d2b6a1855203ee66d62aaf9f862e7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetInstantiatedObject.cs",
+            "_guid": "333b24b8c15d4164693b049bd8e39fd1",
+            "_checkSum": "902d824be6d96d31a512b56afcf946e7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetLocalBounds.cs",
+            "_guid": "9653c979a42ded941bc3a1b1402830f5",
+            "_checkSum": "e5b88e5cfed19d938cd2a24a59bd57b2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetObjectToInstantiate.cs",
+            "_guid": "8bb6534faebce2b4091a4d990f5074fb",
+            "_checkSum": "50f066c791f6a56af3472e8f10ffedcd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetOrientation.cs",
+            "_guid": "d246f847ff7b169489ad856d99811662",
+            "_checkSum": "8645c20e49b8940c4a926e6c065d1612"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetOrientationMatrix.cs",
+            "_guid": "7f83f9d3302d7d64f9c694ee68cd6b89",
+            "_checkSum": "707f72e892923c8287625a476f190166"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetOrigin.cs",
+            "_guid": "1f8d4e4ec600fa049a54f8b406d061f8",
+            "_checkSum": "40a5c67b80e672f42a36dbf4536494ce"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetSize.cs",
+            "_guid": "6ac7f774d5494d4498ecfdd1b20fe487",
+            "_checkSum": "ca4f7decf2cf5d0419021fd1e0ceb62b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetSprite.cs",
+            "_guid": "62e41e7437a693549934682c12a0c8fb",
+            "_checkSum": "37c9d2c2fafece01c54f7cabaf71258e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetTile.cs",
+            "_guid": "560c46d37f6830248a73feb3c853ab98",
+            "_checkSum": "32a28c796c0fa93fe55d51c79fd95635"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetTileAnchor.cs",
+            "_guid": "e0c902e424a667947868afb94a8414f4",
+            "_checkSum": "d73eab9f7866d865fcfb0f93354a1a2b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetTileAnimationFlags.cs",
+            "_guid": "9b84e5de0daebcc4db40db0e23f23ff7",
+            "_checkSum": "480d47dc3e65ae1ec6f7648f0d337c30"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetTileFlags.cs",
+            "_guid": "a4e632b85764b774380196dd8b2452a2",
+            "_checkSum": "daddeb065c65d72bc802a4ff61b47c04"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetTilesBlock.cs",
+            "_guid": "7c2f8d85902d0a840a657fbf7588ca0e",
+            "_checkSum": "3d6f1efb5b9fd287624fb0e6a3d7d589"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetTilesBlockNonAlloc.cs",
+            "_guid": "be46449241a0e1b47a3604f6eda9c6b6",
+            "_checkSum": "ff351136a0fd72ab7279a578c7ab05e0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetTilesRangeCount.cs",
+            "_guid": "969aa8988c90aa844a00735af7b34f02",
+            "_checkSum": "148dd1aa38adac922d1a68692ba5bd71"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetTilesRangeNonAlloc.cs",
+            "_guid": "b6a35c1d852ca1f42b7204c068ca93a2",
+            "_checkSum": "158d5fe4be3eb7842ea4a304ca4ed857"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetTransformMatrix.cs",
+            "_guid": "b18478bfc3d458d4da4ec46586e8547f",
+            "_checkSum": "8defa911185ad459c87cf535f5c9f02e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetUsedSpritesCount.cs",
+            "_guid": "8f356545dd01b914d91d1c9f11141276",
+            "_checkSum": "7950169afc97b5730c3fa56df1ce0c9d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetUsedSpritesNonAlloc.cs",
+            "_guid": "4f556500d5c95ae4eb8929f3accbdc11",
+            "_checkSum": "0cc084a5ddf9b90f9be3e4f7592355f0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetUsedTilesCount.cs",
+            "_guid": "9bf243588788e6d438edaa73a6e1ad27",
+            "_checkSum": "cca13bddab3f9ba9a83acaf800a76418"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapGetUsedTilesNonAlloc.cs",
+            "_guid": "e4dbf12933535b94d9e78c24ff0e70d2",
+            "_checkSum": "7e8f788897aec5a05ec596607a661916"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapHasTile.cs",
+            "_guid": "9da043ea7d6e74b448c6ed243ef86b0f",
+            "_checkSum": "51c008bb7fbfc9d6731254bffe7fc9c8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapInsertCells.cs",
+            "_guid": "728c754a085af3748a1e687fb3cb1494",
+            "_checkSum": "75e3848dea79a2911ba2ee10020b7749"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapInsertCells__Advanced.cs",
+            "_guid": "63f13b68396a02548ba296c44884182b",
+            "_checkSum": "7f10a4d18bf22c800d7a87c90bc88b28"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapPositionsChanged.cs",
+            "_guid": "49102a5abc99de8409f3e5b7d81dcb6d",
+            "_checkSum": "1b0718d4b850e03c690f832c199d183d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapRefreshAllTiles.cs",
+            "_guid": "563bd13fa91fc5247856a0b77e243621",
+            "_checkSum": "be4aae5961bfaa7a91ca50c8a0461bc6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapRefreshTile.cs",
+            "_guid": "46ee4143ed6fa1a4d8cbba9f3fdcf8c6",
+            "_checkSum": "695cfe9d3515b347d74065217336b645"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapRemoveTileAnimationFlags.cs",
+            "_guid": "76384d1ac091d564ebd2a4149f7d352e",
+            "_checkSum": "b68977b22fe89b615dbef5f5861b012c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapRemoveTileFlags.cs",
+            "_guid": "4323c8f95c4c2964e8e9ab971a5df11c",
+            "_checkSum": "8e5f45db4ff0ce62de2544754896b982"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapResizeBounds.cs",
+            "_guid": "81396858f43adaa4fba425d836717892",
+            "_checkSum": "91cd9e913ad7f6aa16f4c69cbb4e5c11"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetAnimationFrame.cs",
+            "_guid": "cfa47e9ad59ac194895a73265a3dec31",
+            "_checkSum": "522202f4ffc94760b04dfc2b2a90ba54"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetAnimationFrameRate.cs",
+            "_guid": "057df760eff2d024099313e297fd95a9",
+            "_checkSum": "1f66e14ca05cf67ecbb0ca992f171b36"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetAnimationTime.cs",
+            "_guid": "72077d7cf7e8dc94cb6e6a67c0712a82",
+            "_checkSum": "8e09a920265d1d33e3ef082bd1038d57"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetColliderType.cs",
+            "_guid": "a53e591318f9f2a4bb29fb2382f02407",
+            "_checkSum": "ede937d6b1f3efe51d523d8e4395db04"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetColor.cs",
+            "_guid": "8420ba2b8cf78d94b9a17134c58c53b8",
+            "_checkSum": "1960eb7589af053f92643278efb17694"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetColorAtPosition.cs",
+            "_guid": "58fbfc64156b5b64a9063cb104106fda",
+            "_checkSum": "98184639fceb9b67e0733ff86137c0a6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetOrientation.cs",
+            "_guid": "c6b7f2d5bbbe9cd45ab68030cb46a95e",
+            "_checkSum": "68fc79f9e9deeb0e5b435cbe0da83914"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetOrientationMatrix.cs",
+            "_guid": "1c39e4fa1ef4dd941940506d0d4a01ce",
+            "_checkSum": "9530a163535a2318f5f44ba19b1913c2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetOrigin.cs",
+            "_guid": "44525c0e102acf541acaf331d94a6d01",
+            "_checkSum": "02f895fb61f7e33f94a4df15d4c8f08d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetSize.cs",
+            "_guid": "b50adc3780f1b8543bceb329e1398c26",
+            "_checkSum": "fea1a48571df363e0b8b9eac7f60545e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetTile.cs",
+            "_guid": "e878f613b84122442b436e445a7785de",
+            "_checkSum": "ec435a3ca0e0845516cc8df226b1c2a5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetTileAnchor.cs",
+            "_guid": "d5068a7307cf8a845af83c5aa63ff75a",
+            "_checkSum": "baa0d8fb0845cb8998893f32110c0d44"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetTileAnimationFlags.cs",
+            "_guid": "0bb980861d8e48e41905f26c943b7822",
+            "_checkSum": "9bc4b862a5ebcce26bcd9be73fe553d9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetTileFlags.cs",
+            "_guid": "7fb48e55f2d38154a875dd4286b75555",
+            "_checkSum": "1b647e2cbb3684280424703b1207b560"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetTiles.cs",
+            "_guid": "ad54005df6e4ff049861198a48b73050",
+            "_checkSum": "6b7259097cb175ed2a40b06309f95803"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetTilesBlock.cs",
+            "_guid": "e066649e0abcfad4db97563cc2610480",
+            "_checkSum": "126afffddb6b75d7e561c0529548614e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetTiles__ChangeData.cs",
+            "_guid": "04e0d05e639964148bcd2a5a8df8263c",
+            "_checkSum": "ec86a6b4bc254748eec91a372f3a80f3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSetTransformMatrix.cs",
+            "_guid": "460a94228088ad6439b9e047e2c04ac4",
+            "_checkSum": "adab5ca6302804e343e11ddcd3b71129"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapSwapTile.cs",
+            "_guid": "627a4e64489c0374b86f9d30c91f28f6",
+            "_checkSum": "b52d72d529ed875457dbfe1b2f373bce"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapTileChanged.cs",
+            "_guid": "cebd7baeb458ebb42bd108d63bf8fe2f",
+            "_checkSum": "2d3bd928846d42228f21aa437d5b51cf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Tilemaps/Actions/Tilemap/TilemapWorldToCell.cs",
+            "_guid": "87552ffc521b416087ddf4004d0f6a07",
+            "_checkSum": "d75fe78fafa55c57dbea1435ec8b5dec"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Editor/Actions/Editors/Tilemaps/TilemapSnapshotEditor.cs",
+            "_guid": "68e344a1b01f4158b7952514920e06ff",
+            "_checkSum": "f7019fa4e429bb703f5b00d6f0c46989"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361640853575
+}

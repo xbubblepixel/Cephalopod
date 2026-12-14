@@ -1,0 +1,102 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.display",
+    "_displayName": "Display",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Provides access to a display / screen for rendering operations. E.g., controlling multiple displays.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Display.html",
+    "_icon": "System/Display",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display/DisplayActivate.cs",
+            "_guid": "46c442a35ea3a91428cea8641168b8db",
+            "_checkSum": "a609205179fcd2bfb9e9fdae76fa8e64"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display/DisplayGetActive.cs",
+            "_guid": "29887974f75be5e4b9937eb0be8995ed",
+            "_checkSum": "9389cf3dc095935595a985aa71565db3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display/DisplayGetActiveEditorGameViewTarget.cs",
+            "_guid": "00947969edb0b2e4e80563a85ee58e98",
+            "_checkSum": "73dad02f507e8e59f317b9645160106a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display/DisplayGetDisplay.cs",
+            "_guid": "944f30ef721447debd92e9adb5ad5bbc",
+            "_checkSum": "93edf6bc116c4eee1c27f9cad32e4c0f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display/DisplayGetDisplays.cs",
+            "_guid": "4a65562440edc3e458b0ce5e43ff417c",
+            "_checkSum": "360ddeb1b8bf92c89751a383bc68a55e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display/DisplayGetRenderingHeight.cs",
+            "_guid": "72c011ae05132ce4b9f666fa34868e0a",
+            "_checkSum": "2dd8979a02d04fd22b56d8dde5971fec"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display/DisplayGetRenderingWidth.cs",
+            "_guid": "92b5b4c9a53ba814fb8490c1ba4e67a6",
+            "_checkSum": "85fcbd50dec1dcdec65e97fcb1bfb9a7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display/DisplayGetRequiresBlitToBackbuffer.cs",
+            "_guid": "0eafc1c251587fd4593f8f6edad038a6",
+            "_checkSum": "2703ea19aa67dbd9a8d945f92486b068"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display/DisplayGetRequiresSrgbBlitToBackbuffer.cs",
+            "_guid": "ef73afc80608fc547b5f19ac32db8273",
+            "_checkSum": "96121bfd7e5e7a7fcd7e67dc07bdfc01"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display/DisplayGetSystemHeight.cs",
+            "_guid": "37a29cf542d9fce4da6e0e313a85d141",
+            "_checkSum": "e07aa8f40444c21dfac257dfd61f1c1c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display/DisplayGetSystemWidth.cs",
+            "_guid": "e758449b65a692846b4cb76d66b5ee4e",
+            "_checkSum": "96cf4a75dfda4871f7b8c3aeaf9bbe6d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display/DisplayOnDisplaysUpdated.cs",
+            "_guid": "18cca4ca501701f4b8f805a582d14c00",
+            "_checkSum": "c24842a41909ae27da90947581e29b7e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display/DisplayRelativeMouseAt.cs",
+            "_guid": "9c215a262bedd654d9c34c0c6dd036d2",
+            "_checkSum": "459ddb4331bfb43e318ba7088b28cf6c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Display/DisplaySetRenderingResolution.cs",
+            "_guid": "b9713cf7a36a1c34aa14952b1ef9f79e",
+            "_checkSum": "69af0c9f6d50b156af52850a4116cdb8"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361349553504
+}

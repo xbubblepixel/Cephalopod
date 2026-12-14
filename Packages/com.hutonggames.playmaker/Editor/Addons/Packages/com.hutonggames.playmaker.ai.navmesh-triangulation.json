@@ -1,0 +1,73 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.ai.navmesh-triangulation",
+    "_displayName": "NavMeshTriangulation",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshTriangulation"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to access MavMesh triangulation information at runtime.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AI.NavMeshTriangulation.html",
+    "_icon": "AI/NavMeshTriangulation",
+    "_tags": [
+        "Actions",
+        "AI"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshTriangulation/NavMeshCalculateTriangulation.cs",
+            "_guid": "b356178d3363d1b4fac806a8561cfa86",
+            "_checkSum": "182d26cb91b615e86a7bf1b4eb929a18"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshTriangulation/NavMeshTriangulation.cs",
+            "_guid": "ac4d823af42407942988aa9d9d02dfc2",
+            "_checkSum": "eada11dfaf1304aa89c9c684d1c2fc49"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshTriangulation/NavMeshTriangulationGetAreas.cs",
+            "_guid": "14147f267164e4a45865cb092a29d39e",
+            "_checkSum": "cc36262202abb3b9e7afe463c1cb44fe"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshTriangulation/NavMeshTriangulationGetIndices.cs",
+            "_guid": "26e890ca28d8fa54683ce8d623f5b952",
+            "_checkSum": "31c9379788919c6a0b9b4e20be748ee7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshTriangulation/NavMeshTriangulationGetVertices.cs",
+            "_guid": "c2a66ebc1c0e75d4c802d450a7bc5f11",
+            "_checkSum": "dfbbd40b2c2698f59c1e5649a0a3353c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshTriangulation/NavMeshTriangulationSetAreas.cs",
+            "_guid": "d9c9a12f4adfcf14688a32d764d036d2",
+            "_checkSum": "1bac5a1264e7405cc643f5f6c28cdc37"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshTriangulation/NavMeshTriangulationSetIndices.cs",
+            "_guid": "55c1b059ce427e04e8793623292163cd",
+            "_checkSum": "9f506202ff2d20bffd9e833a29c42fb4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshTriangulation/NavMeshTriangulationSetVertices.cs",
+            "_guid": "e512f4a2559564549b17ded779dc1bf4",
+            "_checkSum": "de4e4f2b51117075b808039b6ca29408"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361607628904
+}

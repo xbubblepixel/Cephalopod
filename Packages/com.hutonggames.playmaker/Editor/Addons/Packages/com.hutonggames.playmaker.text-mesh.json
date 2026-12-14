@@ -1,0 +1,158 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.text-mesh",
+    "_displayName": "TextMesh",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions for the legacy TextMesh system.",
+    "_description": "The TextMesh component generates 3D geometry that displays text strings.\n\nNote: This is a legacy component that has limited functionality.",
+    "_helpUrl": "https://docs.unity3d.com/Manual/class-TextMesh.html",
+    "_icon": "Rendering/TextMesh",
+    "_tags": [
+        "Actions",
+        "Legacy"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshGetAlignment.cs",
+            "_guid": "ede118318f2a0c542a66ebe3e7fd42ef",
+            "_checkSum": "9a8cce8342f9f7df324f8ce2a8929f9d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshGetAnchor.cs",
+            "_guid": "08c1a75cee637e8489acec75f062d6fa",
+            "_checkSum": "d6f10e142182be189100f4380dfb26e4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshGetCharacterSize.cs",
+            "_guid": "5d12755afb79a994e92a890407dd02b5",
+            "_checkSum": "fb65c91722e2fb00309565d1e634539d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshGetColor.cs",
+            "_guid": "d0e0250794137e445bb40bf9968bf07b",
+            "_checkSum": "54febc9bb800bc034a02029a32ceec5e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshGetFont.cs",
+            "_guid": "5464acc7cacffb543bd6845c3b82fd9e",
+            "_checkSum": "bc876b01684d479a2cb15ad7be1a7194"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshGetFontSize.cs",
+            "_guid": "8900cb55b8d755d4a8fc5f218fc0f460",
+            "_checkSum": "2c076badcb4f458fff5df85bfff8af50"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshGetFontStyle.cs",
+            "_guid": "501dcef3022400d48b3d0d6ac50ca77d",
+            "_checkSum": "fb68f324d0b39af2d1a40e3bd9c8b8ee"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshGetLineSpacing.cs",
+            "_guid": "58be9548c3a4f194db47ae979ee2f2a3",
+            "_checkSum": "f454344fd4c251ba536fe2972efd16f6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshGetOffsetZ.cs",
+            "_guid": "622b4a2c1d3d87f45a7b10e908f631c5",
+            "_checkSum": "7ecb5c18e6b7d5dcda113743c078721f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshGetRichText.cs",
+            "_guid": "f7ef6ce3e930acc43932e7336676e4df",
+            "_checkSum": "81939eca84d7711769bc062881678fd5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshGetTabSize.cs",
+            "_guid": "a177ef499e021a14982a97fcd98acb0b",
+            "_checkSum": "7bab7780a172291535ab518d66c12733"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshGetText.cs",
+            "_guid": "f1023a188e37a004c96b969136e00483",
+            "_checkSum": "c6e4ace80d4407710ba97be9ea0b5285"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshSetAlignment.cs",
+            "_guid": "9e0d610e46c90fe4296f2bf0acc1fc4a",
+            "_checkSum": "ef88009622844682b228809209bd4744"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshSetAnchor.cs",
+            "_guid": "cefd261b99be24f4fb0af1518a1d5d29",
+            "_checkSum": "e709c9fd63e831eb1b5eb11a92401a3d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshSetCharacterSize.cs",
+            "_guid": "29ddf723d9bf084459617fc515e0f8cb",
+            "_checkSum": "3783c1b99f402ccc00ee11cbda9d0011"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshSetColor.cs",
+            "_guid": "a48e8c95778bb98418678f4ce292f84f",
+            "_checkSum": "369b1a89a4bb57d9159fe6423ef54603"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshSetFont.cs",
+            "_guid": "5adead84ff68f1345bcdd93c3911413d",
+            "_checkSum": "9b01420e0343f182faabd71a99659271"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshSetFontSize.cs",
+            "_guid": "5b6983a4435f74c41bc24e94090224de",
+            "_checkSum": "bcbce18da32fe26299d2f7c44240e086"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshSetFontStyle.cs",
+            "_guid": "0577e1cd48c028f419c1e0d14c2710ee",
+            "_checkSum": "f8a7e7cc447890069b87ad03124df55e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshSetLineSpacing.cs",
+            "_guid": "e50681a4af9e7f043ad7bedfd9df53ed",
+            "_checkSum": "8bf1df178de3cbca12282e10f60a3d87"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshSetOffsetZ.cs",
+            "_guid": "d06403fd0708a554d85348e68b42912b",
+            "_checkSum": "bed7f71a71bcbb435022e4721b4a4e8e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshSetRichText.cs",
+            "_guid": "a13996327a89f16419b2d47c1174dff0",
+            "_checkSum": "4153758f9085f2f47e145c8bd21b0676"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshSetTabSize.cs",
+            "_guid": "6f959e14f639dfe4a982e94cecf44ff8",
+            "_checkSum": "97f5a4dd87461a61fc54f207a68a65d3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/TextMeshSetText.cs",
+            "_guid": "dbe9a7af7d1547242ad85fcdb792fcea",
+            "_checkSum": "d541d653f05e768356a9681b47f36738"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextRendering/Actions/TextMesh/Variables/TextMesh.cs",
+            "_guid": "2e9587a66f169194b87300884fbbd56e",
+            "_checkSum": "24846c34ff7db01775c1af7aa59cb4b7"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361381704852
+}

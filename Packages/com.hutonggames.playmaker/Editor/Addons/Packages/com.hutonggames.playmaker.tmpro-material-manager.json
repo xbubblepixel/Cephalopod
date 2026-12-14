@@ -1,0 +1,113 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.tmpro-material-manager",
+    "_displayName": "TextMeshPro Material Manager",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to access the TextMeshPro Material Manager.",
+    "_description": "Normally these are setup at edit time, but you can use these actions to change settings at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.textmeshpro@4.0/api/TMPro.TMP_MaterialManager.html",
+    "_icon": "TMPro",
+    "_tags": [
+        "Actions",
+        "UI"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerAddFallbackMaterialReference.cs",
+            "_guid": "f64d4e4bcd87cb94ea5a27bfbf330914",
+            "_checkSum": "9105edec196f5401c998cfc88bf9f690"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerAddMaskingMaterial.cs",
+            "_guid": "d5f266371175c0942b224f6796a16d0b",
+            "_checkSum": "3bcdf24c2b6e059bf0b8bb987d21a8e1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerCleanupFallbackMaterials.cs",
+            "_guid": "1950bd8c8a56e0a4cba31314d4190358",
+            "_checkSum": "dd86a2c6e23442c316dd6fa4a2e7f1ee"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerClearMaterials.cs",
+            "_guid": "e57cbd60dd87bb54d8aa531d3922b4f3",
+            "_checkSum": "5afb5dea23706ccfd58c3eb377b3d635"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerCopyMaterialPresetProperties.cs",
+            "_guid": "e8e684fe18fbb144cbb504f49efd0e78",
+            "_checkSum": "55bb53e3c29ccaa22269d489219c637c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerGetBaseMaterial.cs",
+            "_guid": "31e51c09f1680004e86fca8543142f9e",
+            "_checkSum": "786358cc4c2ad855e08c858d36d58cd9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerGetFallbackMaterial.cs",
+            "_guid": "584b3d08a34247448b7bb178a6e63295",
+            "_checkSum": "329927182fe9874eb0d1ce194116a9f5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerGetMaterialForRendering.cs",
+            "_guid": "a374c3dd3a1de514bb567308769578f5",
+            "_checkSum": "d55a7fae50df57e7917ead3b14960ee5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerGetStencilID.cs",
+            "_guid": "e0093399893f6e448ba7a1b3ea930795",
+            "_checkSum": "0c8349a4e59048a5333753393e1bba37"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerGetStencilMaterial.cs",
+            "_guid": "9929be5e9f117da46949b2169a6c0109",
+            "_checkSum": "6fa4dbddeb126733329a47900b7ecded"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerReleaseBaseMaterial.cs",
+            "_guid": "35da6491c87991541807390948461d75",
+            "_checkSum": "92d1b6c0f673d0b2c4d528bbdfeb6799"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerReleaseFallbackMaterial.cs",
+            "_guid": "fe4c40d5809b98f489e1a21a037ffe6d",
+            "_checkSum": "e35ac5ebbf44c88596320acdfd521ae2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerReleaseStencilMaterial.cs",
+            "_guid": "66184ccf288ecef43ad365bf046844f1",
+            "_checkSum": "3bdc54ff2f3d027d570ff6007f2898a0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerRemoveFallbackMaterialReference.cs",
+            "_guid": "77291c44005648a42925453d70b1af51",
+            "_checkSum": "9050da4b16dcd14c85315a5abe9b6001"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerRemoveStencilMaterial.cs",
+            "_guid": "5b39d953db4fb8140a67e4bfe946e703",
+            "_checkSum": "0e80667d792caba8d76f422958cd9658"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_MaterialManager/TMP_MaterialManagerSetStencil.cs",
+            "_guid": "82b384bca3f30f140b561c007323d9dc",
+            "_checkSum": "20d1a1912dc60f71f763c8c70ebd657f"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361696900399
+}

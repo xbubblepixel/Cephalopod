@@ -1,0 +1,68 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.mesh-skinned",
+    "_displayName": "Mesh (Skinned)",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/Skinned"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions for working with Skinned Meshes.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Documentation/ScriptReference/Mesh.html",
+    "_icon": "Rendering/Mesh",
+    "_tags": [
+        "Actions",
+        "Render"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/Skinned/MeshGetBindposeCount.cs",
+            "_guid": "3aed0211f1b1a9f4fb80f2123f69aced",
+            "_checkSum": "8c2bb4a5698109eba148b3496614281a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/Skinned/MeshGetBindposes.cs",
+            "_guid": "ba072eb58d34b6d468c7444c0a92c93e",
+            "_checkSum": "14652952ad1a95b9f591136c3c4c6e17"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/Skinned/MeshGetBoneWeights.cs",
+            "_guid": "d194aec422780264ab4a3610f9d9efb3",
+            "_checkSum": "68bc00abd86b6957179d03eb2a918a41"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/Skinned/MeshGetSkinWeightBufferLayout.cs",
+            "_guid": "9ba229b29b92c054f8ec97f98617cfe7",
+            "_checkSum": "d3cdab6774f638b4e637dd157115314e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/Skinned/MeshSetBindposes.cs",
+            "_guid": "323bb005ab2b14048b50486df613fd98",
+            "_checkSum": "7550e798d74454c4042f2f3e81aed787"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/Skinned/MeshSetBoneWeights.cs",
+            "_guid": "25dd647a67bbee049a71a31b43677a2e",
+            "_checkSum": "7a3664af17a485a47737dc35a5b81af7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/Skinned/Variables/BoneWeight.cs",
+            "_guid": "ea53c6c25e435984baa92b3d89ebd501",
+            "_checkSum": "735fcb41e8d43046e04d203ff5f99f66"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361530519856
+}

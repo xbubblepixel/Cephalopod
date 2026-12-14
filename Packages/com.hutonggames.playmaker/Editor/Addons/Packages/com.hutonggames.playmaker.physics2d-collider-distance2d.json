@@ -1,0 +1,84 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.physics2d-collider-distance2d",
+    "_displayName": "Collider Distance 2D",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/ColliderDistance2D"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions for ColliderDistance2D.",
+    "_description": "Represents the separation or overlap of two Collider2D.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/ColliderDistance2D.html",
+    "_icon": "Physics 2D/Collider2D/ColliderDistance2D",
+    "_tags": [
+        "Actions",
+        "Physics",
+        "2D"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/ColliderDistance2D/ColliderDistance2DGetDistance.cs",
+            "_guid": "5b3eb8294b5c8a146a0f6bf970a40686",
+            "_checkSum": "3eaff909ad0f7f3a651c4ad180119b11"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/ColliderDistance2D/ColliderDistance2DGetIsOverlapped.cs",
+            "_guid": "213a2019ad177dd409999fa19a760dc9",
+            "_checkSum": "e3012c7d734c3094cdf46558d5c01d31"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/ColliderDistance2D/ColliderDistance2DGetIsValid.cs",
+            "_guid": "b1fb156069b2661438f8bd8bb4c9de15",
+            "_checkSum": "39c82d2c4f56399b8a5df93b1451491f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/ColliderDistance2D/ColliderDistance2DGetNormal.cs",
+            "_guid": "acb22454394ed494e9280f563e42667e",
+            "_checkSum": "2c017e4dba84abffb1fd04404dd8f2c0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/ColliderDistance2D/ColliderDistance2DGetPointA.cs",
+            "_guid": "b952ff5d0280cd742b6f56f434300b74",
+            "_checkSum": "3515466010ea2d8f7c51d297c755ab93"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/ColliderDistance2D/ColliderDistance2DGetPointB.cs",
+            "_guid": "b9200017ad5380140a9a09686927f23a",
+            "_checkSum": "962279e2647a0823d8d860033fd31d98"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/ColliderDistance2D/ColliderDistance2DSetDistance.cs",
+            "_guid": "8acf6fb53fd8ba149893c7b9bd151eea",
+            "_checkSum": "98fc1207bb8c3f529f6e1bc4077a0b22"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/ColliderDistance2D/ColliderDistance2DSetIsValid.cs",
+            "_guid": "963bd5af4afac9c4f88b970cfdece64e",
+            "_checkSum": "863f0c39aec26a3194eb0776af4d3151"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/ColliderDistance2D/ColliderDistance2DSetPointA.cs",
+            "_guid": "6b0c07cb887befd4cafb1b08fcc6bcc5",
+            "_checkSum": "5e830965dbb06d2a70b92d53eae9b956"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/ColliderDistance2D/ColliderDistance2DSetPointB.cs",
+            "_guid": "22e625b2acc415444a3293b04fad258e",
+            "_checkSum": "9c7ad0f0aa0a81fd1e51af4702c29a36"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361513460699
+}

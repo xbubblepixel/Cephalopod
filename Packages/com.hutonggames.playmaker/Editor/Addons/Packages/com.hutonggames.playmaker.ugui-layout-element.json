@@ -1,0 +1,73 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.ugui-layout-element",
+    "_displayName": "uGUI Layout Element",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/LayoutElement"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to manipulate a Layout Element.",
+    "_description": "Normally Layout Elements are setup in the Unity Editor, but you can use these actions to change settings at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/script-LayoutElement.html",
+    "_icon": "UI",
+    "_tags": [
+        "Actions",
+        "UI"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/LayoutElement/LayoutElementSetFlexibleHeight.cs",
+            "_guid": "6850bec53ebab3c4e9ff14c8059529bb",
+            "_checkSum": "bb08aa2e2f4d7eebec3264fd63c45d30"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/LayoutElement/LayoutElementSetFlexibleWidth.cs",
+            "_guid": "0574e32cc65802842a2bd02a13c3bda6",
+            "_checkSum": "c3a873530f94e0bb36ee7a058fb9e593"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/LayoutElement/LayoutElementSetIgnoreLayout.cs",
+            "_guid": "36046c58465180541815bd5792547883",
+            "_checkSum": "8983d22b6345a8b7a9b7003415295159"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/LayoutElement/LayoutElementSetLayoutPriority.cs",
+            "_guid": "190d05dffc7b2074d86695d29002e998",
+            "_checkSum": "ba70d90586b595c13828a577eb223d89"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/LayoutElement/LayoutElementSetMinHeight.cs",
+            "_guid": "cbef6235c41d2db4a9ade10bca336487",
+            "_checkSum": "c8472e0cfc81f360f984068b56867e50"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/LayoutElement/LayoutElementSetMinWidth.cs",
+            "_guid": "882c23eb324509b4d8a4255038ab5460",
+            "_checkSum": "0b5b19690054155365f6dc9158f8d1dc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/LayoutElement/LayoutElementSetPreferredHeight.cs",
+            "_guid": "1df63d25b1dbfa24d8a6706565d3fff5",
+            "_checkSum": "25f9c4e47c7ad790a0fea17fcb083d17"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/LayoutElement/LayoutElementSetPreferredWidth.cs",
+            "_guid": "d7b542e40cf217a4c8f44fc983acb91d",
+            "_checkSum": "945e8d6d362391b4e2b1bf2feb6fa1a3"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361646761169
+}

@@ -1,0 +1,273 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.vehicles",
+    "_displayName": "Vehicles",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions for the unity Vehicles module.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/UnityEngine.VehiclesModule.html",
+    "_icon": "Physics",
+    "_tags": [
+        "Actions",
+        "Physics"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Variables/WheelCollider.cs",
+            "_guid": "f52659f1bf3d03344914d7f2b571a3bd",
+            "_checkSum": "1b6d19ae7ada94094a8da04b01e35d2a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Variables/WheelFrictionCurve.cs",
+            "_guid": "cec4559ed9cb77d4c862528198d11a4e",
+            "_checkSum": "da964f26d070bb185e42c064c96f1a15"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Variables/WheelHit.cs",
+            "_guid": "ea4c0e367115903469a072d7eccb3a6e",
+            "_checkSum": "ccf1a9c0b1b0402414f97495a7073bbf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Variables/WheelJoint2D.cs",
+            "_guid": "0a36a6bd7a311b94c856e2e62e253a8a",
+            "_checkSum": "bcf583381c286c96bc92a7a66e1fb091"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderConfigureVehicleSubsteps.cs",
+            "_guid": "4c08b89eca01fc844934f679dc1c6414",
+            "_checkSum": "ab77188701ca3f4b165234f5ccb2528d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetBrakeTorque.cs",
+            "_guid": "d40de88da59a9f54a817325b8d55355e",
+            "_checkSum": "c2c2b876c2572710ceebf0f98a7135e3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetCenter.cs",
+            "_guid": "292f91f05da59da4db0b3bb079bdf583",
+            "_checkSum": "ac2665f547ca40ffebe1321de01bfc5d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetForceAppPointDistance.cs",
+            "_guid": "693fce99b624c7b4a87d219d637cec88",
+            "_checkSum": "4a56513b93c4b40a469905ccf299ee02"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetForwardFriction.cs",
+            "_guid": "3f31a8a3358f44dba83179eba15362a8",
+            "_checkSum": "204fd81d09bf3b3732281f59be771455"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetGroundHit.cs",
+            "_guid": "aadab06439d14f1c812f729e87d38198",
+            "_checkSum": "bf94dece1acfa0f200d9376e5fca6a89"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetIsGrounded.cs",
+            "_guid": "0bcd842ba6773bd4598032caba89621e",
+            "_checkSum": "72bbc73df1b182bf4e698962b0eb5565"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetMass.cs",
+            "_guid": "3bc4cbc0408280142b42dbbf9b17e4ee",
+            "_checkSum": "ca85d970f2dc1e244cf25054b9a8e8d3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetMotorTorque.cs",
+            "_guid": "25bf5d64e2ab5e64c9a5cb91103e7dee",
+            "_checkSum": "8c9ad444c95ebac03d5a9fe55627e13e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetRadius.cs",
+            "_guid": "51453939232bc6640a0db864c6efc400",
+            "_checkSum": "f707f12b33fe1ddd07f4acd23a0d9507"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetRotationSpeed.cs",
+            "_guid": "8afd943a413087c46975770018bacd47",
+            "_checkSum": "9be890200b5c2fbe751ac37227957b1b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetRpm.cs",
+            "_guid": "4b6a4b76c8ef1034e8815b34b8430940",
+            "_checkSum": "255869395d87a13879df53ed76a28100"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetSidewaysFriction.cs",
+            "_guid": "36c9cfc549f244dcb2f608bbba138c3a",
+            "_checkSum": "30c74271b95c8215433bd9ab668d6af4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetSprungMass.cs",
+            "_guid": "32f3466983177634aa5f1ae3137eee56",
+            "_checkSum": "e9fa2cb6d45ee0d410e087b13ebfa16d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetSteerAngle.cs",
+            "_guid": "735e67dd20220874e92c43987c5cf508",
+            "_checkSum": "541223f15efef46711ea1838402db44e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetSuspensionDistance.cs",
+            "_guid": "04f2518dc8d311d4880b0d6aeee444d2",
+            "_checkSum": "d99eb0dac59379875f51107951b68554"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetSuspensionExpansionLimited.cs",
+            "_guid": "d1504d5bb9b352641ac45775aa2ce88f",
+            "_checkSum": "ad5faee12b3774eb8a75dc03b1b44c7e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetWheelDampingRate.cs",
+            "_guid": "20c53937525aede4c86d07d42bcaeecc",
+            "_checkSum": "1df5b51ce0b886dc3de9908ee1649554"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderGetWorldPose.cs",
+            "_guid": "3b6312b24ad741478012974a6f704467",
+            "_checkSum": "31ce273bb8c49aea91ba4fea94340d5d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderResetSprungMasses.cs",
+            "_guid": "3a6011e94da40ef44ae2694e0c5c8217",
+            "_checkSum": "8300df9f9f78568be7ee55efbdbb481d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderSetBrakeTorque.cs",
+            "_guid": "d89e4486b67f5174fa538ef3cb444d1d",
+            "_checkSum": "bf8271a50d52807c6efec42b745dd7f8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderSetCenter.cs",
+            "_guid": "36ade2e89fc1a93458cb3d5d78da19ed",
+            "_checkSum": "9c4e9ca5708f42f9129aae3e7e4d5dfc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderSetForceAppPointDistance.cs",
+            "_guid": "f177d21dc24d58841be1ad8649c9ef33",
+            "_checkSum": "17c719c08348b9895d6b3c80316f2f36"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderSetForwardFriction.cs",
+            "_guid": "83cd3e70a5a04b36885a1f706b2837c6",
+            "_checkSum": "e624efa8202fd8f2489b74edcb919ffe"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderSetMass.cs",
+            "_guid": "e0b23f78bde41b842b3ecb950c3c1b9b",
+            "_checkSum": "2ed5fe185299c8b67952fd39a8731ea9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderSetMotorTorque.cs",
+            "_guid": "a523813912fa29847ab75ba66b34683e",
+            "_checkSum": "a1f4b6315e47f32dea14288a9df79a65"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderSetRadius.cs",
+            "_guid": "d2a0bb1ff0f28254f940d4a780b5c825",
+            "_checkSum": "06518f1e1194fc6489009b54005030b6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderSetRotationSpeed.cs",
+            "_guid": "498832420be461849b68b2447830dfb5",
+            "_checkSum": "b381f76805efa22b0d7daf4861b4174f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderSetSidewaysFriction.cs",
+            "_guid": "251786378f244ef18aa855f47878889f",
+            "_checkSum": "7ced11d42087548d0df6a152000c3e83"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderSetSprungMass.cs",
+            "_guid": "b124b972b3d67114c8d7cb0a6bbe0026",
+            "_checkSum": "fa46849466219bc4f2e3103c76231a5e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderSetSteerAngle.cs",
+            "_guid": "0865c7682c36f90439331b989ba23656",
+            "_checkSum": "e7d2333a30a17964d03e90019174b31b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderSetSuspensionDistance.cs",
+            "_guid": "35736660a90538844850d070c013a3eb",
+            "_checkSum": "39ee2fdc1551c05afabb7bcb7fe29c94"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderSetSuspensionExpansionLimited.cs",
+            "_guid": "9ea3b30f00a05484abb6838e234bb89e",
+            "_checkSum": "4c3fd5b5ae1199894c92af464e5985ac"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelCollider/WheelColliderSetWheelDampingRate.cs",
+            "_guid": "5d79243fbda5b7649af37a06ead119f3",
+            "_checkSum": "fcad38d6485e7be38561408e8e71c02c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelFrictionCurve/WheelFrictionCurveGetAsymptoteSlip.cs",
+            "_guid": "d17d14820ee8e0e4586f133d55df1205",
+            "_checkSum": "235bbf24b71b0523941c1ee7e5d13422"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelFrictionCurve/WheelFrictionCurveGetAsymptoteValue.cs",
+            "_guid": "54523658e37956a44b5863f1c5d1370c",
+            "_checkSum": "6d202939b114cca6b4ad37e6b3138fe6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelFrictionCurve/WheelFrictionCurveGetExtremumSlip.cs",
+            "_guid": "551abc3e0b2721c469376e37e23daffa",
+            "_checkSum": "17d141791f567eb31b9282ed8cd00972"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelFrictionCurve/WheelFrictionCurveGetExtremumValue.cs",
+            "_guid": "031ef7b99f1df5746ab1af093968c826",
+            "_checkSum": "7afd900e638fb0cfcee4515dc67a6788"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelFrictionCurve/WheelFrictionCurveGetStiffness.cs",
+            "_guid": "4cb0b76f19f810b42aa4ffb285b20632",
+            "_checkSum": "2827510da5a1f2b2dcf7c756a4e0e6ac"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelFrictionCurve/WheelFrictionCurveSetAsymptoteSlip.cs",
+            "_guid": "9fe1ae1ed8fd76d4d97b39ae176b6520",
+            "_checkSum": "79dce4fde8f5082cff3babbb465d1f9e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelFrictionCurve/WheelFrictionCurveSetAsymptoteValue.cs",
+            "_guid": "a6f5a2df14e210c43928df48572c5c91",
+            "_checkSum": "273cd100699044f20a6a30e384c3c795"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelFrictionCurve/WheelFrictionCurveSetExtremumSlip.cs",
+            "_guid": "51769b64cfa81cf439de0c3d51df2f7c",
+            "_checkSum": "2452e08fde7d85cd605cd4d1dbf170cb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelFrictionCurve/WheelFrictionCurveSetExtremumValue.cs",
+            "_guid": "44ff0413be741fa4fbe5223079a0c44f",
+            "_checkSum": "fa01836c6e4e13127be0f30df6c83647"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Vehicles/Actions/WheelFrictionCurve/WheelFrictionCurveSetStiffness.cs",
+            "_guid": "d9e7e63a15fbb4245b865c0cb815a064",
+            "_checkSum": "5f5aaa4f41baa9db22ccd27f126fca21"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361673389750
+}

@@ -1,0 +1,103 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.keyboard",
+    "_displayName": "Keyboard",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "InputSystem Keyboard actions.",
+    "_description": "Normally you would use PlayerInput and Actions for more flexibility, but you can use these actions to access the Keyboard directly.",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.Keyboard.html",
+    "_icon": "InputSystem/Keyboard",
+    "_tags": [
+        "Actions",
+        "InputSystem"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Actions/BaseKeyboardAction.cs",
+            "_guid": "3564b5cf8dff489091b03f9d5d7f5cc1",
+            "_checkSum": "1be60b11c000ce48cb768773431085c5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Actions/KeyboardCheckAnyKeyIsPressed.cs",
+            "_guid": "f3da175e1ab147a69ee07444535eb506",
+            "_checkSum": "f44fd091b92151d5b6fd6bb7d9979985"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Actions/KeyboardCheckKeyIsPressed.cs",
+            "_guid": "26563a1962a6451c92e80b879d8f8ba5",
+            "_checkSum": "eeb4301829ae38c0891943bcb205c09f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Actions/KeyboardCheckKeyWasPressedThisFrame.cs",
+            "_guid": "63da81d80027446fb587bf4afaa239e7",
+            "_checkSum": "f95ec4eafee6d4ce7ac202a05649db0e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Actions/KeyboardCheckKeyWasReleasedThisFrame.cs",
+            "_guid": "57e578c82b2d42e6bf353f0a16526c99",
+            "_checkSum": "a5c62e4d8cecf9c7be4fefab0fc3cd79"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Actions/KeyboardGetKeyboardLayout.cs",
+            "_guid": "b21b62cecd8925640acdbbe9177074dc",
+            "_checkSum": "987f08128ce2fb9d695cfcb175846785"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Actions/KeyboardGetKeyCount.cs",
+            "_guid": "02dbf94d2b59bee429135b4d6b4f1c08",
+            "_checkSum": "a7c512777c0bc6154cf53b3b6bcd18e5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Actions/KeyboardOnTextInput.cs",
+            "_guid": "50e0161cb00b2c047927fcbce94642cb",
+            "_checkSum": "37bcf60e2ff50c21997a205be6e35a5c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Actions/KeyboardOnTextInputEvent.cs",
+            "_guid": "4cd31a0c49684d045aa602db1f08b130",
+            "_checkSum": "9fb6686621efe689e96dc2a72db032a9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Constants/KeyboardCurrentValue.cs",
+            "_guid": "8959479cd1bf4b2d84b7bb3172de4c78",
+            "_checkSum": "c1966c11d8233b61dcbacd27ecf9bafa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Variables/Key.cs",
+            "_guid": "0d8fca16a8d0e714e9b6eddaea5b837e",
+            "_checkSum": "39d627410485d3571b3c8900193c2589"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Variables/Keyboard.cs",
+            "_guid": "3cb85264599f4efc985de4193c71c8d6",
+            "_checkSum": "044eb783cc98b9820dbd5ceb93aac7d7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Actions/IME/KeyboardSetIMECursorPosition.cs",
+            "_guid": "649b29530eb95a44f85762f7bc33464e",
+            "_checkSum": "ad313e5f045203540ab7881395dac468"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Actions/IME/KeyboardSetIMEEnabled.cs",
+            "_guid": "c4824af256e4ec54daab967f59c4594e",
+            "_checkSum": "d032c9369a93bdf6cf1f87bc1bdead04"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361404848326
+}

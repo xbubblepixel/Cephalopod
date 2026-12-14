@@ -1,0 +1,736 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.samples.invaders",
+    "_displayName": "Invaders Game",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Assets/Samples/PlayMaker/Games/Invaders",
+        "Assets/Samples/PlayMaker/Shared"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "The classic arcade game made 100% with PlayMaker.",
+    "_description": "# Invaders\n\nA retro alien-invasion shooter inspired by the classic arcade game Space Invaders.\n\n{height=300}![screenshot](Packages/com.hutonggames.playmaker/Editor/Addons/Packages/com.hutonggames.playmaker.samples.invaders.jpg)\n\n## Features\n\nThe sample shows how to:\n\n\n- Build a wave of enemies using prefabs.\n- Use input to control a player spaceship.\n- Spawn bullets and detect collisions.\n- Periodically select a random invader to shoot back.\n- Set difficulty progression using a DataTable.\n- Save/load high scores using a DataTable.\n- Track player lives and score.\n- End game when out of lives.\n",
+    "_helpUrl": "",
+    "_icon": "GameIcon",
+    "_tags": [
+        "Samples",
+        "Games",
+        "Physics",
+        "2D"
+    ],
+    "_requiresTmpEssentials": true,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Documentation.asset",
+            "_guid": "08f258b54cc1265439c91eef3df7559d",
+            "_checkSum": "ae69bd12c0b5f866da3401549f2b4c53"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Invaders.asset",
+            "_guid": "991f6e3b28540a848b7195bb90d20418",
+            "_checkSum": "6e2ac4e82f92f26e65d0e02f19d895ca"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Invaders.unity",
+            "_guid": "efdc95f15b0a05448bde5ae59cfee293",
+            "_checkSum": "983944a8dab2f9dfa74cc1b84e0c5845"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Audio/explosion4.ogg",
+            "_guid": "542951c0276626547965d2c8b195895f",
+            "_checkSum": "69150f757458327a608485fd159e4fb4"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Audio/explosion5.ogg",
+            "_guid": "cba0fa417d9c2d247a73bff7425ed78e",
+            "_checkSum": "d1135a05729847110b147556358e73e8"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Audio/gameover2.ogg",
+            "_guid": "0956dde544e8ea74c802d2e9310803f5",
+            "_checkSum": "b5c67cf1bdbe85a626c08efeab214378"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Audio/hit2.ogg",
+            "_guid": "b98abcbaef8ed5342b43d489c850ea76",
+            "_checkSum": "cde02a627d414216d0e7dd63ba4cb4c6"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Audio/jump1.ogg",
+            "_guid": "4549bd0c973be9148b4cce2e50caf7be",
+            "_checkSum": "d407cba35e0d7bb115a0a95a6be13437"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Audio/laser2.ogg",
+            "_guid": "6abe31bafccadf64fb1ec96d0d879af6",
+            "_checkSum": "ef73670e8fd1a8b14ce2d87b69501e60"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Audio/laser4.ogg",
+            "_guid": "2ab3a5c3832024e4baf53553d3f9cc12",
+            "_checkSum": "4fb1a2d15b0fc55bbb177e70b7f4beb6"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Audio/License.txt",
+            "_guid": "b7eeae6bc644eb34aac786d583437e2b",
+            "_checkSum": "f187501ff0dbf2fac790471752c6ca39"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/DataTables/HighScore.asset",
+            "_guid": "4c63e85be27b806438fb209c78d7286d",
+            "_checkSum": "b0b5493580cc9e6b03b28e182aa74e77"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/DataTables/HighScores.asset",
+            "_guid": "07cfd40550f613b419335575ea2cf4b8",
+            "_checkSum": "39c94ad1a046874f48ba6373b1b9e87e"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/DataTables/Progression.asset",
+            "_guid": "4a0caaebb29a44048a6d03719f6662ad",
+            "_checkSum": "36f00d0b5f3bcd45ef3ea9112c36b820"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/DataTables/SpeedLevel.asset",
+            "_guid": "ca7e0416b4678834781eb96c054c44e8",
+            "_checkSum": "94107ec27df0de105e1d486a52531054"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Fonts/Kenney Pixel Square SDF.asset",
+            "_guid": "813606dda881ba24c8c07a8556c3476b",
+            "_checkSum": "ec8ded976e27144983463370a8015fcc"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Fonts/Kenney Pixel Square.ttf",
+            "_guid": "ba75a9d163fbfea4294fb4cf5b426ead",
+            "_checkSum": "145081bc8ea2a9fd3f68c1b492a15953"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Globals/AddPoints.asset",
+            "_guid": "1f217a702e4937f4c8e7db058ac48f81",
+            "_checkSum": "fbda0152c3bf093990bd5ce91a1a0f3f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Globals/Cooldown.asset",
+            "_guid": "b1212bd61a3adfd41beb3e8b52eb70b1",
+            "_checkSum": "c610be1936761c72cfe80f07980a2cfb"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Globals/ExtraLife.asset",
+            "_guid": "246a50d003dfdf94a963a12abaceb8fa",
+            "_checkSum": "c76707c8868e0bc6a9de9ac83e52e154"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Globals/GameOver.asset",
+            "_guid": "79cebe95fb6fd714abf37a23b94b41a2",
+            "_checkSum": "43e50ab8aeef73d89c0c276bb626ae99"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Globals/InvaderDied.asset",
+            "_guid": "edaf88417b759f94c886efc7e5fe6821",
+            "_checkSum": "fcaad426d6630b49c4170bd3c6373007"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Globals/Level.asset",
+            "_guid": "b667358b1bf9d484a86ac7b339a21023",
+            "_checkSum": "370d9dac30aa5fd6c1a0137c660d9f4e"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Globals/Lives.asset",
+            "_guid": "d6d7294c035e6144387f0009a9446631",
+            "_checkSum": "7380f56b1934c7435a608718ecf6ffaa"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Globals/Move.asset",
+            "_guid": "0a4a1704a112c3c4f9fc0b99718aa4e1",
+            "_checkSum": "924d25305294bdf8a4c1b02471d815c8"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Globals/MoveDown.asset",
+            "_guid": "7d24d5fbcc3b97e48a70cf2807725951",
+            "_checkSum": "c2bb419abd6b04334feceddae610c061"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Globals/NextLife.asset",
+            "_guid": "c6578d2aeefb95e4193e2762b756324a",
+            "_checkSum": "67b962e76a8427da0397e7ce107c5ef4"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Globals/PlayerDied.asset",
+            "_guid": "0271a7035e3ce0c4fad77f810169dded",
+            "_checkSum": "127951acb825a12ab2f176091ea38e11"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Globals/Score.asset",
+            "_guid": "716baced678d39046bce7aa1ccad9802",
+            "_checkSum": "60393565da47e28dfceedca5bac11244"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Globals/StepDelay.asset",
+            "_guid": "0d6db35c5f0ce4f43890ae32829ea58f",
+            "_checkSum": "9b6af7abdd8fd4dd056191fd0f77a2b0"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Globals/StepHeight.asset",
+            "_guid": "28e2335e5e6818d438180d423f7ea8be",
+            "_checkSum": "6bbdbc25e1fb34610b373974af86a22f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Materials/RenderMaterial.mat",
+            "_guid": "90508465b12b633459e14963de3cc93a",
+            "_checkSum": "cb9db9cf3b190d1199d01c2e0298ad05"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Materials/RenderTexture.renderTexture",
+            "_guid": "99e530afa9123884c9d6b2e574565a26",
+            "_checkSum": "5c21d34f8455e872ae5087fb7c9cddf0"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Prefabs/cannon_bullet.prefab",
+            "_guid": "db1c64d098b4c114696bff9e6b6b2be4",
+            "_checkSum": "b26f547043e71c5e23b81f32269edaef"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Prefabs/high_score_row.prefab",
+            "_guid": "6b50b23b66331e740a7f80fee796d8b3",
+            "_checkSum": "4edb6194d65ac1671a72c1e0711a4eb4"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Prefabs/Invader.prefab",
+            "_guid": "fd1482f647236f846bff963a2d126c4a",
+            "_checkSum": "919d5fb9124ea1386948af72d66f9300"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Prefabs/Invader2.prefab",
+            "_guid": "098935f57f3e86044b4a2b7d149f1bbb",
+            "_checkSum": "0799c7f4076bdc4600ca13008f1c642c"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Prefabs/Invader3.prefab",
+            "_guid": "e001831534bf8ea4296787cfabc91193",
+            "_checkSum": "edfac865fccf4daa6158611fa4017735"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Prefabs/invader_bullet.prefab",
+            "_guid": "e9da676a95361ff4b9a476db6c6eb87b",
+            "_checkSum": "8b928d3061fd5bc07dcabb3bee2a0f6c"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Prefabs/invader_explosion.prefab",
+            "_guid": "4a9c50f2422e9d944b014c8dc9686157",
+            "_checkSum": "5b452fb38e971cb977ae487fe04a8db8"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Sprites/cannon-bullet.png",
+            "_guid": "bca7e36dece2a554ea9bd61f5f0ae196",
+            "_checkSum": "24c5f623a5170ce75eef09cc4872e73a"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Sprites/cannon-explosion.png",
+            "_guid": "210f0676e52eabb45b50cd9e5681d4ad",
+            "_checkSum": "56aadef8c59e0144feca98dfcc11be97"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Sprites/cannon.png",
+            "_guid": "19d7489e75fb7264186b358d31e33b4a",
+            "_checkSum": "647e99bdaa995c7c98533e7c1815f1ae"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Sprites/invader-bullet.png",
+            "_guid": "4165325226a0f7c43a7adbd918ad8562",
+            "_checkSum": "0ba32b125739518df316f12bb94b061f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Sprites/invader-explosion.png",
+            "_guid": "6c209c5708164994f9afe90ee90e342c",
+            "_checkSum": "baad1e0f900baf9f867fd90a011c65da"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Sprites/invader1.png",
+            "_guid": "5828bae5dab3dee44b6e8f06c14a10b3",
+            "_checkSum": "f2639f0e74263b29f6e4cd1b9fe2c9bc"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Sprites/invader2.png",
+            "_guid": "9ca5287f486968745bbf7d9b9368fcfe",
+            "_checkSum": "88b76632ab0627014ca7a9b4b1b4d2d9"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Sprites/invader3.png",
+            "_guid": "e623fe63d7a5af940a6df830109083cd",
+            "_checkSum": "7f94852a4876c74a0a5f840da387b1dd"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Games/Invaders/Sprites/life.png",
+            "_guid": "feeffa252ded1e74d8f02ae0d0232d0f",
+            "_checkSum": "4af88d5d7913d07d53f13fd59d74a4b8"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Readme.txt",
+            "_guid": "1e791f30eb3e9d84e84f065801a5e960",
+            "_checkSum": "f82b5a4cbaa2c47f63b84edbe3d5bf5d"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Samples.asset",
+            "_guid": "ee5f617a22ae3614793f6ae5d52cc6ba",
+            "_checkSum": "1bb046eb4d51a8288557c70a5f61af07"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/beep.mp3",
+            "_guid": "f2e8a6a4e637a3e47a3825fc1cbdd7f0",
+            "_checkSum": "17ce0037a19ac7ca0f66bf80cb3eddaa"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/dataChirp.mp3",
+            "_guid": "d356acd0857defe44993ff1b59654fe3",
+            "_checkSum": "a11207e31c18ccc68569e8446ffa7d64"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/doorServos.mp3",
+            "_guid": "fe51bc757964761458c6d5b6fc899d7e",
+            "_checkSum": "fbfb470edcc97c9bf61d6cd46e770a86"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/pressurePlate.mp3",
+            "_guid": "7d5d54edd899d644e8995de4d63baea2",
+            "_checkSum": "9895286c39e7440dcc3b921879ca45a0"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/SampleAudioMixer.mixer",
+            "_guid": "1665e9ccdc7e04d4c91405e69a0198ab",
+            "_checkSum": "74a74291a9bbbd00ec32aebe4cb06271"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/shortAlarm.mp3",
+            "_guid": "46c2c82b71852604f90f60d57bc9e4d1",
+            "_checkSum": "27115bdaedc138bbf215d834a8bbfdaa"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/shortBeep.mp3",
+            "_guid": "f8b7b72fcd4468b4288f6f86b3064f50",
+            "_checkSum": "a752a3ab3b115549133bf60e1597b455"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/success.wav",
+            "_guid": "3992fab729161bd4c80bb597a0dcdd42",
+            "_checkSum": "bd5aa70b8142da7a08f9b4c4b2a9d818"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/synthBeep.mp3",
+            "_guid": "3c689c46bcf2d8b4fae30f3169e72aa8",
+            "_checkSum": "36a5fc181a8bcfe1ac698770c6f82a1e"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/Lato-Black.ttf",
+            "_guid": "76348cbe618aaf24685419c3d653a07b",
+            "_checkSum": "e631d2735799aa943d93d301abf423d2"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/Lato-Bold.ttf",
+            "_guid": "42efd3313ae7c0448a792a49e622525e",
+            "_checkSum": "85d339d916479f729938d2911b85bf1f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/Lato-Light.ttf",
+            "_guid": "54ee4b17b85421342a80262adfa1c9f1",
+            "_checkSum": "2fe27d9d10cdfccb1baef28a45d5ba90"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/Lato-Regular.ttf",
+            "_guid": "84a15c2272c6de849816aa30935f3896",
+            "_checkSum": "2d36b1a925432bae7f3c53a340868c6e"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/Lato-Thin.ttf",
+            "_guid": "94af4a26a50b2a4439d9a26e1141c1f9",
+            "_checkSum": "9a77fbaa85fa42b73e3b96399daf49c5"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/OFL.txt",
+            "_guid": "f022cc97c71d75940a9f2ca64f4418d8",
+            "_checkSum": "39591640d6982378c43eba1db4b68e12"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/PM - LiberationSans SDF - Fallback.asset",
+            "_guid": "528c8856f21cc8b42bf5158fcb8dedb3",
+            "_checkSum": "569a29093b0a8f4eff204f8f60053ccd"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/PM - LiberationSans SDF.asset",
+            "_guid": "3b973c8e584b61e4784fbee61a60a21a",
+            "_checkSum": "1cba380f9f93e0f6bf756ed162c18a9e"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/Roboto-Bold.ttf",
+            "_guid": "144b338c0044550479b6d8ac7872fe73",
+            "_checkSum": "ee7b96fa85d8fdb8c126409326ac2d2b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Checker.mat",
+            "_guid": "fddf13eac51d6c04da368778921c9bae",
+            "_checkSum": "9cf2cfdfd2564166590696788c03ec97"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Default.mat",
+            "_guid": "f7bbdc9c6dbee914d811845bdd27fec0",
+            "_checkSum": "deec2a996e1c3b362c97eeec79e61567"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Grid.mat",
+            "_guid": "45d6431d5737c9942aab2ea5f40f4fa8",
+            "_checkSum": "1eed8c1fc0b5d52845007fdb5a2460bc"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Ground.mat",
+            "_guid": "78d9bf08434302945a528d19f61d0c68",
+            "_checkSum": "22ead9ec257a2e036cc39d4e67c76829"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Laser.mat",
+            "_guid": "74e31ab6eaff9604086b8bfb2f5ac9e6",
+            "_checkSum": "351dc65df041b594d17421e07e26dab9"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Player.mat",
+            "_guid": "660ac48001db659448315c97245df61a",
+            "_checkSum": "d7af685fc822061e8d5e85ab8a13050f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Red.mat",
+            "_guid": "0958838b7ccb9b846bf5bf4f107530ba",
+            "_checkSum": "6d1684c571298d52f0ba8cc5dab9a317"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Skybox.mat",
+            "_guid": "e9b1a22031bea8e4785888857a897c00",
+            "_checkSum": "5fefc95ed4d7e1b20bdd04eff875292b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/SkyboxDawn.mat",
+            "_guid": "342cf32b16983a94faf9f63c0535b269",
+            "_checkSum": "b9e8c6756cd989fcfc51e8efb1baafd2"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Models/Floor32x01x32.fbx",
+            "_guid": "de0de8b009a1acd42846fe9db10fe150",
+            "_checkSum": "c09fa117a2e78f146bb8134508d61cb5"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Models/Hill32x07x32.fbx",
+            "_guid": "5cacea182896d0d45a3e56e31cb505e2",
+            "_checkSum": "d06500a0273195b0d981cf0df174792f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Physics/NoFriction.physicMaterial",
+            "_guid": "23e5aa8fa6a583949802532a1b73fee2",
+            "_checkSum": "cded2b73c0531b2d9e594ec010f8da5f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Physics/NoFriction.physicsMaterial2D",
+            "_guid": "db0bdc520e4f01a41bfa0d2954842661",
+            "_checkSum": "c4475fa5a0bc8b4d117ca1232ff0b01f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/AutoUpdate.prefab",
+            "_guid": "23da1eef7a529f446b1d8373caa22239",
+            "_checkSum": "1cacfc82c029079a194ebacc1a794f0c"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/Cube.prefab",
+            "_guid": "583d6eb741ffa524395dc0e13b74c1a2",
+            "_checkSum": "36a5bbef629da48ba2a5ea78895852b2"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/EventSystem.prefab",
+            "_guid": "2e16bc28d47957841b658e2b5e980dae",
+            "_checkSum": "006f76dd746ad740bf89cd640b911d6e"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/Floor32x01x32.prefab",
+            "_guid": "e8abf9f0f83d0a244ba8d3e71b5334b9",
+            "_checkSum": "a6cb37ee0e57a870910c5c07fe780969"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/Hill32x07x32.prefab",
+            "_guid": "295074861b42b3043bc8cbc09e918e56",
+            "_checkSum": "4a94a4c09bd234703f58becf1cf2ac3d"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/RadarBlip.prefab",
+            "_guid": "b0178bbc0dda35d4787bc07426038800",
+            "_checkSum": "7f368a7d266174583eaf84510223e885"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/Stage32x32.prefab",
+            "_guid": "64354fef861314c4c9e8e470494fa5f3",
+            "_checkSum": "cb65539a0dc9f9853d0b751f33b2e695"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Scripts/AxisBillboardRibbon.cs",
+            "_guid": "55ce84e98fff3f1468a589458f2545b7",
+            "_checkSum": "5334a19e7eeffa4623c907b7cbd0b958"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Scripts/PlayModePhysics2DSetup.cs",
+            "_guid": "5f2fa1a23f5d49a3a6659a4d3ff95e2f",
+            "_checkSum": "81f7c7517bf1847df90e591df5b72c6b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Scripts/SimpleFaceCameraBillboard.cs",
+            "_guid": "8194cd5718cc4629a0670c4b14d364c1",
+            "_checkSum": "cf3073eaf84f5a3e3ac75905f66f2cf7"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Scripts/SpriteNearFade.cs",
+            "_guid": "3a0c97bf5bdd480790fea80ef055b59b",
+            "_checkSum": "b4ff67032827d43ea8a3e9230305ccc1"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Shaders/DistanceFadeParticle.shader",
+            "_guid": "5911c31b8fe44662b71a5ca0e4401c8c",
+            "_checkSum": "045c2b021f1a83ccdafc441f6e349c34"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Shaders/DistanceFadeStandardDither.shader",
+            "_guid": "e32711c84d9641afb5d59a5fb19de20c",
+            "_checkSum": "be44f58c313661d52a34b8029fcd7a1b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Shaders/Skybox Gradient.shader",
+            "_guid": "8b20b5c1b1c710d4da9e67331b096e31",
+            "_checkSum": "4566804149b4495a5e1d5b6026f77909"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/ChopCircle.png",
+            "_guid": "39220fd80b39dd44a96de8693c4eee7c",
+            "_checkSum": "6ca29670ba230e243bc8e5a5d8d2f7e7"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/ChopSquare.png",
+            "_guid": "409e07c936448a541b7fe5e19136841a",
+            "_checkSum": "ab8176ea0e80508377687e2d39a1bd93"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/FilledCircle.png",
+            "_guid": "beb01e11cc8b2784c9dc20f845348db1",
+            "_checkSum": "df951fae597e49963f5ed99a75ad1c02"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/FilledSquare.png",
+            "_guid": "604db4374a8a1a14e86d4b59df5ff081",
+            "_checkSum": "3a467d61bd583a03ce4950bbf3b83b2b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Textures/checker.png",
+            "_guid": "01d8784180eb8ea4dbe826f07e471b18",
+            "_checkSum": "76f41ee6a3f97b92890886951cac774c"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Textures/Grid.png",
+            "_guid": "dda43d596acd98a4b940ebcec5c510b9",
+            "_checkSum": "7c18af9b79ce4a58ca2db56123b186e2"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Textures/GridBright.png",
+            "_guid": "83e8d34777238f1439158c659ed2d4cb",
+            "_checkSum": "d571d666138fa79484fb9794c8c57cdf"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Textures/SolidWhite.png",
+            "_guid": "5921146df0c6d27448c69ea18ea1ed84",
+            "_checkSum": "0c987eb8aa29df0620678b1c6ed23ee4"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Textures/Transparent.png",
+            "_guid": "dc52f68efbe025248b5bdcfcb7150e2a",
+            "_checkSum": "265145c064b8d066d4fcbf72a04f7165"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/URP/Checker.mat",
+            "_guid": "a6dfc9b8b030f444f9bf9a8bb95e4ec4",
+            "_checkSum": "e0277095193c86e0211c1fc00e9a72e1"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/URP/Default.mat",
+            "_guid": "66083b4abef770341991fcbb6828db55",
+            "_checkSum": "e5972691dc8c3091d45dc1f18380f6f4"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/URP/Grid.mat",
+            "_guid": "75a649f7bc2340247b338440bdb19ebe",
+            "_checkSum": "65881387487da380b25f09bf3075ff5b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/UI/Info.prefab",
+            "_guid": "212b8995053a83e4aa6208246bbaad84",
+            "_checkSum": "f019b61740735448be27f97aed2b2059"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/UI/Title.prefab",
+            "_guid": "13c039b2b9edf494382d0277d57dd8d7",
+            "_checkSum": "0fb70f92746896f5cf4fead311e204a2"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Scripts/Editor/PlayModePhysics2DSetupEditor.cs",
+            "_guid": "4dd52637d24f40ee819dcf69d6886d73",
+            "_checkSum": "e162694ac92bc28a8830145f933e1b42"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Shaders/URP/DistanceFade_URP_LitDither.shader",
+            "_guid": "13297d6c083dc034e826a46df4044c30",
+            "_checkSum": "73f8fed39ea9e12dd7f8ab52bee6881e"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/Characters/ShapeCharacters.png",
+            "_guid": "7492883ae6b6e634c9a445a2e76ca5c6",
+            "_checkSum": "1b0ce3c2a6083e8d6797c7aaa0766f1c"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/ArrowUp.png",
+            "_guid": "74e39b9f04820d84394b7e28e196e851",
+            "_checkSum": "374dcdf7451b807584c0c58b8c2cfc0b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/Card.png",
+            "_guid": "dce7c6101a8a886468de51df84bf41ad",
+            "_checkSum": "a12a6e132dbe9d7cccccd47dff93d0bf"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/CardHighlight.png",
+            "_guid": "0107dbaaaf5b26d44a1c354e06e5b679",
+            "_checkSum": "4f9194cb712cb306d581b92a9a460744"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/info-background.png",
+            "_guid": "6b370e82d0721824d995bdc03451f29b",
+            "_checkSum": "4f420e4b3256fee9c0e61db8e6f8a555"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/Reticle-Simple.png",
+            "_guid": "52973ca95abd7c04896c7920ecb65c6d",
+            "_checkSum": "2daee1f9612ad4863e9ede01c362c15d"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/SprintIcon.png",
+            "_guid": "f08e787a07b26c64d983e842e6d0bb2d",
+            "_checkSum": "d8846aeb3a9198d91ddd3da49250b46a"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/sword_silver.png",
+            "_guid": "84f2f87b85b9f454d963aa0d561f15e0",
+            "_checkSum": "1ad92a48bbc7af56b4897e3242f6f7cd"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/UI-Arrow.png",
+            "_guid": "4871407a71980914ca6f287aadab65ef",
+            "_checkSum": "c36b935e2c77818ee6d9323a7f53a021"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/Kenney/BlueUI.png",
+            "_guid": "c2e093b169260c341ba07dfb96995e7e",
+            "_checkSum": "d791ab7a5a8f5de97d7bd94e02093c8b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/Kenney/ExtraUI.png",
+            "_guid": "f03e9fe579d803544b04726a47d42d48",
+            "_checkSum": "db8bf41719f1eb7f2fa0a2baa7c074ec"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/Kenney/GreyUI.png",
+            "_guid": "fbfe51f381ccd6341a42a1ccb8806ed6",
+            "_checkSum": "f0b1fd3e6d68c0816b2886599d7eb0df"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/Kenney/License.txt",
+            "_guid": "82baf4ad16dac7c4eb10fd0f5b833726",
+            "_checkSum": "7834f429eccd41168be8186cd1460d94"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/Kenney/panel_border_grey.png",
+            "_guid": "e07b108c722d76041b936aa79ff394d3",
+            "_checkSum": "aea30485c7c4f1cda49de7f8ced82e27"
+        }
+    ],
+    "_usages": {
+        "_actions": [
+            "HutongGames.PlayMaker.Actions.Audio.AudioSourcePlayOneShot",
+            "HutongGames.PlayMaker.Actions.BroadcastEvent",
+            "HutongGames.PlayMaker.Actions.CheckFloatLessThan",
+            "HutongGames.PlayMaker.Actions.CheckIntGreaterThan",
+            "HutongGames.PlayMaker.Actions.CheckIntGreaterThanOrEqual",
+            "HutongGames.PlayMaker.Actions.CheckIntLessThanOrEqual",
+            "HutongGames.PlayMaker.Actions.ComponentSetEnabled",
+            "HutongGames.PlayMaker.Actions.DataRecordGetValue",
+            "HutongGames.PlayMaker.Actions.DataTableAddRow",
+            "HutongGames.PlayMaker.Actions.DataTableFindBestRow",
+            "HutongGames.PlayMaker.Actions.DataTableFindRow",
+            "HutongGames.PlayMaker.Actions.DataTableGetCellValue",
+            "HutongGames.PlayMaker.Actions.DataTableLoad",
+            "HutongGames.PlayMaker.Actions.DataTableSave",
+            "HutongGames.PlayMaker.Actions.DataTableSort",
+            "HutongGames.PlayMaker.Actions.DataTableTrim",
+            "HutongGames.PlayMaker.Actions.FloatAddClamped",
+            "HutongGames.PlayMaker.Actions.FloatOperator",
+            "HutongGames.PlayMaker.Actions.FloatSubtract",
+            "HutongGames.PlayMaker.Actions.ForEachListItem",
+            "HutongGames.PlayMaker.Actions.GameObjectActivateSolo",
+            "HutongGames.PlayMaker.Actions.GameObjectDestroy",
+            "HutongGames.PlayMaker.Actions.GameObjectDestroyChildren",
+            "HutongGames.PlayMaker.Actions.GameObjectInstantiateAtPosition",
+            "HutongGames.PlayMaker.Actions.GameObjectInstantiateAtTransform",
+            "HutongGames.PlayMaker.Actions.GameObjectReactivate",
+            "HutongGames.PlayMaker.Actions.InputGetAxisFloat",
+            "HutongGames.PlayMaker.Actions.InputGetButtonDown",
+            "HutongGames.PlayMaker.Actions.InputGetKeyDown",
+            "HutongGames.PlayMaker.Actions.IntegerAdd",
+            "HutongGames.PlayMaker.Actions.IntegerSetValue",
+            "HutongGames.PlayMaker.Actions.IntegerSubtract",
+            "HutongGames.PlayMaker.Actions.ListGetNextItem",
+            "HutongGames.PlayMaker.Actions.Loop",
+            "HutongGames.PlayMaker.Actions.ObjectPoolReleaseObject",
+            "HutongGames.PlayMaker.Actions.ObjectPoolSpawnObjectAtTransform",
+            "HutongGames.PlayMaker.Actions.OnTriggerEnter2D",
+            "HutongGames.PlayMaker.Actions.PauseGame",
+            "HutongGames.PlayMaker.Actions.Physics2DLinecast",
+            "HutongGames.PlayMaker.Actions.RectTransformSetSizeWithCurrentAnchors",
+            "HutongGames.PlayMaker.Actions.ResumeGame",
+            "HutongGames.PlayMaker.Actions.Rigidbody2DSetVelocityX",
+            "HutongGames.PlayMaker.Actions.Rigidbody2DSetVelocityY",
+            "HutongGames.PlayMaker.Actions.Rigidbody2DTranslate",
+            "HutongGames.PlayMaker.Actions.SceneManagement.SceneManagerReloadActiveScene",
+            "HutongGames.PlayMaker.Actions.SendEvent",
+            "HutongGames.PlayMaker.Actions.SpriteRendererAnimate",
+            "HutongGames.PlayMaker.Actions.SpriteRendererSetSprite",
+            "HutongGames.PlayMaker.Actions.TMP_InputFieldActivateInputField",
+            "HutongGames.PlayMaker.Actions.TMP_InputFieldOnSubmit",
+            "HutongGames.PlayMaker.Actions.TMP_TextSetText",
+            "HutongGames.PlayMaker.Actions.TMP_TextSetText__Integer",
+            "HutongGames.PlayMaker.Actions.TransformClampPositionX",
+            "HutongGames.PlayMaker.Actions.TransformGetChild",
+            "HutongGames.PlayMaker.Actions.TransformGetChildCount",
+            "HutongGames.PlayMaker.Actions.TransformGetPosition__XYZ",
+            "HutongGames.PlayMaker.Actions.TransformGetPosition2D",
+            "HutongGames.PlayMaker.Actions.TransformGetRandomChild",
+            "HutongGames.PlayMaker.Actions.TransformSetPosition",
+            "HutongGames.PlayMaker.Actions.TransformShakePosition",
+            "HutongGames.PlayMaker.Actions.Vector2Multiply__Float",
+            "HutongGames.PlayMaker.Actions.Vector2SetXY",
+            "HutongGames.PlayMaker.Actions.Vector3Add",
+            "HutongGames.PlayMaker.Actions.Vector3SetXYZ",
+            "HutongGames.PlayMaker.Actions.WaitForAnyKeyDown",
+            "HutongGames.PlayMaker.Actions.WaitForFsmFinished",
+            "HutongGames.PlayMaker.Actions.WaitForNextFrame",
+            "HutongGames.PlayMaker.Actions.WaitForSeconds",
+            "HutongGames.PlayMaker.Actions.WaitForVariableValue"
+        ]
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361623517313
+}

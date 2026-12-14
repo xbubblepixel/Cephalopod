@@ -1,0 +1,163 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.audio-source-properties",
+    "_displayName": "Audio Source Properties",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions for less common AudioSource properties.",
+    "_description": "In most cases these properties are setup at edit time. These actions allow you to get or set these audio source properties at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AudioSource.html",
+    "_icon": "Audio/AudioSource",
+    "_tags": [
+        "Actions",
+        "Audio"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetBypassEffects.cs",
+            "_guid": "c8de69926f2c63346b2c1dcf90a4fabf",
+            "_checkSum": "f45ef8c9fe89d883745f9ef46e1bd28b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetBypassListenerEffects.cs",
+            "_guid": "8c4ec40ceef29294684f635ed0643148",
+            "_checkSum": "614ff27a9bf46c20634aca281bde456e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetBypassReverbZones.cs",
+            "_guid": "030a83bc4b7d7714e841f049e29f340a",
+            "_checkSum": "016d69e2adff056b370b5fa48f933cc9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetCustomCurve.cs",
+            "_guid": "425748f291961d54b9aa62421e8a4cc3",
+            "_checkSum": "ed1eda563cf77fa8a1138e6936f3d1f1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetDopplerLevel.cs",
+            "_guid": "69779ed92142ecc40bc62898c2e60161",
+            "_checkSum": "a1f05b871cdec3565812372b702ba73d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetIgnoreListenerPause.cs",
+            "_guid": "940be916592ee4642a05478201c99694",
+            "_checkSum": "2060e07d20b8c4c3f476fc0044afcfca"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetIgnoreListenerVolume.cs",
+            "_guid": "23068c83084960a4db83c9ffdc6a4ef9",
+            "_checkSum": "bce6fe4c5a66466128542de3ce72c201"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetIsPlaying.cs",
+            "_guid": "bca8a1f04f6489747b726174e26de55b",
+            "_checkSum": "839211c239c3d9f4408823c8a1c72046"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetIsVirtual.cs",
+            "_guid": "26418513988f6de40b6976d1c3195fca",
+            "_checkSum": "5c39727bfd3681875a4bd1ff6ebae78a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetLoop.cs",
+            "_guid": "48bcd1346759c9341b92447201213a8c",
+            "_checkSum": "0b30c0574f911ffdc23209454d76d4c3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetMaxDistance.cs",
+            "_guid": "e57ad1cc2970978409a18e1067987b51",
+            "_checkSum": "b7c0d0f8fe363264ab0c0fc09e86f50d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetMinDistance.cs",
+            "_guid": "e0183048c066524489fc8593d5f276fb",
+            "_checkSum": "bc8a493e8fc4d5e5ebd8b92a91dd66cd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetMute.cs",
+            "_guid": "79a46cb137571c9439b044adbed8c493",
+            "_checkSum": "0ae3be92beff310d7e433fc29c9e325f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetOutputAudioMixerGroup.cs",
+            "_guid": "c78cb8cc29dff0241bcdd504de8ebe26",
+            "_checkSum": "43f855897bcfc232e2999b9521efbd85"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetOutputData.cs",
+            "_guid": "a75f41685f753744ab838fa1b930db91",
+            "_checkSum": "b9f829c1ce622434dba8af5eca049ed7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetPanStereo.cs",
+            "_guid": "bf44486c3af26674a88f6fbe75677122",
+            "_checkSum": "2d7f3606b090a670dc38cc2338d402e8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetPitch.cs",
+            "_guid": "149804d4a36388146a817e85b126cbac",
+            "_checkSum": "261363894ddba991c425517cae155cc1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetPlayOnAwake.cs",
+            "_guid": "0cbba95971e811b4daaa2a9ac337bd05",
+            "_checkSum": "6678db5dfd04d6c8dbb9435a1454c94e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetPriority.cs",
+            "_guid": "c9de2c675a2712b43b2a8454608893f1",
+            "_checkSum": "864c28a86b738f75183626d5f5b11d21"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetReverbZoneMix.cs",
+            "_guid": "562a0b4acc5a2f741ba4281e5fa96ae3",
+            "_checkSum": "b1a72c39b7761e60101710c9dde20a3a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetRolloffMode.cs",
+            "_guid": "6db917bc599e76c4f8a4298a663838a4",
+            "_checkSum": "af0b4f9240920bdb0ca8cb4949d951f5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetSpatialBlend.cs",
+            "_guid": "52940f20bf9c7a344a69f76a0c147869",
+            "_checkSum": "95d97d656a63dc218a55debfd7f93a16"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetSpectrumData.cs",
+            "_guid": "43ed2a437bef51e428a72c0152809a6c",
+            "_checkSum": "0a8acb0ff0f2f22e62e22e7d36027c12"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetSpread.cs",
+            "_guid": "2bc487b86658ccf448cd9a8bf9a33f3f",
+            "_checkSum": "398f53defa21edf5b8cd7ab27aa6e468"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetTimeSamples.cs",
+            "_guid": "861b68ae1158e8341ad0015e155b5d24",
+            "_checkSum": "6ded7558a0f0757e1c9b8ce523236327"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Properties/AudioSourceGetVelocityUpdateMode.cs",
+            "_guid": "954cdf285ed4bca478a7b1cb5ea64c75",
+            "_checkSum": "5b13c3430f89967fb690ce5bbad7e890"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361698198695
+}

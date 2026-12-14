@@ -1,0 +1,223 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.physics-settings",
+    "_displayName": "Physics Settings",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to access Physics settings.",
+    "_description": "Normally these are set in the editor, but you can use these actions to change them at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Physics.html",
+    "_icon": "Physics",
+    "_tags": [
+        "Actions",
+        "Physics"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetAutoSyncTransforms.cs",
+            "_guid": "2fd89a4a1e295db44bc8e39cc1b4149e",
+            "_checkSum": "8f80856f12d3e34a76e93aad21f37898"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetBounceThreshold.cs",
+            "_guid": "d69626bea920367449e819b2761cd985",
+            "_checkSum": "cfff974939d2a0737611ecffdfb41c0d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetClothGravity.cs",
+            "_guid": "49adc378d025c9f43b86749d6b14ed04",
+            "_checkSum": "f9a05a2675731284f5c68596d3b3cc43"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetDefaultContactOffset.cs",
+            "_guid": "f17bb96b6b5f7e540863e568ba873313",
+            "_checkSum": "dd9bd556ee2b5ddf5ff63fc59a9110f4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetDefaultMaxAngularSpeed.cs",
+            "_guid": "c611f1158de771544b4461f83e51ac22",
+            "_checkSum": "4519d1103e3d18582dbecd8c84d5fc32"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetDefaultMaxDepenetrationVelocity.cs",
+            "_guid": "ac799bb21de591e46ba7276db7065353",
+            "_checkSum": "3f8ee40830d56ff79bcde86acfbe2a20"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetDefaultRaycastLayers.cs",
+            "_guid": "d8bad977eb75de6499c3c57a22c038a8",
+            "_checkSum": "ed1056c36518d6e16b2c8373b1ba05fb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetDefaultSolverIterations.cs",
+            "_guid": "9bc726b60fde414469c464152c029772",
+            "_checkSum": "a6b31a7d552d45672cb7178656bbcb22"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetDefaultSolverVelocityIterations.cs",
+            "_guid": "34832785a26da194ba8fc541ba8c7fc0",
+            "_checkSum": "65208f7277a7b5e0306fc25d5e9e7c2f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetIgnoreCollision.cs",
+            "_guid": "40067bd3214d1754f934809cd726f13b",
+            "_checkSum": "a93963bed95dcc43d3ffb82e66f28f0e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetIgnoreLayerCollision.cs",
+            "_guid": "24642dedbb6c1f04c9907518d55db034",
+            "_checkSum": "b1bedca9afcc8289ad729e26d07c6b43"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetIgnoreRaycastLayer.cs",
+            "_guid": "9945cdc7b06a793498070436d3276393",
+            "_checkSum": "c144f30e0fbb2ffe0968396549076a9d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetImprovedPatchFriction.cs",
+            "_guid": "81a1db8206f6cf847addc0801748ac6f",
+            "_checkSum": "354ecbec3e585e06e3af98320f637752"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetInterCollisionDistance.cs",
+            "_guid": "0a65b24dccd71db43a94906379b683fc",
+            "_checkSum": "e8271ff7c7ef96de8e20c396c49d5301"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetInterCollisionSettingsToggle.cs",
+            "_guid": "84b1079af438eec4f98b6a8ae5b72e36",
+            "_checkSum": "1bb900b68c0f30822d807e72ec60dd81"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetInterCollisionStiffness.cs",
+            "_guid": "3c383a40221ec9043bfb841299e4e7cf",
+            "_checkSum": "4d0548e32279a91b914de10635397c8d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetInvokeCollisionCallbacks.cs",
+            "_guid": "cd284a7b2541ccd4299e6481c08541e2",
+            "_checkSum": "ae1956264aa38aacd045904e8302ffd1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetQueriesHitBackfaces.cs",
+            "_guid": "77b8c8ce9e7debc4ab8f26e97c4aa807",
+            "_checkSum": "870f8c8ed7ecbed437763f54406c5a97"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetQueriesHitTriggers.cs",
+            "_guid": "432a8dc33e19f1a42abecadf7e96d06e",
+            "_checkSum": "f2e0407c883e14c03e2981bfbd2e2d4a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetReuseCollisionCallbacks.cs",
+            "_guid": "89e01ab7b612dc24e856c92844563910",
+            "_checkSum": "333a0f63352ba6913f25232bb6811f84"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsGetSimulationMode.cs",
+            "_guid": "2a4d7f955d4edb44f8646563717a6103",
+            "_checkSum": "deed5f8a6b58c3122a9187be57a11796"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetAutoSyncTransforms.cs",
+            "_guid": "16171daced51ae040b4ec1a1f9e8cb2f",
+            "_checkSum": "85c5b313c8c09079afef690e6daa6b52"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetBounceThreshold.cs",
+            "_guid": "8ea88d050b48e0e448999e9d438fbf65",
+            "_checkSum": "09a6841eed99ec197e368b0b2a6fadf2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetClothGravity.cs",
+            "_guid": "dabb5f5490a7d664b8b065bd03ac94e6",
+            "_checkSum": "08394934f7aee4848dd9cce1fa68a89a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetDefaultContactOffset.cs",
+            "_guid": "2321fa7d4801d6d4cb016357b09963a3",
+            "_checkSum": "0c1e74667c9633935e93e52e1e800baa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetDefaultMaxAngularSpeed.cs",
+            "_guid": "efe40e7ce162a9c458ae2be735f3a655",
+            "_checkSum": "18cbeb363eb21b6adf348573823f4800"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetDefaultMaxDepenetrationVelocity.cs",
+            "_guid": "71f32799a2c253a40ab2d7374d421f1d",
+            "_checkSum": "e046d0f60d688c3d04ea448ee42095c2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetDefaultSolverIterations.cs",
+            "_guid": "7928b94c4efc70f4c9441aaa18f87268",
+            "_checkSum": "050b452796a237b530fd6ccdefde5c36"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetDefaultSolverVelocityIterations.cs",
+            "_guid": "375598901be6f014189f5c9cf7afe391",
+            "_checkSum": "a28b19bae1cb1568d4a35f5fbf36e705"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetImprovedPatchFriction.cs",
+            "_guid": "2df82693ee2807d41935c0ea7b8dde72",
+            "_checkSum": "9f730737a07f44004a6d07022584e979"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetInterCollisionDistance.cs",
+            "_guid": "988219f7c055ea94692197160eb03057",
+            "_checkSum": "9869120c5ced1eaadc39d17fda327f14"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetInterCollisionSettingsToggle.cs",
+            "_guid": "89e6471e58fb8f04481561c9fce492db",
+            "_checkSum": "6c294486c2c9cf5350e3bc3b02b0a6c4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetInterCollisionStiffness.cs",
+            "_guid": "4720b1a5424c87843aa34428f24e1609",
+            "_checkSum": "ce8f880d3553b9da2192fc6f7abf8250"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetInvokeCollisionCallbacks.cs",
+            "_guid": "b7de65bd5d8a3f04ca1ebb49af06bf04",
+            "_checkSum": "88fa145531abf1848998ea1275b92023"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetQueriesHitBackfaces.cs",
+            "_guid": "0261fe911d5654147a600becea82b760",
+            "_checkSum": "d27b36350de267ac57bc98e61d4678c1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetQueriesHitTriggers.cs",
+            "_guid": "eac388eea8f97784abfd4d64681d0952",
+            "_checkSum": "e4f158f848385754fe60c766d69f22d8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetReuseCollisionCallbacks.cs",
+            "_guid": "6643913127c4e604b8504e11a1810b95",
+            "_checkSum": "0796b788aade1c757685ade7ea19543f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Settings/PhysicsSetSimulationMode.cs",
+            "_guid": "db6e062c550a99f40b6d7a6b0981e4b7",
+            "_checkSum": "168fff043177ece565c68605a4e0d56e"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361738851361
+}

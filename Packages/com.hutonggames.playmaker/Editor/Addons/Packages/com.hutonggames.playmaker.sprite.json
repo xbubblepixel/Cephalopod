@@ -1,0 +1,147 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.sprite",
+    "_displayName": "Sprite",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Change Sprite parameters at runtime.",
+    "_description": "Most of the time these parameters are set at edit time, but you can use these actions to control them at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/2022.3/Documentation/ScriptReference/Sprite.html",
+    "_icon": "Rendering/Sprite",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteCreate.cs",
+            "_guid": "3b16f147072bc2549841f9cc83af9776",
+            "_checkSum": "03ff940caa4bccc772234c052d80000e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetAssociatedAlphaSplitTexture.cs",
+            "_guid": "2f435aabb7430bc449956e6c1280c279",
+            "_checkSum": "e2bae79a7474ca6d92e96a6974b9d95f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetBorder.cs",
+            "_guid": "665d4e3d0ff8c2a47a7e6ddd3bf365d8",
+            "_checkSum": "1cd6cdade1531e5a7235c1c06be21637"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetBounds.cs",
+            "_guid": "9bcc7045d459962478909133b6475b61",
+            "_checkSum": "d58dd9bc9d2eac9b692244bb3bc6ba10"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetPacked.cs",
+            "_guid": "f5b085383521f39489057b3636162950",
+            "_checkSum": "f032f8057e5583e85b884cc46b3e3a14"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetPhysicsShape.cs",
+            "_guid": "3ef3846a61c47ca40a27b3409bfc9873",
+            "_checkSum": "10ecd6f15f06131f2695444a28cccb67"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetPhysicsShapeCount.cs",
+            "_guid": "c0f038235b9ef9a4a9c68faaf5b15f9e",
+            "_checkSum": "fafc5a0effa48d7cecc0cbc1359ac994"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetPhysicsShapePointCount.cs",
+            "_guid": "c2187bc9e69d38c49984cff31b8e15fe",
+            "_checkSum": "6686cb32106ebb3925b8c108ba273e04"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetPivot.cs",
+            "_guid": "3f7d4882559a8f24fa6990ceea14021e",
+            "_checkSum": "3b931b3f1dc573a6d059c6bce43fa817"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetPixelsPerUnit.cs",
+            "_guid": "f59595a756dc8474bbbb10fce7c4680c",
+            "_checkSum": "cb07415c53844ecc0af583079ea18020"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetRect.cs",
+            "_guid": "173b441fe3575a342a372dfbda976616",
+            "_checkSum": "8349c01ecd20c514c9cb2a7932daab50"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetSecondaryTextureCount.cs",
+            "_guid": "8aadb8a217b9956489a84cee8f0e452b",
+            "_checkSum": "2fe27ee932692f6e21a0a7f286d65a3a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetSecondaryTextures.cs",
+            "_guid": "6c7e99b5bdcb299478614b5e2084dd1f",
+            "_checkSum": "06233a76dddd56d77738f68690074b7b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetSpriteAtlasTextureScale.cs",
+            "_guid": "53ced93d1652b8446964b2b5eab0bfba",
+            "_checkSum": "4db5ebedf6c58779310b986787047855"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetTexture.cs",
+            "_guid": "3362f0f716d14144d834fda0021a00f0",
+            "_checkSum": "1bc8cd4b5257c6a64a1536a3e5c997ab"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetTextureRect.cs",
+            "_guid": "1f99af7802ad0dd428381baf335cb010",
+            "_checkSum": "3f3b0371f65b646943532c410b6d7387"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetTextureRectOffset.cs",
+            "_guid": "b729b9abbf3a0a54cb85051d03e75ea3",
+            "_checkSum": "29a7ffa2ccc279dbec0cc2eb48156a67"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetTriangles.cs",
+            "_guid": "47000a56c1a7d074899a4092c03ea9a0",
+            "_checkSum": "597670e45dbf689db676f53151a3e0c1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetUv.cs",
+            "_guid": "69d4c099911899e42b2b2c28bc19dad2",
+            "_checkSum": "06748fa6494b33c328629b96ee93bf63"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteGetVertices.cs",
+            "_guid": "e280d8cc74b555d429413382b074332e",
+            "_checkSum": "c1193199f639fe9398ee4bc2ca3068d5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteOverrideGeometry.cs",
+            "_guid": "fd8b782bed7e6564cb5e5d062c490192",
+            "_checkSum": "0c66ed3531dc5d5cd351cb9623b57af7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteSelectValue.cs",
+            "_guid": "9fd4ac64867f46f7ad605f7b56f6d4d7",
+            "_checkSum": "d038b621e0614a60173c939ea4650b7e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Sprite/SpriteSetValue.cs",
+            "_guid": "5d4be46780dc41c48660f2282d9fb815",
+            "_checkSum": "e1a0722c2c1b63b1bdf31b9e788915b2"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361308080182
+}

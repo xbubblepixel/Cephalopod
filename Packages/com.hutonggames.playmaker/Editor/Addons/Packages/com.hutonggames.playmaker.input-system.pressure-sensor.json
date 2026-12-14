@@ -1,0 +1,49 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.pressure-sensor",
+    "_displayName": "PressureSensor",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/PressureSensor"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Input System PressureSensor actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.PressureSensor.html",
+    "_icon": "InputSystem/PressureSensor",
+    "_tags": [
+        "Actions",
+        "InputSystem",
+        "Mobile"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/PressureSensor/Actions/PressureSensorGetAtmosphericPressure.cs",
+            "_guid": "3cc01f32a0644c209e5a13bf48468439",
+            "_checkSum": "1d58cab8bcccbb7c9ccd592a71fee2e9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/PressureSensor/Constants/PressureSensorCurrentValue.cs",
+            "_guid": "ff5e0cac0e7c440a86785409d560e57f",
+            "_checkSum": "db454ed9c364b6c9dfb2230eeea46260"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/PressureSensor/Variables/PressureSensor.cs",
+            "_guid": "f1fdddde0a2547ab8a7573460c59f7cb",
+            "_checkSum": "03e8fcd99d3a3a5036ba1a1529832135"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361645075600
+}

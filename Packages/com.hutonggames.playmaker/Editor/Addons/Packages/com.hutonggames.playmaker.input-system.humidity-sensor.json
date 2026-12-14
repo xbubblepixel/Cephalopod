@@ -1,0 +1,49 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.humidity-sensor",
+    "_displayName": "HumiditySensor",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/HumiditySensor"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Input System HumiditySensor actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.HumiditySensor.html",
+    "_icon": "InputSystem/HumiditySensor",
+    "_tags": [
+        "Actions",
+        "InputSystem",
+        "Mobile"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/HumiditySensor/Actions/HumiditySensorGetRelativeHumidity.cs",
+            "_guid": "5e462a2092f749c781e951cec785003c",
+            "_checkSum": "56cd76b57fc8db465ef49c9fcfbb6b9a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/HumiditySensor/Constants/HumiditySensorCurrentValue.cs",
+            "_guid": "31b480b03fbe48dba60166c361a6109b",
+            "_checkSum": "d930c894f82899625937685767157677"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/HumiditySensor/Variables/HumiditySensor.cs",
+            "_guid": "f52237138b6742c181b8957f2f865755",
+            "_checkSum": "3f9c753560a0ae2c9e4e7d6f06b20a4e"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361723224403
+}

@@ -1,0 +1,93 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.animator-avatar",
+    "_displayName": "Animator Avatar Actions",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Avatar"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to control the animator Avatar.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Manual/AvatarCreationandSetup.html",
+    "_icon": "Animation/Animator",
+    "_tags": [
+        "Actions",
+        "Animation"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Avatar/AnimatorGetAngularVelocity.cs",
+            "_guid": "f9d1eee00814cbb49acbb0fc21d467fc",
+            "_checkSum": "9d76c5a3a9dcd82ee9595eeca482924b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Avatar/AnimatorGetAvatar.cs",
+            "_guid": "62f16df73f1dfb94fb269e7f47ceabf5",
+            "_checkSum": "b9e3c390523daa8170429f9ac61227bd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Avatar/AnimatorGetAvatarRoot.cs",
+            "_guid": "7213e898d18682e46a289e639a55d3b8",
+            "_checkSum": "7f7d1b8de38b016278c2668b3c93e7ce"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Avatar/AnimatorGetDeltaPosition.cs",
+            "_guid": "82ec3d369158e434eb04e47e79aa9690",
+            "_checkSum": "b9ba7f139d4d0c98929626625a5c97ed"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Avatar/AnimatorGetDeltaRotation.cs",
+            "_guid": "13358d518af6a8240a723f15e23c8dd8",
+            "_checkSum": "60fb969e6f31943eb7807a6240f2aa5d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Avatar/AnimatorGetHumanScale.cs",
+            "_guid": "b2bfbe9a7177fce4088c06fc555e8b48",
+            "_checkSum": "5ec861ce3c270dd23d7404b0ef00ec20"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Avatar/AnimatorGetIsMatchingTarget.cs",
+            "_guid": "ef3427f1387dbec4d893ada33e8c11b4",
+            "_checkSum": "fba97c99f13fc8b9efd721f7d14575e9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Avatar/AnimatorGetTargetPosition.cs",
+            "_guid": "06e2c0a9efef87c499f6245062fec729",
+            "_checkSum": "3596ba93263f2cceb2700eef65496ed1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Avatar/AnimatorGetTargetRotation.cs",
+            "_guid": "16b29885d936c5348bf250b1d9c81484",
+            "_checkSum": "09a36c89de22177bc580cf7d919facc0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Avatar/AnimatorInterruptMatchTarget.cs",
+            "_guid": "708ac3812169edd4dbe8348d251d6387",
+            "_checkSum": "96133b9f89d725ce25326e2a5ac1ac9c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Avatar/AnimatorSetAvatar.cs",
+            "_guid": "b06ef7470d427a0489fdd6d8daa892a6",
+            "_checkSum": "890cc1dd0c102b38ad0c95c15bb285a4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Avatar/AnimatorSetTarget.cs",
+            "_guid": "b97dcd1e46fa61f4c8e3dd6424b48103",
+            "_checkSum": "334f0d44686e2e6f7f8a229176fdc0e9"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361463492657
+}

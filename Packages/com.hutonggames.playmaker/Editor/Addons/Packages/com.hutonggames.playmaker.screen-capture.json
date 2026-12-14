@@ -1,0 +1,68 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.screen-capture",
+    "_displayName": "Screen Capture",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/ScreenCapture"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Screen Capture actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/ScreenCapture.html",
+    "_icon": "Rendering/ScreenCapture",
+    "_tags": [
+        "Actions",
+        "Render"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/ScreenCapture/Actions/SaveScreenshot.cs",
+            "_guid": "85cb2d72376e4b2abd33c3a10f5c55fc",
+            "_checkSum": "520f8621a3b39db5405a58b98c4d5cb5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/ScreenCapture/Actions/ScreenCaptureCaptureScreenshot.cs",
+            "_guid": "e31288d0adcc1f642b1055e99bc16e1f",
+            "_checkSum": "fbb80d6d1184ebd163c853c75a7a32cb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/ScreenCapture/Actions/ScreenCaptureCaptureScreenshotAsTexture.cs",
+            "_guid": "f593e7d6d0140e84e8a4f8fbaa1a0983",
+            "_checkSum": "b369e31697886731a0dcf28a8c49fdfd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/ScreenCapture/Actions/ScreenCaptureCaptureScreenshotAsTexture__Stereo.cs",
+            "_guid": "c5601a020344e4c4aa7f69ffc54a8844",
+            "_checkSum": "2c27df709a9d0eef150d66917a5f2063"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/ScreenCapture/Actions/ScreenCaptureCaptureScreenshotIntoRenderTexture.cs",
+            "_guid": "c9561d2fecdb0614e8fa69240b957e01",
+            "_checkSum": "2f023e8b83741022a7195e9c87073aa0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/ScreenCapture/Actions/ScreenCaptureCaptureScreenshot__Stereo.cs",
+            "_guid": "d1cf7681375eea445abbfd4d6564ddd0",
+            "_checkSum": "3b18657850957c208e66ded93f56ae18"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/ScreenCapture/Variables/ScreenCapture_StereoScreenCaptureMode.cs",
+            "_guid": "f860b94ccfce1354dbe37f652be81af9",
+            "_checkSum": "37ae80fbe0a9c83f3440446ef2c3cc02"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361309776669
+}

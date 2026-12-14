@@ -1,0 +1,167 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.texture",
+    "_displayName": "Texture",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Control Texture parameters at runtime.",
+    "_description": "Most of the time these parameters are set at edit time, but you can use these actions to control the setup at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/2022.3/Documentation/ScriptReference/Texture.html",
+    "_icon": "Rendering/Texture",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetAnisoLevel.cs",
+            "_guid": "d1dde9f4f8a052e438a8bb3c4b936dcc",
+            "_checkSum": "5f7e6dcb84165374a15813d68a1cd1a7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetDimension.cs",
+            "_guid": "aeeef91dc64536247a722d4f7abc265d",
+            "_checkSum": "4e9ea414e200bb6ef1a18e2c3fad97f0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetFilterMode.cs",
+            "_guid": "0a0d22dfbd7f99844a9c5b7eb8146abf",
+            "_checkSum": "b2d59dbfeb13faad8132a4d8cb11e867"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetGenerateAllMips.cs",
+            "_guid": "9fd9c154b04407141aac3b2418700523",
+            "_checkSum": "87afa9e88d7170d0dcddd3db0fc0f51e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetGraphicsFormat.cs",
+            "_guid": "6551a0287cf992d4fac585cfaa9580ec",
+            "_checkSum": "cf41a4f3d324534a09f82fefd938cc2d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetHeight.cs",
+            "_guid": "a088ba2167f755b4cba817e621369dae",
+            "_checkSum": "a7385d06d6c2b0b94d5f88f6bd89fc60"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetIsDataSRGB.cs",
+            "_guid": "baaf3e26d5025924aa83f91367518210",
+            "_checkSum": "36e181b334cc2b76aff7a850d7d9a864"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetIsReadable.cs",
+            "_guid": "049ebe453cc87d24999e27114949b842",
+            "_checkSum": "03313e4aa29743f1651dff895fd45908"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetMipMapBias.cs",
+            "_guid": "795c9b2c82077004c96f6a99aa78a1b9",
+            "_checkSum": "79d5607d114f69f473771819c8605f96"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetMipmapCount.cs",
+            "_guid": "15af292527bb18f44a99b2bb70c780fc",
+            "_checkSum": "8d59bd24e9d493e61a1a18f4371f22fa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetTexelSize.cs",
+            "_guid": "bbcaadcb4832bec45a9cfa192de9c4f6",
+            "_checkSum": "0dda2d9dafff7937f40983b0e1f5a5a8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetWidth.cs",
+            "_guid": "6426b45ca58dfc948b70904a3c81ce8e",
+            "_checkSum": "bc2f883fddbb41e43c9d9d87d0a82613"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetWrapMode.cs",
+            "_guid": "e0fcb2ec498f5284291bc116f8fe6b1c",
+            "_checkSum": "96b76f104e945304682a89d3298f18d4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetWrapModeU.cs",
+            "_guid": "7d964a6b33ed57749a9aa30069905ec0",
+            "_checkSum": "6665806e799d90d81672e6c883a65f99"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetWrapModeV.cs",
+            "_guid": "ad17d83167a46f14bab5a7933ba11c8f",
+            "_checkSum": "38cafe2e5bcbd5aed1b162a4aab461d7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureGetWrapModeW.cs",
+            "_guid": "06b76874c71b88e46aad1abbe5608465",
+            "_checkSum": "4106dfe48aa28978b1d490c2e54b1dfd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureSetAnisoLevel.cs",
+            "_guid": "7fd10f9e1b403ea4e943be4182bb5aae",
+            "_checkSum": "2e5bc372029c8b8a510a72c0f4961871"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureSetAnisotropicFiltering.cs",
+            "_guid": "a007dc5cf9baa244ab061f25ef7728f7",
+            "_checkSum": "98af4c171c1cb4a71fac5dac53d80f81"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureSetDimension.cs",
+            "_guid": "c4ff9003d76025c4a827f7be3956e697",
+            "_checkSum": "8056bf826683d37b1dd464231d379474"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureSetFilterMode.cs",
+            "_guid": "edff1e1c478290741a68642298a2aaf7",
+            "_checkSum": "ccc32adb61dcce8e4635543dcc92ac23"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureSetHeight.cs",
+            "_guid": "a9b416c9592095942a8c692171b76e64",
+            "_checkSum": "c2ba9987ab663a5def6e68846ac2d6af"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureSetMipMapBias.cs",
+            "_guid": "4bacd66383e362642ac6851c6f81bb6a",
+            "_checkSum": "348eb56b767f7f5c593ee79162e0d796"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureSetWidth.cs",
+            "_guid": "b70f5bf33dac5ca408daea5256e92d62",
+            "_checkSum": "68e1ae2e919263043063f3759f56f23a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureSetWrapMode.cs",
+            "_guid": "c00270c88b923ff458f5c225304e2583",
+            "_checkSum": "39312cd23ecd9de3f636fe58ab71f602"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureSetWrapModeU.cs",
+            "_guid": "126c4e889070c984184b021fce0226ae",
+            "_checkSum": "8cf4f980448bc9c87e6c895a72aa2cc4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureSetWrapModeV.cs",
+            "_guid": "0ba444f86ee36924eb793c80b7b52a3c",
+            "_checkSum": "d1a0385dc17cd6779fe59575382cbe35"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/TextureSetWrapModeW.cs",
+            "_guid": "5c57db548e77d0a408e09d00f61242c9",
+            "_checkSum": "e86525c0c0e3c1ccc683053f155d38bd"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361546790732
+}

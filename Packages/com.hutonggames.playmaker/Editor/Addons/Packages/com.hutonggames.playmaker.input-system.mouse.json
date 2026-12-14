@@ -1,0 +1,83 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.mouse",
+    "_displayName": "Mouse",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Mouse"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Input System Mouse actions.",
+    "_description": "Normally you would use PlayerInput and Actions for more flexibility, but you can use these actions to access the Mouse directly.",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.Mouse.html",
+    "_icon": "InputSystem/Mouse",
+    "_tags": [
+        "Actions",
+        "InputSystem"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Mouse/Actions/MouseCheckButtonIsPressed.cs",
+            "_guid": "7032816bce6f4eaeb0b7893b88e1b836",
+            "_checkSum": "3ac8d9c298f8935576d45f71b34f437f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Mouse/Actions/MouseCheckButtonWasPressedThisFrame.cs",
+            "_guid": "d74f4a3a99984089adf4439073ae98dd",
+            "_checkSum": "2c18189e7c770e7b7eafdb48a423f192"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Mouse/Actions/MouseCheckButtonWasReleasedThisFrame.cs",
+            "_guid": "529c280e402b41c5ba7e11048e30d6ac",
+            "_checkSum": "6fdf68e515687fa7330df2bd3198d4ff"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Mouse/Actions/MouseGetClickCount.cs",
+            "_guid": "26a673caf58b41dc8d1bd5c4bdf9d83c",
+            "_checkSum": "39c21ad256229431ba5bff124a75097d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Mouse/Actions/MouseGetDelta.cs",
+            "_guid": "61b46073f7d441eeac1d9eb36b448321",
+            "_checkSum": "3f1ccbd3359e0f022fc6af60deca465e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Mouse/Actions/MouseGetPosition.cs",
+            "_guid": "c74d5fafdb384186bc09f0ec6bc1f1e5",
+            "_checkSum": "5c51277e7af7c53771667fa01c2239dd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Mouse/Actions/MouseGetScroll.cs",
+            "_guid": "743fcbd635994d97b001ac789b175c8a",
+            "_checkSum": "58d417606bd228717f66b6a21a027fc4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Mouse/Actions/MouseGetScrollX.cs",
+            "_guid": "f740e230c1ed49b2982294d4ad0ad25a",
+            "_checkSum": "7aba266ad36f67b74c264a8abe5e0053"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Mouse/Actions/MouseGetScrollY.cs",
+            "_guid": "6e2dcc2dc82940d3bd6002f449b318a2",
+            "_checkSum": "4da0eb1ae780c3cc36fa183838d7b66c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Mouse/Variables/MouseButton.cs",
+            "_guid": "561c846c6cdd60d4ea6db4363c1fb572",
+            "_checkSum": "ad813b80442bfcd6d1001fe0aa84239e"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361401685803
+}

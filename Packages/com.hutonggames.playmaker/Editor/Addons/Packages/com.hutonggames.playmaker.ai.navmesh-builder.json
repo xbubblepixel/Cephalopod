@@ -1,0 +1,427 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.ai.navmesh-builder",
+    "_displayName": "NavMesh Builder",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuilder",
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildDebugSettings",
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup",
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings",
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to build NavMesh data at runtime.",
+    "_description": "You likely don't need to use NavMeshBuilder directly for most Unity projects, as you can typically use the built-in NavMesh baking system within the Unity Editor or the NavMeshSurface component for runtime generation. However, NavMeshBuilder provides more control for advanced scenarios, such as runtime generation or custom algorithms.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AI.NavMeshBuilder.html",
+    "_icon": "AI/NavMeshBuilder",
+    "_tags": [
+        "Actions",
+        "AI"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuilder/NavMeshBuilderBuildNavMeshData.cs",
+            "_guid": "9285971eb5f69ef4c83e16fce36ded2c",
+            "_checkSum": "539317376c489510ab89bbd3309ceecc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuilder/NavMeshBuilderCancel.cs",
+            "_guid": "e7cfe05f743c92b4aa722af6eef35916",
+            "_checkSum": "9647c9c38aaf08a96cbe5b42880e441e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuilder/NavMeshBuilderCollectSources.cs",
+            "_guid": "541802713c0e5f44d952404a11fd9e22",
+            "_checkSum": "445d263951ec77cd695388a664de6400"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuilder/NavMeshBuilderCollectSources1.cs",
+            "_guid": "7d4b1510dae58d4439096fd6640fa009",
+            "_checkSum": "21ab65561ce9340ddcbca29c37019a34"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuilder/NavMeshBuilderCollectSources2.cs",
+            "_guid": "156206b22d5f8964aa218be09e425cd9",
+            "_checkSum": "0a2428b0aadff1ab833efba65f94a76a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuilder/NavMeshBuilderCollectSources3.cs",
+            "_guid": "465a8ef70fc678f4dae7daa7f813de00",
+            "_checkSum": "882832b0f44f582da84ac4007a3e9534"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuilder/NavMeshBuilderUpdateNavMeshData.cs",
+            "_guid": "6f957716aa6fdc54da4c72389a55e7e5",
+            "_checkSum": "61972cce046e4283de75a081092c7089"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuilder/Variables/NavMeshBuildDebugFlags.cs",
+            "_guid": "0bbdc8afa158ac141bfc0924870fa14a",
+            "_checkSum": "7b9cd8737412793cc0be8918652563df"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuilder/Variables/NavMeshBuildDebugSettings.cs",
+            "_guid": "f0a212281ac95164d901313e473d8a29",
+            "_checkSum": "29b017f0952d4b55128e587adc57378b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuilder/Variables/NavMeshBuildMarkup.cs",
+            "_guid": "4cc093f664111bb48a9a0a1bdd8a00a3",
+            "_checkSum": "76f88b28c7cf4f876b4d2db987ccea67"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuilder/Variables/NavMeshBuildSource.cs",
+            "_guid": "72f52c9323c1a094894aa261125e49ff",
+            "_checkSum": "7649f75f2586ecc5632513df38ff0739"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuilder/Variables/NavMeshBuildSourceShape.cs",
+            "_guid": "b6b0082060cefb242a42de622f9b6c81",
+            "_checkSum": "73bab318385060b22193ec20d0de0d57"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuilder/Variables/NavMeshCollectGeometry.cs",
+            "_guid": "6216143ffd11ec7458b8cc77b9ea8f62",
+            "_checkSum": "d791199cd42a013c6e1c3ad71978762a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildDebugSettings/NavMeshBuildDebugSettingsGetFlags.cs",
+            "_guid": "3a0cac4bf2f24e141a70ae83fdfcc9df",
+            "_checkSum": "ea45ea91d4f68c57b5fd9dc563289451"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildDebugSettings/NavMeshBuildDebugSettingsSetFlags.cs",
+            "_guid": "3320a2fb30bf72b4e950c15f80e58afb",
+            "_checkSum": "b507dfa6bdac12985707c48111e3a2d1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupGetApplyToChildren.cs",
+            "_guid": "541de0b2ded86e84da7cfffc3135b9e0",
+            "_checkSum": "1ca93aa52d1b601be24188c020f00d18"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupGetArea.cs",
+            "_guid": "af616b7b2d8cf7b42a6a70fd5c4b810d",
+            "_checkSum": "b31e182b015ab63fcebe8789b8188ffe"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupGetGenerateLinks.cs",
+            "_guid": "0b13e0442cdd779448c27703b509abc1",
+            "_checkSum": "c3250215fbb0832e542579ac490623cd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupGetIgnoreFromBuild.cs",
+            "_guid": "39cbd2d78ca889a49b0ca38004ffdfc9",
+            "_checkSum": "89f00591feef723c815206f30d7cc309"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupGetOverrideArea.cs",
+            "_guid": "4a6743b025b52ab4e85236517f0514a4",
+            "_checkSum": "456e654e4d941c10df0156911b5c882e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupGetOverrideGenerateLinks.cs",
+            "_guid": "1e4ae91baf13bd9418c12cf2ce01c79a",
+            "_checkSum": "05518e415ab528a5e5d33154eb2042ac"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupGetOverrideIgnore.cs",
+            "_guid": "5bd36db40296e3b499ee54986ce2fde2",
+            "_checkSum": "7d175662375834f3ae8576513b324b64"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupGetRoot.cs",
+            "_guid": "28b45842a7180f14783ea27af557e406",
+            "_checkSum": "142bcbb0386c2956092e3393d6b61d5a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupSetApplyToChildren.cs",
+            "_guid": "da94fff385bb81b458632cf07f4a3b3d",
+            "_checkSum": "78df974a8a411b2faaa7fb1698b9ef63"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupSetArea.cs",
+            "_guid": "b1e091645a7f7674b841f149ec4747b4",
+            "_checkSum": "785746c73730950ae3316e795f14119e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupSetGenerateLinks.cs",
+            "_guid": "06977bf0814ced741b522541efc21eca",
+            "_checkSum": "2dc2055f39bf252dc1b89f06b804d756"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupSetIgnoreFromBuild.cs",
+            "_guid": "24afa0897a17d5047b8c514e526ed485",
+            "_checkSum": "20f446b6323a8f2c32d350c97895e5ef"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupSetOverrideArea.cs",
+            "_guid": "bc2b22700e754d8429038570958a9e0a",
+            "_checkSum": "da7a2d67e763f2badbec2fbcfdfda8be"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupSetOverrideGenerateLinks.cs",
+            "_guid": "9b6ecefc8e665fc448b7b05c0fb3939e",
+            "_checkSum": "ca5f9a0d4ba9ffd2061e0ad5b012154d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupSetOverrideIgnore.cs",
+            "_guid": "61c95fa86974e494b99a2d870e85b4cf",
+            "_checkSum": "53220c63242cf5f7f578b019e36ccd59"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildMarkup/NavMeshBuildMarkupSetRoot.cs",
+            "_guid": "b1dc7b799799aad4a8f02b9022a79bea",
+            "_checkSum": "eb206ad6aaa9ffba1a4f470812ef126f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetAgentClimb.cs",
+            "_guid": "5448f5516394e6a4a9f9462d0876d3c8",
+            "_checkSum": "f7978f2c250d88041134aa33f2517a91"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetAgentHeight.cs",
+            "_guid": "f5d13df8f068e0c428f7fb2579ad7bf7",
+            "_checkSum": "d9f6af7906bdcd733b0e5d6329d7c6e2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetAgentRadius.cs",
+            "_guid": "42fc95e372dd51941a2e9090a0c4b510",
+            "_checkSum": "099ad386c2bd954e7c391aefe19a46bf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetAgentSlope.cs",
+            "_guid": "e4fbb3bf08d844e45b15c37b0add1b5f",
+            "_checkSum": "5214285b0bc5f5de29486e1e442f8302"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetAgentTypeID.cs",
+            "_guid": "641c03f597894f5419e0bb8ab642352c",
+            "_checkSum": "6d55ec78918530517265e8df0511ae3e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetBuildHeightMesh.cs",
+            "_guid": "ac47f9e1eced9f6438a90473d937ae75",
+            "_checkSum": "e3e0ac3f5b532a67157d6dc562f3a851"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetDebug.cs",
+            "_guid": "6e3f582439e55194988da95febd69f7f",
+            "_checkSum": "635bf7317688edf1c2af72662bda5788"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetLedgeDropHeight.cs",
+            "_guid": "6309a031c5876cb4b9583a1c8ec6a613",
+            "_checkSum": "098fdeefa89652723853899e1b10e376"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetMaxJobWorkers.cs",
+            "_guid": "eb18e831eac3bc94c99998d0c373ee92",
+            "_checkSum": "b14a1d3d7e5dcf556f8abb871070c3d6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetMaxJumpAcrossDistance.cs",
+            "_guid": "9e72012895d61f04a8ee431c38b136d5",
+            "_checkSum": "2241ea2eba1ee90dcaf00a94197d6e89"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetMinRegionArea.cs",
+            "_guid": "bb9aacf9efbd9314eb04bda9e67d07a1",
+            "_checkSum": "2cf3ecd427d6c566c4bb392cd437b9d3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetOverrideTileSize.cs",
+            "_guid": "fba0e64a01911094e838a71ef43d6bf5",
+            "_checkSum": "c372e862962eaf650691ebad648b3a20"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetOverrideVoxelSize.cs",
+            "_guid": "9586167b620661841b59fc555fc597f4",
+            "_checkSum": "c1a7117daf8b5e15e4b8746c979997c5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetPreserveTilesOutsideBounds.cs",
+            "_guid": "2a88f1ba18ec9be46b2d773e3818d942",
+            "_checkSum": "4df3fa0c88effc460cea2c4c996fe73e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetTileSize.cs",
+            "_guid": "6f0550610b27e7644995ff4dcd77032e",
+            "_checkSum": "c71be779005e79185ff83db2d3cd5122"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsGetVoxelSize.cs",
+            "_guid": "796047b8bf82d0f40970e5b27bef2ade",
+            "_checkSum": "d1d7a969d127fa508b03a3431ad34413"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetAgentClimb.cs",
+            "_guid": "be6e1d9848411a44ab117bb86fa01a70",
+            "_checkSum": "95808ac922fae9108f696867021f3a8c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetAgentHeight.cs",
+            "_guid": "2c761ae62fa96224fb3e8fa4fe4cb918",
+            "_checkSum": "47ab7f5c254cf2c2ce008acd2e800583"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetAgentRadius.cs",
+            "_guid": "f607ae490cc46aa4c81c90292a51e95c",
+            "_checkSum": "73857da51079a2480df9be6ccb6e91c1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetAgentSlope.cs",
+            "_guid": "cdfd3d6ec1ae23145900e59fe766d557",
+            "_checkSum": "8821645ffbc185927ff4320745ee8e4f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetAgentTypeID.cs",
+            "_guid": "649ce616099e0ee41930209a7b6fb6dc",
+            "_checkSum": "a424492ed995fb0b38d23ed588d421ec"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetBuildHeightMesh.cs",
+            "_guid": "a7fa4790aa9e3f54cad6db742ac18aae",
+            "_checkSum": "58e8fe6ac3b77f82027c50d08cfa3ba3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetDebug.cs",
+            "_guid": "ab31f2d1f5cb5be47baece9b98417345",
+            "_checkSum": "e9a234c6afc2cd62e95d3db0f952a7e8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetLedgeDropHeight.cs",
+            "_guid": "06a2578c739f7534a8b1b4dcd148fc19",
+            "_checkSum": "47bf33b5adf27c245421964290ca5e5a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetMaxJobWorkers.cs",
+            "_guid": "2dec59e520a759749b47c2a4c7de3d73",
+            "_checkSum": "970788fc7db4c90270b6f2dbf3bd52b2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetMaxJumpAcrossDistance.cs",
+            "_guid": "0753e2a816975db4fbfc20254be873fb",
+            "_checkSum": "faadb07a33c20a3675ef0c2a35908785"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetMinRegionArea.cs",
+            "_guid": "e6f6d14ff28065b41a76383918e2a4f9",
+            "_checkSum": "32a439d591c21e6abe07dc138d1bdbaa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetOverrideTileSize.cs",
+            "_guid": "09a7541f7fdb66e4997cadfc352ca147",
+            "_checkSum": "226ed442dc24640a311a6804b9c52f79"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetOverrideVoxelSize.cs",
+            "_guid": "4c006f9b9ff93344b9677930111733ba",
+            "_checkSum": "8b7edc756b2a3a31a13426d291e3b60f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetPreserveTilesOutsideBounds.cs",
+            "_guid": "c1c0392defc55044db6e44bf111f95eb",
+            "_checkSum": "5dfc0f7ee3defa487ae0c8488b7b6dac"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetTileSize.cs",
+            "_guid": "8dcbc65b8a14035459ef68243ca525fb",
+            "_checkSum": "74183d3f2b730c0e9e3827333ceaa8ca"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsSetVoxelSize.cs",
+            "_guid": "e625c8818fefb6a44ba196c768394101",
+            "_checkSum": "2696c4bb1db4f134c03b9ef51c38ab34"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSettings/NavMeshBuildSettingsValidationReport.cs",
+            "_guid": "375fe2fd4b6d7f74eab9fffe197ceebe",
+            "_checkSum": "e4b610882f200c3a0d1a72bcf1597a8a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource/NavMeshBuildSourceGetArea.cs",
+            "_guid": "5be6dfab938739346887fe2f076049b1",
+            "_checkSum": "e96c3604e017a80baebd100c11724c82"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource/NavMeshBuildSourceGetComponent.cs",
+            "_guid": "4056ecc2ed48475478f51a1c94cce392",
+            "_checkSum": "ad02c6b1cf3520bf874913bcf5e4495b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource/NavMeshBuildSourceGetGenerateLinks.cs",
+            "_guid": "8e28905ef249c584ba82e8d0ed077652",
+            "_checkSum": "f751c4f466880f92ff346cdbd856f603"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource/NavMeshBuildSourceGetShape.cs",
+            "_guid": "6ffc09da8b85eab4eb7de9aad57a6bf5",
+            "_checkSum": "206186083d2b269f1ff4712f9ed86a37"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource/NavMeshBuildSourceGetSize.cs",
+            "_guid": "bfb9100c18683d74fa2c155f00eb4cd0",
+            "_checkSum": "245623a1cba3fd20929871d6ba94275c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource/NavMeshBuildSourceGetSourceObject.cs",
+            "_guid": "723c3d741c9e19d41abf0ecd46cb2b6e",
+            "_checkSum": "cd222846a42b8a825bccae291e34f990"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource/NavMeshBuildSourceGetTransform.cs",
+            "_guid": "dcc27108b1d714f4ab9f830da6f20d2d",
+            "_checkSum": "282f0310e10b66a30fb7d3f0b8a5b224"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource/NavMeshBuildSourceSetArea.cs",
+            "_guid": "d2dd465b5af9be34e87f704420ea803c",
+            "_checkSum": "ba9c5189d000f0566ad9cc99eedc3ffc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource/NavMeshBuildSourceSetComponent.cs",
+            "_guid": "61c356f78e0412941a0bc8cd0618caaa",
+            "_checkSum": "3c5a5366a482659d04b2cdad4c96db31"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource/NavMeshBuildSourceSetGenerateLinks.cs",
+            "_guid": "8789e49e1d001ca4ebbec766509ef20e",
+            "_checkSum": "6518dc9ec2049f439be9075fb3212e24"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource/NavMeshBuildSourceSetShape.cs",
+            "_guid": "4bc737dd657ae7d43b6792a63a5ae62a",
+            "_checkSum": "602a130c3fe32c4595cd48cd530b68af"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource/NavMeshBuildSourceSetSize.cs",
+            "_guid": "1a573fc23d6497e4485acc04ea4c66bf",
+            "_checkSum": "f20ae5ecb0805053fc317d775ff0816b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource/NavMeshBuildSourceSetSourceObject.cs",
+            "_guid": "88ffc35952d81ee45a55f22b7a5c1e4f",
+            "_checkSum": "ce7ee6683eb038d8347efe759cda6209"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/NavMeshBuildSource/NavMeshBuildSourceSetTransform.cs",
+            "_guid": "ebc72e7eaed508e4e930a4a54c113f67",
+            "_checkSum": "b8a540ed4c5245064af12fdc638b304b"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361398553306
+}

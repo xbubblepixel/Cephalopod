@@ -1,0 +1,62 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.texture-memory",
+    "_displayName": "Texture Memory",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Memory"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Access Texture memory information.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/2022.3/Documentation/ScriptReference/Texture.html",
+    "_icon": "Rendering/Texture",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Memory/TextureGetCurrentTextureMemory.cs",
+            "_guid": "ce600172cf83aaf448a70f7196c2023c",
+            "_checkSum": "b821115677366f922c796a67e497a095"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Memory/TextureGetDesiredTextureMemory.cs",
+            "_guid": "154f34aa20a3ce3499a632ff1935e5f5",
+            "_checkSum": "9d97701e271610eef96e1b62f3462215"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Memory/TextureGetNonStreamingTextureCount.cs",
+            "_guid": "3d313d9f5a7bd9449bd248e871f99b3e",
+            "_checkSum": "af69561c4dfe64c28019c546254b8fba"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Memory/TextureGetNonStreamingTextureMemory.cs",
+            "_guid": "839210623dab36f4d81d08d79f8e0557",
+            "_checkSum": "db78de1f5141cdcab98ebd0451cfcdcd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Memory/TextureGetTargetTextureMemory.cs",
+            "_guid": "f5234baa2a5074043a783e71b6e114f2",
+            "_checkSum": "63f496cf39fa141c324647d8a360c475"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Memory/TextureGetTotalTextureMemory.cs",
+            "_guid": "e2c6a8415b02c034a8af0886ee7e221d",
+            "_checkSum": "ff1911f535a3359fa194eeadc1740802"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361448884593
+}

@@ -1,0 +1,49 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.gyroscope",
+    "_displayName": "Gyroscope",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gyroscope"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Input System Gyroscope actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.Gyroscope.html",
+    "_icon": "InputSystem/Gyroscope",
+    "_tags": [
+        "Actions",
+        "InputSystem",
+        "Mobile"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gyroscope/Actions/GyroscopeGetAngularVelocity.cs",
+            "_guid": "0aa453a583cd4e5cad2236338d3c99d5",
+            "_checkSum": "d54b3436411e69929db08916e8c26bf6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gyroscope/Constants/GyroscopeCurrentValue.cs",
+            "_guid": "4da35066959f4bdca5c171d5c0d08d7d",
+            "_checkSum": "a40b6f7d061de9bf588cf9995c13af7f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gyroscope/Variables/Gyroscope.cs",
+            "_guid": "62ec9ebd741d422f8f9f74389f3d74ce",
+            "_checkSum": "debf1d56d2787e8ee58f575ecb3f4289"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361355907919
+}

@@ -1,0 +1,513 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.audio-filters",
+    "_displayName": "Audio Filters",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Audio Filters normally setup at edit time. Use these actions to control filter settings at runtime.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Manual/class-AudioEffect.html",
+    "_icon": "Audio/AudioReverbFilter",
+    "_tags": [
+        "Actions",
+        "Audio"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioChorusFilter/AudioChorusFilterGetDelay.cs",
+            "_guid": "2b472e691ba33fd44b5e28822ed4e2a9",
+            "_checkSum": "e301e4a11011786d8558853dc8d10285"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioChorusFilter/AudioChorusFilterGetDepth.cs",
+            "_guid": "6770c0767eab4944290766dbf04c136e",
+            "_checkSum": "7f93338ae1b859082a64f5fc27ea6850"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioChorusFilter/AudioChorusFilterGetDryMix.cs",
+            "_guid": "dd0975d7ee328224081683703d6631c4",
+            "_checkSum": "4d23edc247ccaa7ecda02242346f9949"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioChorusFilter/AudioChorusFilterGetRate.cs",
+            "_guid": "1e358997e7c9cb04182044eeb5f45058",
+            "_checkSum": "8f0e6ada42d13900199b539fb7056316"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioChorusFilter/AudioChorusFilterGetWetMix1.cs",
+            "_guid": "db204739b51bbab48be2e91a6c6248c6",
+            "_checkSum": "e635d645e11f9a68050d350e8d9a53c6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioChorusFilter/AudioChorusFilterGetWetMix2.cs",
+            "_guid": "6be2d5e2db1cb45468c445ca3390e6f4",
+            "_checkSum": "0477652cad4d6a2b142bc80ada0d9a02"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioChorusFilter/AudioChorusFilterGetWetMix3.cs",
+            "_guid": "27b63a5bd8563524ea0f741bdd0e289d",
+            "_checkSum": "c3572429e8c8bc55d3188e41185c41a0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioChorusFilter/AudioChorusFilterSetDelay.cs",
+            "_guid": "d3696a6155178564b8e240672f502078",
+            "_checkSum": "5cce7c5d7047425d4b7d6c7e323bc42d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioChorusFilter/AudioChorusFilterSetDepth.cs",
+            "_guid": "8346277471b36214082cabce0f9c1d30",
+            "_checkSum": "8aee5b3d0dbf72aa5978afb7c004c7e6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioChorusFilter/AudioChorusFilterSetDryMix.cs",
+            "_guid": "8520747492b73134d80c1ed5d09f48cf",
+            "_checkSum": "73fe3bbe8a25a0cf8dc201ab1f9cd96e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioChorusFilter/AudioChorusFilterSetRate.cs",
+            "_guid": "0de3a7357c11edc488949b3621c1c2ed",
+            "_checkSum": "970cea99d16bfddb731e43ca0376237b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioChorusFilter/AudioChorusFilterSetWetMix1.cs",
+            "_guid": "5d96f4f9afd65204788d6069aaa1767c",
+            "_checkSum": "bf85a0a5db75a6f24d2acf076e1662a6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioChorusFilter/AudioChorusFilterSetWetMix2.cs",
+            "_guid": "5993bb00056453a479c7137e9e7000e2",
+            "_checkSum": "efdd682a29a8cec2542f579c9a9a6059"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioChorusFilter/AudioChorusFilterSetWetMix3.cs",
+            "_guid": "730b6199ea7b48e4ea0f259f247d2ae9",
+            "_checkSum": "78f28fb25e72126761688929623f6795"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioDistortionFilter/AudioDistortionFilterGetDistortionLevel.cs",
+            "_guid": "44f239ff9a2394c45a024da1bcf5a699",
+            "_checkSum": "d3720bc57fb907a5ae71a5e45e7e9f44"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioDistortionFilter/AudioDistortionFilterSetDistortionLevel.cs",
+            "_guid": "c63ed6496e3f3964ea0b945f0b3aad28",
+            "_checkSum": "7e63ca3e1a900883874922c7954a7c17"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioEchoFilter/AudioEchoFilterGetDecayRatio.cs",
+            "_guid": "15a8ca579593ae84989ce9430b156284",
+            "_checkSum": "66a88aba2e9b917b35b020f65c38c249"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioEchoFilter/AudioEchoFilterGetDelay.cs",
+            "_guid": "a0e69486da9122c4d89f7306563e6f8a",
+            "_checkSum": "053323a39a2141ec934e123456a06e41"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioEchoFilter/AudioEchoFilterGetDryMix.cs",
+            "_guid": "b90e740f74d42bd41bdb1719be15a9f5",
+            "_checkSum": "722a6247891ab76d096aedcecc16f70b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioEchoFilter/AudioEchoFilterGetWetMix.cs",
+            "_guid": "8e0098a3eeb5ee74cb660197d8f12b32",
+            "_checkSum": "58733fab0011153aa7b9063b4c124580"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioEchoFilter/AudioEchoFilterSetDecayRatio.cs",
+            "_guid": "aecbc1469ab67db49a17585c8d3905d9",
+            "_checkSum": "a6f75bc77eebd40b631e3cbc9f327870"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioEchoFilter/AudioEchoFilterSetDelay.cs",
+            "_guid": "356f0cbe398e4cd44a665b7b2f91d569",
+            "_checkSum": "cf9d3d37b20e854de10c1a8e8ecd2219"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioEchoFilter/AudioEchoFilterSetDryMix.cs",
+            "_guid": "42db66378e80eac48af45db7d33b6cf1",
+            "_checkSum": "33d2a940116f6d64ec0b1dcd542c6021"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioEchoFilter/AudioEchoFilterSetWetMix.cs",
+            "_guid": "9d58e77d5abb93641b63e6042510cb2d",
+            "_checkSum": "3918b737ed325d5418e6f696b4a1ffa1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioHighPassFilter/AudioHighPassFilterGetCutoffFrequency.cs",
+            "_guid": "1940daed7be9d2d4abb76b6c95ae6fa2",
+            "_checkSum": "82ec440da3349a077ac3dcf616296717"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioHighPassFilter/AudioHighPassFilterGetHighpassResonanceQ.cs",
+            "_guid": "9293c5f70e439c2458db6b03ee8fd4e8",
+            "_checkSum": "2918b34be975b7799bff06cd30dbd67a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioHighPassFilter/AudioHighPassFilterSetCutoffFrequency.cs",
+            "_guid": "82db8ae15bad1294097cf93404ab2067",
+            "_checkSum": "d523fa205aba9ef6f80b84789f4fadf7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioHighPassFilter/AudioHighPassFilterSetHighpassResonanceQ.cs",
+            "_guid": "aaff027b7ec7b754a91ea3284bf3e781",
+            "_checkSum": "8a5a783cdb1c7175b8ee786a31e3b7f7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioLowPassFilter/AudioLowPassFilterGetCustomCutoffCurve.cs",
+            "_guid": "9cd7429918246444ba88016b36fd49c9",
+            "_checkSum": "816a9f95c38b863209d1ac5fc26c24e8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioLowPassFilter/AudioLowPassFilterGetCutoffFrequency.cs",
+            "_guid": "36780f4c557ba8c459db72b931a95878",
+            "_checkSum": "9cf773045b22407050ca51a26ff8be6b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioLowPassFilter/AudioLowPassFilterGetLowpassResonanceQ.cs",
+            "_guid": "fd668d78a650f83409af193318dddc83",
+            "_checkSum": "49069dde52d32dedf272369ca208a233"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioLowPassFilter/AudioLowPassFilterSetCustomCutoffCurve.cs",
+            "_guid": "25ac852b2c13334499ab8115a6e4ecf9",
+            "_checkSum": "f01b50fcc73f5c457efd476997cf4822"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioLowPassFilter/AudioLowPassFilterSetCutoffFrequency.cs",
+            "_guid": "50acd5473bb4e844699ed8c64efb863f",
+            "_checkSum": "ef562c234315ac8fe1182b9eae98cc26"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioLowPassFilter/AudioLowPassFilterSetLowpassResonanceQ.cs",
+            "_guid": "1924c5f48adbecb43bf6e2d298032dd9",
+            "_checkSum": "4df71989f77f9356aca7fffda4bdd2c2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetDecayHFRatio.cs",
+            "_guid": "7a9bb9f601ad60148bc0bf019b203646",
+            "_checkSum": "14e8d91dac691790cb032b0650c37a0b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetDecayTime.cs",
+            "_guid": "d81286dc6a1191442b034a5bb65b3a76",
+            "_checkSum": "ff2f9e50bf72e175375bd3ff56c12647"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetDensity.cs",
+            "_guid": "096587a422b37e04c979c958aba37c69",
+            "_checkSum": "3b5f4dae7c0fa26597702175b2157b6e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetDiffusion.cs",
+            "_guid": "d1defc7f09ebdf74a98a969da5820283",
+            "_checkSum": "97501c53f7510ecc0b708a9992e8b334"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetDryLevel.cs",
+            "_guid": "9c7abca93ae4dc04ea06dad830c83000",
+            "_checkSum": "54bd8cb442f9fabdac972c8e7a13582e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetHfReference.cs",
+            "_guid": "80959912e7ad65245b52d540721307dc",
+            "_checkSum": "348b1c1b6330ab9d0392fc9eb6a3f802"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetLfReference.cs",
+            "_guid": "0dbab080f9c95c74880a3333ded01840",
+            "_checkSum": "61a6f3b10d059d7d5ff0c5a9a25724c6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetReflectionsDelay.cs",
+            "_guid": "d4365cb63af0fb5479688c35bbe72031",
+            "_checkSum": "6a8cd453cb6e7d4206a7096caa82f0e9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetReflectionsLevel.cs",
+            "_guid": "ea44dd94a8d99894fae378333905f4bb",
+            "_checkSum": "e1b05243992f98876209cc4865ebb222"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetReverbDelay.cs",
+            "_guid": "25ac4d211452086428804bb94ad8ad43",
+            "_checkSum": "74c7e8a8fe7ad1c400903fc69e6c38a5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetReverbLevel.cs",
+            "_guid": "f09ed659c0d511c4993e933281afdc28",
+            "_checkSum": "40a26b3009f0bc485614e75ce9016a75"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetReverbPreset.cs",
+            "_guid": "e05d58c79bd99f8408c412b1f998a6d7",
+            "_checkSum": "53fa25ef2aef4f9cbd2f9fc4ae0ee3a0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetRoom.cs",
+            "_guid": "b19de7a8290b01e4286e8a897c1aa194",
+            "_checkSum": "cf4620a7df9eed8c27e38d8a8a59bf61"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetRoomHF.cs",
+            "_guid": "798310e7b1fae5e40a701eb2606e85b2",
+            "_checkSum": "c1c0f1c89502bc3fe60af0a2bd82b1f6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterGetRoomLF.cs",
+            "_guid": "f4dffc11e01981d479c4469d96d489a4",
+            "_checkSum": "86730a3307e46c0531b3d3a8f3fb3eda"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetDecayHFRatio.cs",
+            "_guid": "14851dadb95a4094e8741e08ebec10b1",
+            "_checkSum": "b79de1a8b9b7353993df0b233d5b2881"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetDecayTime.cs",
+            "_guid": "102c8b9f42a136c49892a4602d2b442e",
+            "_checkSum": "62a90ab7bf077ac3004c6100c8c52b00"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetDensity.cs",
+            "_guid": "7029ff33007027f46a599d9be6f697ad",
+            "_checkSum": "d208d54aad98631eb398c24c63fcf39e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetDiffusion.cs",
+            "_guid": "b7ab8bf6073882748b366784e61ac081",
+            "_checkSum": "f7f80e6f4388cf964c4223cecadcde02"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetDryLevel.cs",
+            "_guid": "9c6fc7eb4df7e284ba647b9abaa0a8b1",
+            "_checkSum": "22ebada3e20987863852217266635d9e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetHfReference.cs",
+            "_guid": "0ca58f745e4d32b40b4f23c46fd4375d",
+            "_checkSum": "158a5d782bcfd81b1f8dc3fbc3448b84"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetLfReference.cs",
+            "_guid": "911e0cb271ceccf428391c997cede3ad",
+            "_checkSum": "e129e763c8727a6af4832d44a91cfafa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetReflectionsDelay.cs",
+            "_guid": "941a2bfe228679c44a2848471659e12b",
+            "_checkSum": "bf84b6caef27b44569b7f4f436d78dc7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetReflectionsLevel.cs",
+            "_guid": "6dd7dfa946a5f43428e8a2a9fbbdbd0a",
+            "_checkSum": "f01d8a0d14cfb2324a51b9a4239e37f0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetReverbDelay.cs",
+            "_guid": "e463ccded98092f47ae423827cfe0d31",
+            "_checkSum": "2034f4b55ae3576cad1672bc8d023ecd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetReverbLevel.cs",
+            "_guid": "83167961efc2435458a4da8aac630e51",
+            "_checkSum": "02f4ceed198cf076161f33ccc5684809"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetReverbPreset.cs",
+            "_guid": "72a5f94f50d36084bb30b8ea1eb971af",
+            "_checkSum": "1d52b7daa223e70612768a6100b8da79"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetRoom.cs",
+            "_guid": "d2533a54ec7a4ea4d99ba3327e4a64b0",
+            "_checkSum": "a6cdcf96dbc563f507f14e85622f501c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetRoomHF.cs",
+            "_guid": "b09dd281915d9a241b2eb9e4dfe6a7e6",
+            "_checkSum": "643ccb47da913949fbdb06921d6ddd8c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbFilter/AudioReverbFilterSetRoomLF.cs",
+            "_guid": "e6a52a67e9ea4a24eb5ed9d5e9d4c794",
+            "_checkSum": "471c72020fc83e658fae03267b098b28"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetDecayHFRatio.cs",
+            "_guid": "31bd2f84095f3304696a7cf045626713",
+            "_checkSum": "f24466986c674e88c8f49aea5c31ddfe"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetDecayTime.cs",
+            "_guid": "f8744ab29e3f68f4e95d203c401c0fca",
+            "_checkSum": "ca308601d946dd11a329d11c6d78b013"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetDensity.cs",
+            "_guid": "c044585551ee5044fbfced72316ba4a8",
+            "_checkSum": "3cefaac1e792947db12fc25606925f8b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetDiffusion.cs",
+            "_guid": "4fa4e5ab6728dc2468707b97788887ad",
+            "_checkSum": "cdfd1ac79fb27dc7ba7a6872143202ff"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetHFReference.cs",
+            "_guid": "5da902909eea0bc4d840962fbd967044",
+            "_checkSum": "9349112703af63be7ff1ad023f6b63d8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetLFReference.cs",
+            "_guid": "b9194ae63c837ba439d56639b862720e",
+            "_checkSum": "6d390333f8da02f3e0c59df0955e1468"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetMaxDistance.cs",
+            "_guid": "499549347db12274ea9ebf7eef24a389",
+            "_checkSum": "22c5966c1f21b8fd1f8263f4de25e0a8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetMinDistance.cs",
+            "_guid": "1076a4c47fad5844799e3a36a797083b",
+            "_checkSum": "34202fcac18b2ba6a876de2d000183d8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetReflections.cs",
+            "_guid": "2cf2af13e1000954b9ae826bf3e8a1f1",
+            "_checkSum": "83f645577c5dcc211c0886d343a1f7e5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetReflectionsDelay.cs",
+            "_guid": "68a41b0a56b2a964f84965ece4e7e31f",
+            "_checkSum": "0e50c068c218d258ace395a7fa615996"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetReverb.cs",
+            "_guid": "1c81115252b71824ab3e2c69584c46fb",
+            "_checkSum": "e14e0fe9d782647b108c7aa7c379e5d1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetReverbDelay.cs",
+            "_guid": "176c7ed2c5b468d4a94c8252c8d40c0a",
+            "_checkSum": "3086abbda9679e8a147925957f59d6b2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetReverbPreset.cs",
+            "_guid": "be8f6c42ccea20c42a0d497a1116f3f4",
+            "_checkSum": "8985816d956cea3225469b930f4acdf3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetRoom.cs",
+            "_guid": "d5fb3c34f5c31854898bae4647a61ee7",
+            "_checkSum": "73b6f87ca0e7a9b536394083a1665e14"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetRoomHF.cs",
+            "_guid": "eebb5f29dba7f6d4bab3367942d98a19",
+            "_checkSum": "163886b13e18ecc8aabe0d25e56ba182"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneGetRoomLF.cs",
+            "_guid": "3d804143a0fd3eb40b2a04d98f65fe8e",
+            "_checkSum": "5435960c2dc8eb8b96a477651c711848"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetDecayHFRatio.cs",
+            "_guid": "41f69d453c2fbe14b93d014c184f7d34",
+            "_checkSum": "e41cc8c6858399dcd5b4473c98752868"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetDecayTime.cs",
+            "_guid": "39d06dd6909e4e242b2c949f2237df89",
+            "_checkSum": "2cf236febe17d82d98d1d785cb54affd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetDensity.cs",
+            "_guid": "c37982d93f5394347b17baf88828274f",
+            "_checkSum": "346c675a4710763f0fccbd9a91ba2492"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetDiffusion.cs",
+            "_guid": "a5106d39d7ed8b54fb25f3db1d14840e",
+            "_checkSum": "e2e9d2a4df9efe3e53d6f60d47ab10ea"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetHFReference.cs",
+            "_guid": "0c0477c3dcdf7a2418b4a166d1ee4a36",
+            "_checkSum": "43f94f8cca21cf311f255f6efd5efaf6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetLFReference.cs",
+            "_guid": "bdd134120d14f234d9de34c59cbbd818",
+            "_checkSum": "a7fc6fd1f03649eb236a2644cefeb360"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetMaxDistance.cs",
+            "_guid": "d20a4c76fc844734babc2dd421f9ecb8",
+            "_checkSum": "90c7dcea377b5974ba83635a4c8fa10c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetMinDistance.cs",
+            "_guid": "128d88eb9b38726458a6292f24f7e4cd",
+            "_checkSum": "902ff8b5ba5dbf7c2be3a955e7854ca5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetReflections.cs",
+            "_guid": "2cac18e04d6c432409fe73a9f22868be",
+            "_checkSum": "5feffacd9637f995813a20e09d58fa64"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetReflectionsDelay.cs",
+            "_guid": "f5f5b684bf4bdb9419b45b47e1123f74",
+            "_checkSum": "a90d396ded6d9ee2eb408c172b13dce7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetReverb.cs",
+            "_guid": "fe32e98868d5a87498146c912d887f82",
+            "_checkSum": "481875fe33e81b8c271afe379de98211"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetReverbDelay.cs",
+            "_guid": "35f81237608e91a4d94fc2864f5e8678",
+            "_checkSum": "03cf757e59045c40e030a8985c2a9ad9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetReverbPreset.cs",
+            "_guid": "3aea5d4045cc6f64e872e34a715274a8",
+            "_checkSum": "134e3ae06c0a851cc94da471a5421f10"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetRoom.cs",
+            "_guid": "2843ca2729db6e64c8edc48555bafa12",
+            "_checkSum": "41ef4070f4ea169196dbd1aebf9bd69f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetRoomHF.cs",
+            "_guid": "ac4fd971b4f9b714db0666649524fe3e",
+            "_checkSum": "acb3729e33d4329d290277c16e9e5dd5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/Filters/AudioReverbZone/AudioReverbZoneSetRoomLF.cs",
+            "_guid": "deb24c0fd7271734e8ae4eb50c7f608e",
+            "_checkSum": "40338e8e7638e57f0c8daecee6e369e8"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361391374350
+}

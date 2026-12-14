@@ -1,0 +1,213 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.universal-render-pipeline-volumes-overrides",
+    "_displayName": "URP Volume Overrides",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides",
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides"
+    ],
+    "_dependencies": [
+        "com.hutonggames.playmaker.universal-render-pipeline-volumes-color-grading"
+    ],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [
+        {
+            "Name": "com.unity.render-pipelines.universal",
+            "MinimumVersion": "14.0.0",
+            "MaximumVersionExclusive": ""
+        }
+    ],
+    "_minimumUnityVersion": "",
+    "_summary": "Override state actions for URP Volumes.",
+    "_description": "Adds PlayMaker actions for reading and setting URP Volume parameter override states, including color grading overrides.",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@latest/manual/Volumes.html",
+    "_icon": "Rendering/URP Volumes",
+    "_tags": [
+        "Actions",
+        "Render",
+        "URP"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/HutongGames.PlayMaker.UniversalRenderPipelineVolumesOverrides.asmdef",
+            "_guid": "d5e4d7fd71de42139cfc1c1fb167e781",
+            "_checkSum": "1582a2d4bbd01fd94c91af5604dbfaa3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/BloomGetOverrides.cs",
+            "_guid": "3184f03b005e4455906615f3de915e2e",
+            "_checkSum": "0af901b931ccde0b047f1dee3acaed6c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/BloomSetOverrides.cs",
+            "_guid": "c408aff0cb6c4ead97d69e546253b292",
+            "_checkSum": "fd44b199ac4bb74847cf94243afeb60a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/ChromaticAberrationGetOverrides.cs",
+            "_guid": "8a60061af6b241eda51b9e8831daabc0",
+            "_checkSum": "a1fc135cc973d436f27c617aff43644e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/ChromaticAberrationSetOverrides.cs",
+            "_guid": "fcbfc99a43454da38ea7179b02bccc55",
+            "_checkSum": "c415e9d23238cd337a30393aa59737ce"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/ColorAdjustmentsGetOverrides.cs",
+            "_guid": "a08c308c07b140c7ab42a247e0c16522",
+            "_checkSum": "13bb8afc86722872e9704845f7973414"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/ColorAdjustmentsSetOverrides.cs",
+            "_guid": "8a8b4767b30b4267a01a3078423acbfd",
+            "_checkSum": "ff36c9e73bf29013cea6d138857c3cea"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/DepthOfFieldGetOverrides.cs",
+            "_guid": "08776fa6fc8a4da6b54caef95a641ab5",
+            "_checkSum": "ca84376590cc0c960d82eccf1568a263"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/DepthOfFieldSetOverrides.cs",
+            "_guid": "53cbed3c54d74c74902205eec3d84568",
+            "_checkSum": "e1aa4d6205b6af31a193230214723e4b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/FilmGrainGetOverrides.cs",
+            "_guid": "588373158e284a159f67cb3f0509fc67",
+            "_checkSum": "9078685be78757472de74e9715a53c2d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/FilmGrainSetOverrides.cs",
+            "_guid": "5cd48eb90ebb4198a26aed772ea3b003",
+            "_checkSum": "3f440b0b2b567b632c744734eba80d04"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/LensDistortionGetOverrides.cs",
+            "_guid": "40528f871f374b2ab2c116d44ac3f5f3",
+            "_checkSum": "972e9369f22e17803b9b58c4706eecfd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/LensDistortionSetOverrides.cs",
+            "_guid": "9c4f7f13aacd48d7b5c266486cc2dde1",
+            "_checkSum": "d898245d604a9df3cd0726fc112524f7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/MotionBlurGetOverrides.cs",
+            "_guid": "fce02229e3c84e6d87e600f71783690f",
+            "_checkSum": "c625d66b27ff8780b4da8b3cf128588f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/MotionBlurSetOverrides.cs",
+            "_guid": "18e025e35dd544a599bc8244e16e3ade",
+            "_checkSum": "1f0bacbde4382d50bc0cd70eb48cf9b0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/PaniniProjectionGetOverrides.cs",
+            "_guid": "7e73cd84e80640f59c33297e1d990004",
+            "_checkSum": "3de8be30b13bf3d6237131ae913de1a4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/PaniniProjectionSetOverrides.cs",
+            "_guid": "07c9ba9afd764cc89db8724b39cf15c9",
+            "_checkSum": "fca70677d8490f4bcd58d5b0b2b18042"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/VignetteGetOverrides.cs",
+            "_guid": "2d8afef4b2dd4f85a3f59acc976b8ae9",
+            "_checkSum": "3d22b1227f3bb1487f51e13c1480b093"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesOverrides/Actions/VignetteSetOverrides.cs",
+            "_guid": "212c1d9fbeff4f909079a82bbdd57fa4",
+            "_checkSum": "82e18eb81e488bd208d6394842d7d323"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/HutongGames.PlayMaker.UniversalRenderPipelineVolumesColorGradingOverrides.asmdef",
+            "_guid": "85afa89b813d465b9d5574b2eb3f1bd3",
+            "_checkSum": "fa4f8f4444f8ce6237c853ba09486c81"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/Actions/ChannelMixerGetOverrides.cs",
+            "_guid": "2f701f023bba47a1b19501a45e77add0",
+            "_checkSum": "2194b8f71fad13189e145551f946beb8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/Actions/ChannelMixerSetOverrides.cs",
+            "_guid": "c1bfd9a35e3b456ea2346203caf447a6",
+            "_checkSum": "0bb0f17a50823568d0843d2edf2d89a8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/Actions/ColorLookupGetOverrides.cs",
+            "_guid": "78c78b8cd654408a910739122559135b",
+            "_checkSum": "95dab281bf3e79dde427a0bf8d609c1b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/Actions/ColorLookupSetOverrides.cs",
+            "_guid": "86e19808639e4429a923fa156e653655",
+            "_checkSum": "71d25e9898a60f3b11638d6da499b18a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/Actions/LiftGammaGainGetOverrides.cs",
+            "_guid": "520125611c244715b7b1867cf8a92136",
+            "_checkSum": "341070e3bfc9c88014d3a930059425b5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/Actions/LiftGammaGainSetOverrides.cs",
+            "_guid": "27f01db775c64505a882609a91b9256d",
+            "_checkSum": "7ad3b43ae4e661c3a9c6c0eb73b39813"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/Actions/ShadowsMidtonesHighlightsGetOverrides.cs",
+            "_guid": "48f2da07b2c540a4b64c3636333042df",
+            "_checkSum": "43e9f3ff369d30d15b47317b182211ad"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/Actions/ShadowsMidtonesHighlightsSetOverrides.cs",
+            "_guid": "963e4106c4f7411a911c5b9af585a40b",
+            "_checkSum": "c435ecf7276c0ba103f4ceaa84b62026"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/Actions/SplitToningGetOverrides.cs",
+            "_guid": "82013203a5004506ad72812d5beddb15",
+            "_checkSum": "d07e3c32373fd5f11f850becae4bb547"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/Actions/SplitToningSetOverrides.cs",
+            "_guid": "e05101f1156b44da93ee62e1b6d8d93d",
+            "_checkSum": "bbacd3acaf3b8587ea563253052e5374"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/Actions/TonemappingGetOverrides.cs",
+            "_guid": "63812511354e419ca707ef50cd61e7d3",
+            "_checkSum": "e37919c51605b1a00f66d4a2707e3898"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/Actions/TonemappingSetOverrides.cs",
+            "_guid": "d28118ca24ce436282350e237c01355a",
+            "_checkSum": "5297612cf0fc2284856e3b5b1c5fa960"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/Actions/WhiteBalanceGetOverrides.cs",
+            "_guid": "ce803275d3ab4b0d8b019e62e3310d95",
+            "_checkSum": "3f56ca6ff72a1326f0f2b8d9d857ee47"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UniversalRenderPipelineVolumesColorGradingOverrides/Actions/WhiteBalanceSetOverrides.cs",
+            "_guid": "3a90e383db104c3692b4c9ff2cca9010",
+            "_checkSum": "c70914ca59542e56e10acaf3ee88bb88"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361280209007
+}

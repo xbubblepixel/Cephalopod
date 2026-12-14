@@ -1,0 +1,278 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.render-settings",
+    "_displayName": "Render Settings",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to control Render Settings at runtime.",
+    "_description": "The Render Settings contain values for a range of visual elements in your Scene, like fog and ambient light.\n\nNormally these settings are set up at edit time, but you can use these actions to change them at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/RenderSettings.html",
+    "_icon": "Rendering/RenderSettings",
+    "_tags": [
+        "Actions",
+        "Render"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetAmbientEquatorColor.cs",
+            "_guid": "ff6375c60934a76418fbcc2aa4be91bc",
+            "_checkSum": "82c8faf2a2cddae306d90a7b182ef0bd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetAmbientGroundColor.cs",
+            "_guid": "68ab492819d9c5b48a98bd60084acf4d",
+            "_checkSum": "2e9a25f6070cdffceb0a3b579e58edad"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetAmbientIntensity.cs",
+            "_guid": "e53ddb41215e0054cb713bba32f0c0b8",
+            "_checkSum": "bef3fd55755d07b2a8dfa1c0ad9a7c6e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetAmbientLight.cs",
+            "_guid": "27f7df9beedd9d14a981bbf78290437e",
+            "_checkSum": "dcd57c0ec3ccaa6b5740c14f1b6a68d6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetAmbientMode.cs",
+            "_guid": "2e422c8dcea3f2946b8a4f76f8f52af7",
+            "_checkSum": "0789b0b811b7af560e408d7d6df42e3e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetAmbientProbe.cs",
+            "_guid": "23090095a934cd940911a9288ae43363",
+            "_checkSum": "10184f0b4e5d482645dd27896092bcf9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetAmbientSkyColor.cs",
+            "_guid": "c93a1691c9b66764ca35e2329a9f3e72",
+            "_checkSum": "b7b13d09ed6505f03345867bb06a57a8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetCustomReflectionTexture.cs",
+            "_guid": "daf1968f06cccd442816062855d475b7",
+            "_checkSum": "efb10a710fbb71caf21a1bb2e7d34b86"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetDefaultReflectionMode.cs",
+            "_guid": "d84fb4cd6dbdb0b43a8075ec3fe6b1da",
+            "_checkSum": "8baf13d1d0515236f34fc939b5f92972"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetDefaultReflectionResolution.cs",
+            "_guid": "b5f977a8592087a4699d9e8dbef47a78",
+            "_checkSum": "ae2372f16ce75e7ee46e3651b3c47099"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetFlareFadeSpeed.cs",
+            "_guid": "72526c4a4f51a674e898ef749b8b77ec",
+            "_checkSum": "0b874480fc88b61e5e116fa5dd408ef8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetFlareStrength.cs",
+            "_guid": "b3fc9eb792d50514db8800a9a2a8abfe",
+            "_checkSum": "f78101a0f1b13e06f3c0168e2e3ee6f9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetFog.cs",
+            "_guid": "cfe560611fd81ac4e8eb0ca58daa4abb",
+            "_checkSum": "599486f4d7f49403d353ff52cb0c6b93"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetFogColor.cs",
+            "_guid": "8d31b121c30ca8d45b045794f9ae58cd",
+            "_checkSum": "538998216161ed04ddd39366a672e6c0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetFogDensity.cs",
+            "_guid": "879eadeb3e90cb94ebe36ce25f90d52a",
+            "_checkSum": "927b892ec9e5128287f7ee7b228071f2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetFogEndDistance.cs",
+            "_guid": "63eabaa0faec1e240afb04d643f4b268",
+            "_checkSum": "b828819ebe57498a1dafcd986b37fc74"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetFogMode.cs",
+            "_guid": "7bb2f48a296ee7f43b441de2c59f37a3",
+            "_checkSum": "74a46138f77d803b1503926d9b6e39b6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetFogStartDistance.cs",
+            "_guid": "66f2c6bf6ddeb5343992cfa2cb192b7f",
+            "_checkSum": "2d94231e9e304b63e7bda6e981ac86d4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetHaloStrength.cs",
+            "_guid": "c508f31349a8a7f42a1bba04cadf240a",
+            "_checkSum": "4742c1534197ae3481f6b376e661ec26"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetReflectionBounces.cs",
+            "_guid": "707b106d591dd054f8b29b46c202c4d8",
+            "_checkSum": "9fc420121414a0898ca14861af456c64"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetReflectionIntensity.cs",
+            "_guid": "55be245de36bda14182bfd4d0f75c36a",
+            "_checkSum": "ea8a367a8cb2421df75e6b44392032bf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetSkybox.cs",
+            "_guid": "d42760797caca66409e212090b71a9c4",
+            "_checkSum": "953db8d9dce524de10be956734cac6cb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetSubtractiveShadowColor.cs",
+            "_guid": "262b0610a271c9e43b2b514c3ace73e3",
+            "_checkSum": "f78442e56183d5ea5d06a12a2e1d3546"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsGetSun.cs",
+            "_guid": "0e1bfa7c9e78a3f49a7de169a84e6107",
+            "_checkSum": "8d60d8f4c548cbe212817e5f2f236a18"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetAmbientEquatorColor.cs",
+            "_guid": "85c9dfc5acc40b84f852f99e160208c6",
+            "_checkSum": "3fc5808dbe458356d0f91b4aea95631a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetAmbientGroundColor.cs",
+            "_guid": "331873126faf0a44ca5887f1bf100036",
+            "_checkSum": "702fa8ea1ef3e399389976a70b1107c8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetAmbientIntensity.cs",
+            "_guid": "1d3a989292929254189faec70611166f",
+            "_checkSum": "d4f8be56bd63bd5244cbc5218256c89b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetAmbientLight.cs",
+            "_guid": "c0c333574eeb3c64cab726570976e1b2",
+            "_checkSum": "c326a48712051ce366124c7735beaadc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetAmbientMode.cs",
+            "_guid": "af3c229a7b09ead458bfd4b5f7a925d7",
+            "_checkSum": "3853350ed5a7caacb25895be53c788ed"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetAmbientProbe.cs",
+            "_guid": "49461db3dffca024e9eb5d01462afa12",
+            "_checkSum": "e5fc9bf61e2b6c3ea0aca292e308be7d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetAmbientSkyColor.cs",
+            "_guid": "ada2bf5cdb1e2584cb924a62e4742219",
+            "_checkSum": "7de8414ae41fd950dba3eb42fe7e571a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetCustomReflectionTexture.cs",
+            "_guid": "59921a5cbe51b4344a53973bec620d25",
+            "_checkSum": "93448af66aa8e9475a8667da4506d58c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetDefaultReflectionMode.cs",
+            "_guid": "62fccf12b9ef9a34284738077d3830dd",
+            "_checkSum": "614e2ad72bb8541d16e8991a588c6842"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetDefaultReflectionResolution.cs",
+            "_guid": "774c1e6a6cb6cfc45a5d2f658608b1d0",
+            "_checkSum": "a71b86dc5d62e6e4d790eee68f4177b3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetFlareFadeSpeed.cs",
+            "_guid": "51a9d8673d75cf6449324d170d562c0b",
+            "_checkSum": "86d85995da83fa5b7d90f0d8452b1aab"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetFlareStrength.cs",
+            "_guid": "1ebd933011987a64c8514ee68234bf47",
+            "_checkSum": "f9394131dd92be72036f235b919fccd8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetFog.cs",
+            "_guid": "4bac2aae1474c064db947fdaae34403c",
+            "_checkSum": "f0966a8c82d7920ff7dd5cc697dbf9bd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetFogColor.cs",
+            "_guid": "df674fd4f8c32f24aaabb5f8b5d0f42c",
+            "_checkSum": "86fbece9cb5dcec5bd1bd78f5ca3c283"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetFogDensity.cs",
+            "_guid": "2edac253594ce714e8412b45b71ce74b",
+            "_checkSum": "7b30585353061ef95dc54ace647b8f0f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetFogEnabled.cs",
+            "_guid": "c32e2e3b778340f7af7afc0e40262bfe",
+            "_checkSum": "5097eaceea2283b6b4234ee4870a6ea7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetFogEndDistance.cs",
+            "_guid": "da8d75862420baa4e82ef087c37390d5",
+            "_checkSum": "e85ad9b47e4d473e10ced197811c5dd7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetFogMode.cs",
+            "_guid": "4083d18909db0014f9cfc91b5b62e6bb",
+            "_checkSum": "bcd3983a9c87f71f5ad70386e069510a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetFogStartDistance.cs",
+            "_guid": "22bc705656fbf1b4383788f4416e6d3f",
+            "_checkSum": "6b3b0e616daffd964be14e70aa5af4ca"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetHaloStrength.cs",
+            "_guid": "43ecd4c318913704d9af285cc7a90673",
+            "_checkSum": "1510c8a3f28d42df552e34202e56eecc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetReflectionBounces.cs",
+            "_guid": "e2eaa3b092bbe164d9cd0cb578b92364",
+            "_checkSum": "4dfb60767151f8fa92df0653aa54c555"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetReflectionIntensity.cs",
+            "_guid": "b2130a34595dbb549b63c7ebb4d0f3f4",
+            "_checkSum": "83d39216a5a7c8b1021034c73e599c79"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetSkybox.cs",
+            "_guid": "95f71c01d3c095f479c605b017eee905",
+            "_checkSum": "73753852efa8ba3e9e06ef95a722bf53"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetSubtractiveShadowColor.cs",
+            "_guid": "c24170005916bd649b1e681c3a2c36b3",
+            "_checkSum": "3e515194531630cbbc4708fe4be7abe7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RenderSettings/RenderSettingsSetSun.cs",
+            "_guid": "846ace074db09dd4e880e5c88fc63080",
+            "_checkSum": "52e562c38bc66a9865f5781498e6e547"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361604855084
+}

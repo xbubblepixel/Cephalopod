@@ -1,0 +1,728 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.physics-articulation-body",
+    "_displayName": "Physics ArticulationBody",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions for Physics Articulation Bodies.",
+    "_description": "The main purpose of physics articulations is to provide a realistic physics behavior for commercial and industrial non-gaming applications that involve joints.\n\nFor example, they make it a lot easier than the regular Joints to simulate robotic arms and kinematic chains.",
+    "_helpUrl": "https://docs.unity3d.com/Manual/physics-articulations.html",
+    "_icon": "Physics/ArticulationBody",
+    "_tags": [
+        "Actions",
+        "Physics"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyAddForce.cs",
+            "_guid": "3d907de3c9f221d49b024c7d74588848",
+            "_checkSum": "a94a0a5c51a78f88d5a3b0b3cbc33355"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyAddForceAtPosition.cs",
+            "_guid": "7bd5edaeed9fe2c45967d2a511d0ba8d",
+            "_checkSum": "a14bcdb3f02de343da9e84c855bad7ad"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyAddRelativeForce.cs",
+            "_guid": "c53870c545b2cbb4e88b1f1179fa8581",
+            "_checkSum": "fa8673f5f971113e85e5f009b8dbf3ad"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyAddRelativeTorque.cs",
+            "_guid": "0d81260738346fc43b3701b530b8df53",
+            "_checkSum": "54a666d1652f47134b63c2c5454c86d1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyAddTorque.cs",
+            "_guid": "67d6e4269a9f59c42bb00e9d1fcce915",
+            "_checkSum": "29227c782c045f7273b2bbbc9b42c9fd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetAccumulatedForce.cs",
+            "_guid": "de38a13059fbed34fa45a7d2e05ea39f",
+            "_checkSum": "40a17703221c0fd8338b9015c2bbbee8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetAccumulatedForce__Step.cs",
+            "_guid": "b5d1682fb4071954a85d3c4d4a9adb84",
+            "_checkSum": "639b1ab213c5db694bb3cce27cced507"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetAccumulatedTorque.cs",
+            "_guid": "e4981e5610ef8fe4e88156fb10954086",
+            "_checkSum": "c72ceb909b373a9bffdb1d047038bcea"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetAccumulatedTorque__Step.cs",
+            "_guid": "8de5db05ac2796b43808209c2bfa27c6",
+            "_checkSum": "f0310d8fd350907f7665f90b049adb4d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetAnchorPosition.cs",
+            "_guid": "2dff30548f27a9c42b0f4f6431127c33",
+            "_checkSum": "53052db1b432c9f19e6a1150f7b897fe"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetAnchorRotation.cs",
+            "_guid": "ec8e65f65707ded41badd8bf1c76dca4",
+            "_checkSum": "a20fc9dca2d8a0603f8d38f616154690"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetAngularDamping.cs",
+            "_guid": "7cc63ae7cfc7e8044abb5ae03d2c83e9",
+            "_checkSum": "b0e2f45409838f950ea339bbd1e5e4e8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetAngularVelocity.cs",
+            "_guid": "396cd62f042f52849938f69a6724b22a",
+            "_checkSum": "08f8bd4822fb7b2f6e043607d3024943"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetAutomaticCenterOfMass.cs",
+            "_guid": "82c8eb9d911182b4f9a839814e74ccea",
+            "_checkSum": "e8fb444393d57d006062bd3bc903784c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetAutomaticInertiaTensor.cs",
+            "_guid": "a330c87589d3f9e4f81f9c3b2c43010a",
+            "_checkSum": "5f2034b196eec15b26db3f7168757f75"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetCenterOfMass.cs",
+            "_guid": "00d7f140c3a074c4f97960471915529e",
+            "_checkSum": "c9bd9afa07b677345ffad4959ec6f195"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetClosestPoint.cs",
+            "_guid": "a9d02e4b9cd57c6439183b25ea65b923",
+            "_checkSum": "4de5565805c23ca5c1769866db19c8ae"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetCollisionDetectionMode.cs",
+            "_guid": "b5f77516fa5b8ed45be6c9afcb9f6a2b",
+            "_checkSum": "93b0c0ccfc4024cb9969fd8265d9ed85"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetDofCount.cs",
+            "_guid": "d15c331ea726de24698ec4e4ca9430d8",
+            "_checkSum": "2aa0c25fa89af339e551c8a8f4436db3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetDofStartIndices.cs",
+            "_guid": "2567a78c6ef7a004f9ef68d3ce76e421",
+            "_checkSum": "0884d58378750298cf9aa637f0cc96f7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetDriveForces.cs",
+            "_guid": "90c546e32ea70d24cb26c1c8b7fc94f4",
+            "_checkSum": "0e67ad0967536704142d49518a39f06e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetDriveTargets.cs",
+            "_guid": "9ceadaf740b211f4e873cc05d086230b",
+            "_checkSum": "9e889e7bde9a08c16cf3c44d6270334c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetDriveTargetVelocities.cs",
+            "_guid": "19bdd00917c5f5944a57c61159119376",
+            "_checkSum": "90a84df14a0141e62cec165fb59dfe9a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetExcludeLayers.cs",
+            "_guid": "7f2fa17d02d3196438c083a8d8cba82d",
+            "_checkSum": "ce9f93a79690eca5761890d7a3d517dc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetImmovable.cs",
+            "_guid": "58c0fd7b3ed0daf4c8e579edc9d883e7",
+            "_checkSum": "d9324631c88bb81cee067e6286ec642e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetIncludeLayers.cs",
+            "_guid": "24d4ad3619226c243a7b33713adf154f",
+            "_checkSum": "0630dbb736f0523e342584b85cc04a83"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetIndex.cs",
+            "_guid": "0bf52497be5f1b446a05324fc85bba2a",
+            "_checkSum": "774a9dfccc78a4961b63923eb22a011a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetInertiaTensor.cs",
+            "_guid": "62b0586e93c55254bb54d2a403d44fda",
+            "_checkSum": "811ec3939474185a4628dd897ffb4003"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetInertiaTensorRotation.cs",
+            "_guid": "4e60ddd84cc2aa849acc5bb35d3a8eb3",
+            "_checkSum": "46e14ac861d5dfbcd6ccb070790cb13b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetIsRoot.cs",
+            "_guid": "88ba7e79fa0def94fab5f9665ef13812",
+            "_checkSum": "3b3e44318a139f80ebec6859a42500f0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetJointAccelerations.cs",
+            "_guid": "d180c201bf225854c8dd3f85c6c7d8c9",
+            "_checkSum": "28ec17802632d43a545382ea855c9ee3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetJointCoriolisCentrifugalForces.cs",
+            "_guid": "edf52bdbc5708064586afdbe4a0026a5",
+            "_checkSum": "e90208f2a32bfd57fc88fa738c93d315"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetJointExternalForces.cs",
+            "_guid": "5b616f0bfc9413b448956b6dcb493609",
+            "_checkSum": "22fce3f71f5b9769f4deae7bb9d0cb31"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetJointForces.cs",
+            "_guid": "63bbf439fa4f2bd429d82063764a3741",
+            "_checkSum": "5026a220a9b87bacefbbc1c374103e88"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetJointFriction.cs",
+            "_guid": "c532511ad94b53b4ea0e982516afbf55",
+            "_checkSum": "ba7389dabe24539306e677ea54cc738d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetJointGravityForces.cs",
+            "_guid": "c7a142cb961c0754da1401277d6ff74e",
+            "_checkSum": "fccea4ec1591b1c869f78a3cae786be1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetJointPositions.cs",
+            "_guid": "e58ceb1f7cf4c0a4399decf3304ebb14",
+            "_checkSum": "f26cff890e47c73c2cf05c9372155a0c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetJointType.cs",
+            "_guid": "fed633f135f44f745acfc05afe9b371a",
+            "_checkSum": "28a3bf11e0a29231458c2b67cc4a65fe"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetJointVelocities.cs",
+            "_guid": "d3bf1b95df254ec49846b58ac03790ab",
+            "_checkSum": "7623dc7bc17c5f027c2ec9c5ddb20527"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetLinearDamping.cs",
+            "_guid": "b03040f79d6ef1b428e51e8ed83c6d94",
+            "_checkSum": "548e4219418c48c182257b24b92e2e05"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetLinearLockX.cs",
+            "_guid": "6cb7076463f10dd4699d22f589ecef3c",
+            "_checkSum": "1716486aac080ee742d111ebe8fd4905"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetLinearLockY.cs",
+            "_guid": "6d5d1eba2435ec9439cd5b29026d981c",
+            "_checkSum": "0c8d51c05f36be4283f3a98925398637"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetLinearLockZ.cs",
+            "_guid": "ad04c0187f6c6244fa33e8181ee3dd87",
+            "_checkSum": "5c787e3181ae22fa72f927ed58b4611d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetMass.cs",
+            "_guid": "9d2e82eb3438d9347ab970dba07c88f1",
+            "_checkSum": "97cdcd62576affa1e0980f55078267dd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetMatchAnchors.cs",
+            "_guid": "a3f8f7c5189e9fa428c5e7e786a3e24f",
+            "_checkSum": "356ba9d060495915dc541bb2fa8be1e5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetMaxAngularVelocity.cs",
+            "_guid": "b645d151d7ca0304094889264052a372",
+            "_checkSum": "227df851cf4cedb254568fda5c71c21b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetMaxDepenetrationVelocity.cs",
+            "_guid": "6be9116bc3fb2d846b9a34995d665050",
+            "_checkSum": "0f038c18a61c2a6d04752504e46eedab"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetMaxJointVelocity.cs",
+            "_guid": "843bf6f9443161b45878bdd844ae40ed",
+            "_checkSum": "b61bb4a746a10fe1baf41815769d26bc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetMaxLinearVelocity.cs",
+            "_guid": "d044e06a39427f148a4c99410376868f",
+            "_checkSum": "5e49cc1a14a1698bdb718aaf78fde4ef"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetParentAnchorPosition.cs",
+            "_guid": "7d7f2ba4ed6c71449abfb1fde7a2b587",
+            "_checkSum": "67f6a39947dd212da8815e2bf9c03a93"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetParentAnchorRotation.cs",
+            "_guid": "998ffe91070431b4f9d814a4005098a7",
+            "_checkSum": "71490ba385981ac15d60a4e04fc8c014"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetPointVelocity.cs",
+            "_guid": "843eec11fcb56b845a1be1e3bd69746e",
+            "_checkSum": "f507535b5e1c8771b99fea50add524b8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetRelativePointVelocity.cs",
+            "_guid": "ba393f2fdd9c3b84fbfbfb5d070c6ef2",
+            "_checkSum": "b2ee93bae554d517066b160bda6aa713"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetSleepThreshold.cs",
+            "_guid": "c2da2638b802c77478213024077ac904",
+            "_checkSum": "b85fc7eede7d676daf776363349f1685"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetSolverIterations.cs",
+            "_guid": "154e4efc62fdea445b1b07b04e0d0228",
+            "_checkSum": "8ea5de02ad2e3afb58b04203a97bb7ef"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetSolverVelocityIterations.cs",
+            "_guid": "a3bf12cfab367f641a8f58a15c88fce2",
+            "_checkSum": "ffc81d88e4995c161a34543605aa7ca4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetSwingYLock.cs",
+            "_guid": "aba5730f0e2260943acc60603e253bb8",
+            "_checkSum": "5e9b9f1e4737090cac9a83119a35fc96"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetSwingZLock.cs",
+            "_guid": "cb377140572c1054592147ce5d0e086f",
+            "_checkSum": "b80eb709eb76ea74a4820a15073196b6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetTwistLock.cs",
+            "_guid": "3f09b0090273e2842a89d41b0dc81809",
+            "_checkSum": "1fc4d83e1e1eb86c9eaddcbaa20140d9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetUseGravity.cs",
+            "_guid": "cb9a7adf49bd8e64e82630f8cfafba95",
+            "_checkSum": "c9a81f03b971bb6746df5c298c871969"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetVelocity.cs",
+            "_guid": "f10f2f28999072e42b58ae06d1cca0d0",
+            "_checkSum": "97e57b3cfe1a6f5415d2442e501f99d3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyGetWorldCenterOfMass.cs",
+            "_guid": "64de1b3a1c018084484d2a77d07f9a07",
+            "_checkSum": "0f8d022ebcd89c7c28165deee96ab168"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyIsSleeping.cs",
+            "_guid": "e8bce7131432c334d83b0039b1f10edd",
+            "_checkSum": "a0abf010e7a0d820db6d12d5366795de"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyResetCenterOfMass.cs",
+            "_guid": "c83e1d68915105d4ea1ad96a150c7d92",
+            "_checkSum": "615c6263217e310cc0d7d52ae1fc3008"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyResetInertiaTensor.cs",
+            "_guid": "d71af1b9528a06a4da8a45354bbd3be0",
+            "_checkSum": "c7410d58da42dca7ab9de4a109874a8a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetAnchorPosition.cs",
+            "_guid": "4ab965dccb4d2b54fac934c1dc57c933",
+            "_checkSum": "ce8b7d14491472fc3e0b38fc4194b39c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetAnchorRotation.cs",
+            "_guid": "491a8d49291a6c740a989a9fb90b5559",
+            "_checkSum": "20a5b3acb5bc91c916aee1fdfef8bf73"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetAngularDamping.cs",
+            "_guid": "422386f2cbde79f49abe1677089d92da",
+            "_checkSum": "43207a5024038078b20c52cd70868ee0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetAngularVelocity.cs",
+            "_guid": "3f2fc7d3a67233b4cb200e6d477fc8ae",
+            "_checkSum": "2f3bcf3256b3b3f47878a1ab7a64bd0a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetAutomaticCenterOfMass.cs",
+            "_guid": "edcadb2469f72cf48957a1e8e5ea1935",
+            "_checkSum": "86082bdd54a4d68f8c7f8160c16f6bd1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetAutomaticInertiaTensor.cs",
+            "_guid": "144fae5260bbd3f48b4f541874af9229",
+            "_checkSum": "93bee8738771e02a990b9abec883eb6e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetCenterOfMass.cs",
+            "_guid": "7c992001703dc7745aa82df218209bf1",
+            "_checkSum": "f4542c1f6dc92582d32f4c248f2cb54f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetCollisionDetectionMode.cs",
+            "_guid": "2394a36705a8fe642aa855cf2e6cbd08",
+            "_checkSum": "7066acd260096fd10796d70743b56c51"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetDriveDamping.cs",
+            "_guid": "2d30a2418b1a66d42a91c7d97a49c510",
+            "_checkSum": "d3ca981b5c47a933bfed8b7c4b593765"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetDriveForceLimit.cs",
+            "_guid": "da2774e4dc37a3040a3f473a3d065921",
+            "_checkSum": "82e763e1e31e595b646afc642a813d56"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetDriveLimits.cs",
+            "_guid": "a587a535eea541b4eaac0d90c82c10cc",
+            "_checkSum": "0f10f824fc81335a9c6fd2391bed38c9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetDriveStiffness.cs",
+            "_guid": "3cfb60524c6711d4e81d39e2b1a7b6c4",
+            "_checkSum": "d1bdab14025a8de07fd8a3a770eed3da"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetDriveTarget.cs",
+            "_guid": "ed2d6f924c7823f4c8a1c37c536ce514",
+            "_checkSum": "fefc0d1dffc6e4e4c36c2e427ec44823"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetDriveTargets.cs",
+            "_guid": "c7018ce92749b6c488bae191583ff54b",
+            "_checkSum": "9f9b66a3182b2ac558be9691f358745b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetDriveTargetVelocities.cs",
+            "_guid": "3967636f0b982204d891f19e6bb2f31a",
+            "_checkSum": "940bb3a5de8a9f3452620ec34dcab373"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetDriveTargetVelocity.cs",
+            "_guid": "6fb4acf1596f51c45ab670262d478d29",
+            "_checkSum": "39aeaf4bdd9fc67ed7383d0d2052f083"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetExcludeLayers.cs",
+            "_guid": "7e8f7f83a311641458d17e4c6f954421",
+            "_checkSum": "b9c1025cdea9a0fedc1ab69888ec589d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetImmovable.cs",
+            "_guid": "93d2f449b6a46c84f943b8bef2e8cca2",
+            "_checkSum": "1b747da79ed1f2b996a43ab24a98b521"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetIncludeLayers.cs",
+            "_guid": "9152a1e7583b270428e1d08b5e538b51",
+            "_checkSum": "24b5d71ed327acd62f1da6539defc39f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetInertiaTensor.cs",
+            "_guid": "b319eeed67dae7e43a090a5099c751e0",
+            "_checkSum": "a300ef6a32a16471dd5d1a5493da4650"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetInertiaTensorRotation.cs",
+            "_guid": "ce51cd4a74217b04dac9cbbca08bae7b",
+            "_checkSum": "c53269b99cf474673c0b4c3a19673961"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetJointForces.cs",
+            "_guid": "ec19f98c4e26deb4dbbd8d3df5f358ed",
+            "_checkSum": "6b4ffbe6c4ec31bb2e816ada8ba1bdda"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetJointFriction.cs",
+            "_guid": "7b968db188ef15942872e90e59efeac7",
+            "_checkSum": "c8dd6c9b38b097dff780f00629b24f11"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetJointPositions.cs",
+            "_guid": "ba128120c49793f47920913882635b70",
+            "_checkSum": "13e05b670906f0dc46bc8b61c8f34546"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetJointType.cs",
+            "_guid": "c8117fb8012054e4aa34ec1f7daedf84",
+            "_checkSum": "669e3c85583844bcbfe5e2215f74e830"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetJointVelocities.cs",
+            "_guid": "801a1bcc53374884b853037ca34b9a18",
+            "_checkSum": "1af971171fa07b773604085240850b06"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetLinearDamping.cs",
+            "_guid": "4f742785671d0364fb85b41173ae778e",
+            "_checkSum": "4a06f7223a899beb1a788618101725d8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetLinearLockX.cs",
+            "_guid": "16de0db5804e2534fbff5c2533ddcdc1",
+            "_checkSum": "87ba13e08ad0e6b2c360fb1f91aff40a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetLinearLockY.cs",
+            "_guid": "4a802524c848a6b449cb4931cbd440fb",
+            "_checkSum": "e258b6abf835a87663484f42561892b4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetLinearLockZ.cs",
+            "_guid": "72a06a075d8e6f74ba26dc33fc34b2dc",
+            "_checkSum": "05a0b10888f7dbfb3566b2620399dfa8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetMass.cs",
+            "_guid": "6cc1e13fd8099474cb7595c7239b1da4",
+            "_checkSum": "236607046618920ff879073b0cce57ef"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetMatchAnchors.cs",
+            "_guid": "e9fb1cbec7f74714f9798dd9b22b0fbb",
+            "_checkSum": "746b779d5fc9eb5fdb00825e0737cb47"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetMaxAngularVelocity.cs",
+            "_guid": "a2abc068be615d74e8b7cc9434d7b99c",
+            "_checkSum": "2115ecdee516004b96ba0047e356fd41"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetMaxDepenetrationVelocity.cs",
+            "_guid": "0e0f41f512e333940b52be76eaa76135",
+            "_checkSum": "16e369812b1cf99b6728f47c51d7a149"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetMaxJointVelocity.cs",
+            "_guid": "d42e7d0200788b44d92b11f3a10844e4",
+            "_checkSum": "8ba36fe35956fb59ecf5ae8b34c91cf9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetMaxLinearVelocity.cs",
+            "_guid": "f1f6b75a7124c8f49a01cd7322e68c27",
+            "_checkSum": "34b82f2a6c58de197f24e1e25049ca57"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetParentAnchorPosition.cs",
+            "_guid": "a27d23b94e94b544bb0be12d29de538b",
+            "_checkSum": "599fb5f6d1419e5cd6bddb82c6ed5133"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetParentAnchorRotation.cs",
+            "_guid": "440a3ca3253a72b4c88330840e648d42",
+            "_checkSum": "8d94484c1efffab3f19c1c0b1e38cfca"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetSleepThreshold.cs",
+            "_guid": "2efd023eb0498c34297df1df15cffcc5",
+            "_checkSum": "781ac23d56ad0b103a1ed49aca4c29c3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetSolverIterations.cs",
+            "_guid": "50a756f99caea614b8ece6d72f69c486",
+            "_checkSum": "c1981d383df5b7b5a68ade6b36cd0a0e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetSolverVelocityIterations.cs",
+            "_guid": "1c7c35f02ff37b345953daac54674515",
+            "_checkSum": "a471b6604d239bcac392cc008d9908b6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetSwingYLock.cs",
+            "_guid": "166dc14967f38844fb62d6ead5431d5c",
+            "_checkSum": "d8dc4364e0f5485a5bca2817752749a7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetSwingZLock.cs",
+            "_guid": "f1458e9825ffabc47866496e8260950f",
+            "_checkSum": "ed60cc5e3e5fe931ee30b5e636dd2e41"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetTwistLock.cs",
+            "_guid": "b1572f5f899db664fbb8a2ed4b6a4052",
+            "_checkSum": "6e22d86bda65f6e7d8a8b983a4144e87"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetUseGravity.cs",
+            "_guid": "be1645821c6e6614d89368daedf86a44",
+            "_checkSum": "83b19cc3fe70de47e082123e100ee696"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySetVelocity.cs",
+            "_guid": "5f7877071d6786d4e84014889e117a34",
+            "_checkSum": "4c0bff0439e7f3bb482d76b96dbb0712"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySleep.cs",
+            "_guid": "645d4d38a92b8dc408ec291d203c4d77",
+            "_checkSum": "6d9839d6d6554c2da068d53b35a0d8b2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodySnapAnchorToClosestContact.cs",
+            "_guid": "8e9a099f303c21c4fafc2d8e02b5203a",
+            "_checkSum": "557652f4d1e0c096639ee3aed1b7a234"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyTeleportRoot.cs",
+            "_guid": "fbfdb2f5867b06d4587c3e606023b8e9",
+            "_checkSum": "d5925781ec251993dacdc56394acb2fc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationBodyWakeUp.cs",
+            "_guid": "2cb8af9be94304f419d5c9b349bfbee5",
+            "_checkSum": "1327b6c18cdcdfc597438e3897bb9baa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveGetDamping.cs",
+            "_guid": "7bac96ebec1e2894383a80bf09d28f24",
+            "_checkSum": "24a0b9e154b11c62e17b154de207f962"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveGetDriveType.cs",
+            "_guid": "f7b418bbd0b3c1d4384cae9825ab23f1",
+            "_checkSum": "9db2d0ca4cc729012a9b92f1c19ad9a2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveGetForceLimit.cs",
+            "_guid": "55ab42d7507533d44932377f5ac8ca58",
+            "_checkSum": "adbde7eb8ae19cd5192cf504198cbbdf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveGetLowerLimit.cs",
+            "_guid": "60a3155fbd7094246af3156670ef9ba5",
+            "_checkSum": "acf56d2e8d13639efc99b5e155addbda"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveGetStiffness.cs",
+            "_guid": "7f8b283eaf492d94787b8c80f3759544",
+            "_checkSum": "163e5e35ca1a3878392e7f0d2b180edf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveGetTarget.cs",
+            "_guid": "957f6ca082685f44d9d3def33e362867",
+            "_checkSum": "b8be5f41507e699ff7a1dd159e062074"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveGetTargetVelocity.cs",
+            "_guid": "2005e62c0722d4a44bf98ac306b724bb",
+            "_checkSum": "34c977924d198efa819dd4d8c13bd3d1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveGetUpperLimit.cs",
+            "_guid": "82f6e52ac532f774dbe6521824618cba",
+            "_checkSum": "634f2cf5ddae2e4879eda87dd04ca9ca"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveSetDamping.cs",
+            "_guid": "464ecc359c831034094e12d52607ed10",
+            "_checkSum": "600ea814af367f3cb98a6eb44785ce1b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveSetDriveType.cs",
+            "_guid": "821b7874eb8c4a740a5fa34a1108e2b5",
+            "_checkSum": "4cbbb87fe8c9e72d2dfbb5aa2d53b575"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveSetForceLimit.cs",
+            "_guid": "89ec88c53c7551c4984c9096bc1eb75c",
+            "_checkSum": "40a05b7a623ae184a0c7b0b291e5d240"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveSetLowerLimit.cs",
+            "_guid": "2254875b17202b14b8e7492a3394d17c",
+            "_checkSum": "26b3f1d759fa0b9518ce064d3440e977"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveSetStiffness.cs",
+            "_guid": "ee777f52b40bf7c46999d14f27600af6",
+            "_checkSum": "904b3bd84fd4c2a8ded92f7d766922ed"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveSetTarget.cs",
+            "_guid": "8656a43d36af31d4ab8335052d544de2",
+            "_checkSum": "b693d8774a751077bb73a401ccdfe23f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveSetTargetVelocity.cs",
+            "_guid": "ee2aa451c596b7141896de6b45ba9f05",
+            "_checkSum": "20d9e0287b69c94aa0e5ccdb81632053"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationDrive/ArticulationDriveSetUpperLimit.cs",
+            "_guid": "97bff1dbdbee60d4cb9a4f5520a57a03",
+            "_checkSum": "51a67a9e590416caf612ef18b066f447"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationJacobian/ArticulationJacobianGetColumns.cs",
+            "_guid": "99aaccc89dd0d8344a085eb4d30ddd50",
+            "_checkSum": "54577ff57af59081360af9dd14394307"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationJacobian/ArticulationJacobianGetElements.cs",
+            "_guid": "4dcacc2c79a7d3d429b8b309c833b6c3",
+            "_checkSum": "e8d22a1ae2078bd5105be4349186bcd5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationJacobian/ArticulationJacobianGetRows.cs",
+            "_guid": "c202f23857744484bad3fc338244af48",
+            "_checkSum": "96429dcc69e0ef9378ad78743963215f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationJacobian/ArticulationJacobianSetColumns.cs",
+            "_guid": "1c2b9aef96234d24cb668e8ac6d9684b",
+            "_checkSum": "790db4ce550e73d40d371bad5ac33376"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationJacobian/ArticulationJacobianSetElements.cs",
+            "_guid": "4950c16021ac3ff4aa5dc09f7548676d",
+            "_checkSum": "3eaa641a55c500fc458f98cad0e46449"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationJacobian/ArticulationJacobianSetRows.cs",
+            "_guid": "f3c3decb4bf238d4e9b5444b1066f344",
+            "_checkSum": "a1a042c4e93cfd60ae6232df93a205de"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationReducedSpace/ArticulationReducedSpaceGetDofCount.cs",
+            "_guid": "211db2e96dc7c3149bf6cffe07d54ac8",
+            "_checkSum": "b5d4242b3eb2cc90856006d015a3a806"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/ArticulationBody/ArticulationReducedSpace/ArticulationReducedSpaceSetDofCount.cs",
+            "_guid": "928f4cdb688d21249839cd62754f08b3",
+            "_checkSum": "948f1e3c5b16eb3f1c3dfdacf7387adb"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361568428041
+}

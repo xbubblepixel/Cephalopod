@@ -1,0 +1,73 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.audio-source-gamepad",
+    "_displayName": "Audio Source Gamepad Actions",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Gamepad"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "AudioSource actions for Gamepads.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AudioSource.html",
+    "_icon": "Audio/AudioSource",
+    "_tags": [
+        "Actions",
+        "Audio"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Gamepad/AudioSourceDisableGamepadOutput.cs",
+            "_guid": "a2aa6aa82fe954949806dcad1b56ffe0",
+            "_checkSum": "f5d5227c0e6f2ace49ccae4b2246f3bd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Gamepad/AudioSourceGamepadSpeakerSupportsOutputType.cs",
+            "_guid": "3d3c79a820a3ca943b1212344dbc3eba",
+            "_checkSum": "570235535b9564ee41d0d46ae57abfbd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Gamepad/AudioSourceGetGamepadSpeakerOutputType.cs",
+            "_guid": "88c7ac22054e75444a0c01363a292453",
+            "_checkSum": "c8c92f48a54187b1893c985f275f0a84"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Gamepad/AudioSourcePlayOnGamepad.cs",
+            "_guid": "a1956006355a7fd4693224795986b026",
+            "_checkSum": "4f1afc220c39ba1743b9d0da9ed7a81f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Gamepad/AudioSourceSetGamepadSpeakerMixLevel.cs",
+            "_guid": "0f2bf17475bbd424cac410d8b5a83185",
+            "_checkSum": "1f1fa8c7e81ba152110fbd638aa72619"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Gamepad/AudioSourceSetGamepadSpeakerMixLevelDefault.cs",
+            "_guid": "1d6e8cd5235e6d34f8db30a73e17f83e",
+            "_checkSum": "99af8c1870a64ba5dc5cfc124f4bd0f3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Gamepad/AudioSourceSetGamepadSpeakerOutputType.cs",
+            "_guid": "05f316beaa56e1143bf82ceb170dac91",
+            "_checkSum": "3df062f210da3782dcd45ae0bdeb220f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Gamepad/AudioSourceSetGamepadSpeakerRestrictedAudio.cs",
+            "_guid": "1bb3521ae37c5b945af1649af00166cd",
+            "_checkSum": "cc2cb1a215f3c80dbbb968025cdabd00"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361695130232
+}

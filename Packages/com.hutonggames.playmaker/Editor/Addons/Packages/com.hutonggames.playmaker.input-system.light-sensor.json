@@ -1,0 +1,49 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.light-sensor",
+    "_displayName": "LightSensor",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/LightSensor"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Input System LightSensor actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.LightSensor.html",
+    "_icon": "InputSystem/LightSensor",
+    "_tags": [
+        "Actions",
+        "InputSystem",
+        "Mobile"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/LightSensor/Actions/LightSensorGetLightLevel.cs",
+            "_guid": "3be0337bae914806bcac8d451d12e9cb",
+            "_checkSum": "6fdb71a07642f99159b30c7903e74065"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/LightSensor/Constants/LightSensorCurrentValue.cs",
+            "_guid": "8eeeb67c4ee446b99e113c545dbb0a6d",
+            "_checkSum": "9698efed1795b8738c9970544dbd1b7b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/LightSensor/Variables/LightSensor.cs",
+            "_guid": "9c5c632b3a7149cc83acbc52ea634986",
+            "_checkSum": "b690dc7ec2a3b80f4a3e577cce505c99"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361362999021
+}

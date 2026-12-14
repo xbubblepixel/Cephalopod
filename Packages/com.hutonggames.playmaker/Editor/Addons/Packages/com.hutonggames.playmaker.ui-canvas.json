@@ -1,0 +1,128 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.ui-canvas",
+    "_displayName": "Canvas",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to set Canvas properties.",
+    "_description": "Most of the time these parameters are set at edit time, but you can use these actions to control them at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Canvas.html",
+    "_icon": "UI",
+    "_tags": [
+        "Actions",
+        "UI"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasForceUpdateCanvases.cs",
+            "_guid": "8a6740ac6bf2cb8438bf544888060707",
+            "_checkSum": "1fbe3b91879537c1935985727b8fa17c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasPreWillRenderCanvases.cs",
+            "_guid": "57a73edc10b282c4986ed70a8901a754",
+            "_checkSum": "0ba7953076f5a192583cc3d94a0b4527"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetAdditionalShaderChannels.cs",
+            "_guid": "f252815c2af357846ac3d1043b4c8681",
+            "_checkSum": "2d3d09eec98ccf7c069c6532586c83a2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetNormalizedSortingGridSize.cs",
+            "_guid": "ba1ec086b8b8d8748a2129ba4f94985d",
+            "_checkSum": "b3cd8d9988a96376e2f3d70e9b071414"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetOverridePixelPerfect.cs",
+            "_guid": "50e7b2a8783024e40a39ec06fd20c8d7",
+            "_checkSum": "e6d81e034c6ed76f65332f8db1f90111"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetOverrideSorting.cs",
+            "_guid": "5d134f2584066df4bab3d68863bde0c4",
+            "_checkSum": "fbd4e228b5da05b7647638bfbae95c71"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetPixelPerfect.cs",
+            "_guid": "f536916ca81bce1449bdbb59d720b4a8",
+            "_checkSum": "2e8423f6e01fcfb5855e6bda0f6f7ff7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetPlaneDistance.cs",
+            "_guid": "28d94e9a7584831438c8463d745967ca",
+            "_checkSum": "253b4657d1354263cc7be34422820f44"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetReferencePixelsPerUnit.cs",
+            "_guid": "8a8540f2525a1134992da5906dde1a84",
+            "_checkSum": "c538c6c6dd8c881a7c7c579e54bc5c92"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetRenderMode.cs",
+            "_guid": "ef995faabb0cdde41a5fc9e94792be99",
+            "_checkSum": "ff011ed15ed618afc3e54df119087b4e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetScaleFactor.cs",
+            "_guid": "fd7addf355f1bb24caa05ebc0fde6c25",
+            "_checkSum": "13365b2854f60a8956e47eceffae0e9a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetSortingLayerID.cs",
+            "_guid": "5d8e8364e8cedf24090e5d85d85a5d29",
+            "_checkSum": "41fa28d93628b354e4964c60a123324a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetSortingLayerName.cs",
+            "_guid": "e38e291203c473e4592aab041e6481e8",
+            "_checkSum": "5c95ddd06a26f4dfd27f8e304e53ba3d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetSortingOrder.cs",
+            "_guid": "45ec6e06f50515241aada74d2529ef7a",
+            "_checkSum": "1be841869a6a37398f9eacba719292e4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetTargetDisplay.cs",
+            "_guid": "2714ca737cc662846ab3573ac2a293d9",
+            "_checkSum": "7c08e69bc27c53f7460649f5e13c4292"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetUpdateRectTransformForStandalone.cs",
+            "_guid": "44d487814e9656844899927e143943e1",
+            "_checkSum": "df5a25f741b202179d39c20c5b201bb3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetVertexColorAlwaysGammaSpace.cs",
+            "_guid": "dd47fe9cc6f66b5458630d843429a560",
+            "_checkSum": "76fe221ad9afd68708c2be065b84a5e8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasSetWorldCamera.cs",
+            "_guid": "595c6776e6ee41c44a737a619182aebc",
+            "_checkSum": "40a348708bce6a8f625463abaf93b80c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Canvas/CanvasWillRenderCanvases.cs",
+            "_guid": "64e5573f5cf5f6e4e8b1f41c84cb8273",
+            "_checkSum": "3fe88ecbdbacbde8eb72de73eda7d8a2"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361446204913
+}

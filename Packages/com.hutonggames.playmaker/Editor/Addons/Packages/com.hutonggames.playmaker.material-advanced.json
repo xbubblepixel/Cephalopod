@@ -1,0 +1,318 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.material-advanced",
+    "_displayName": "Material Advanced",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Advanced Material actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Material.html",
+    "_icon": "Rendering/Material",
+    "_tags": [
+        "Actions",
+        "Render"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialComputeCRC.cs",
+            "_guid": "a4a9779b58ba9a04db10049d65509b04",
+            "_checkSum": "82ce6f3c8bdc471c534d5e13f1bc77a5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialCopyMatchingPropertiesFromMaterial.cs",
+            "_guid": "4ed8af8fec8ab314bbf0c42747ee1ed8",
+            "_checkSum": "a75830bc4e18f1e04238771724009bc0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialCopyPropertiesFromMaterial.cs",
+            "_guid": "70e914d579b945542a9cbdbc16e6c619",
+            "_checkSum": "04eaf3042f16776a2e256d98592e7984"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialDisableKeyword.cs",
+            "_guid": "456eba04ace4d2e4a8867f6625114297",
+            "_checkSum": "585eab2a4540e36f3f9740f7415d756b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialEnableKeyword.cs",
+            "_guid": "7af56491652507448a818c1822248e2f",
+            "_checkSum": "4aafed96a800ce0e03c47411be828590"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialFindPass.cs",
+            "_guid": "e9015516ef39d6a4ab7c4b4a44c4332d",
+            "_checkSum": "f855f07baae265c4f3e564e9e4bd7a64"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetColor.cs",
+            "_guid": "352ee16f069fba94eabb315796c38c11",
+            "_checkSum": "374f243bf3ddc08b8c5578123b89d982"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetColorArray.cs",
+            "_guid": "c34a5e3da74fd8a45940ce3075c0f115",
+            "_checkSum": "6c6d29c886c5587a212ee9118c026f58"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetColorArray__NonAlloc.cs",
+            "_guid": "3515802e30fb0f0409b9f9619ccd579a",
+            "_checkSum": "81458e42fe7308825bd88ef01ad0c370"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetDoubleSidedGI.cs",
+            "_guid": "b0d1a308b8f027c46ae9516a73562f74",
+            "_checkSum": "3b8ecb08d371165b07c033720cbea2b5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetEnableInstancing.cs",
+            "_guid": "710f2f7833f96a141be3f28c7c0aab37",
+            "_checkSum": "04a25a8137f4f1141e84f77c5e2bd254"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetFloat.cs",
+            "_guid": "a5b5ae923e6a33849ac5d4c3a5802e06",
+            "_checkSum": "47996ed5b083c7fd81eb1280b4472a1d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetFloatArray.cs",
+            "_guid": "de00bb1a507410a4cab84b66148b24b2",
+            "_checkSum": "5a2cd6bb938a7298e1a46880665f945f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetFloatArray__NonAlloc.cs",
+            "_guid": "da97949409d7caf4b88def8596f77f01",
+            "_checkSum": "10e75d7c7955efa7256ce1ef9e07776a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetGlobalIlluminationFlags.cs",
+            "_guid": "f8a9a5551c5e972439dfd53bfa012a09",
+            "_checkSum": "f89950631968faeda0037ca28f9acd02"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetInteger.cs",
+            "_guid": "581dd4be394afa542a11b16b6622043d",
+            "_checkSum": "b76024b413466c7cddded059616dc4f2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetMatrix.cs",
+            "_guid": "943a673a025bbeb4fa02e2414b8f84cd",
+            "_checkSum": "64be4eb408301ec32abc80bc7989af07"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetMatrixArray.cs",
+            "_guid": "25b58251d416b6c4e8a23b8338938124",
+            "_checkSum": "15d0ba51420cd709dfc1c0006b99081a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetMatrixArray__NonAlloc.cs",
+            "_guid": "e1f3550be60263446b672882c7f75e9a",
+            "_checkSum": "818ea2bcaf6fe275aaca391dd58ec144"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetPassCount.cs",
+            "_guid": "4d7d7032a90174c40addc3151212e6a6",
+            "_checkSum": "ccb7a65c1396df8c721ee8f6d073e578"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetPassName.cs",
+            "_guid": "9d151604f00494c4ebb4b98823152330",
+            "_checkSum": "9a8204bffe81377051f33b23e735d7af"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetPropertyNames.cs",
+            "_guid": "6162c51f323ae5b4d96a07a2d0e56c19",
+            "_checkSum": "3e7933a3d999a26aaa905843978d9eff"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetRenderQueue.cs",
+            "_guid": "666bd40e582a51a43a4bfa26acd0307d",
+            "_checkSum": "6eeba05ebc0559d73609f18fe5cefe25"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetShaderKeywords.cs",
+            "_guid": "662e3ea7576a770429c91681c1e6a224",
+            "_checkSum": "117872c9e611cf37e36dc21fa9f7fb64"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetShaderPassEnabled.cs",
+            "_guid": "39a2ebc1ef0a1da428bdfe45d53b6e85",
+            "_checkSum": "0716bcc925d7aae53f1787caf13db60d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetTag.cs",
+            "_guid": "0140d7ea365bb9943875e6b2fa2018c3",
+            "_checkSum": "6e9baecf2b7560adba40543cb9a7873f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetTagWithDefault.cs",
+            "_guid": "aa145f9984b28b04391a1705e94968f5",
+            "_checkSum": "22ff577bc8b19bdd73186604392733fb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetTexturePropertyNameIDs.cs",
+            "_guid": "2e1b44e7ba96b8a4dbbe2cb2dda6eed6",
+            "_checkSum": "bf58cfac1b7c015bd08fd107b34d67c3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetTexturePropertyNameIDs__NonAlloc.cs",
+            "_guid": "24678c1ecfaa15d4987a4c90a97fd608",
+            "_checkSum": "6fefab57f976a06750127c6f3907148a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetTexturePropertyNames.cs",
+            "_guid": "25ac7d2dce8a12b4ca895b12a93139db",
+            "_checkSum": "34c69be2418ca93877953f8f1fd8b878"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetTexturePropertyNames__NonAlloc.cs",
+            "_guid": "a57314f041f1578448955f2de3a1166a",
+            "_checkSum": "061f45adbe27ab239dc960df02d25466"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetVector.cs",
+            "_guid": "57aed8e94e3108145b62f7d427d5ccd1",
+            "_checkSum": "5ac38379319336f08fd903e3e0ac1532"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetVectorArray.cs",
+            "_guid": "d7645d0abe9fb6b41a8bd024dd0077b1",
+            "_checkSum": "cb78ba4341759eaba606f90214142c7d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialGetVectorArray__NonAlloc.cs",
+            "_guid": "c90a1dedc95c33f468034fb1195bb45b",
+            "_checkSum": "71b8872fb126ccb29dc435c252b8da3d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialHasBuffer.cs",
+            "_guid": "1c02ef5642a5ea043828afed17602d6d",
+            "_checkSum": "74b46f5f431a54aad76539b86eae1adf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialHasColor.cs",
+            "_guid": "2bd01a437225cd44283dc4db9e02eeca",
+            "_checkSum": "826794bba62c9f2f3360dec197728403"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialHasConstantBuffer.cs",
+            "_guid": "94ba5ae726a3d9442baa8818f01146e2",
+            "_checkSum": "e0a755cd3a047355c700f4b2ce5054aa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialHasFloat.cs",
+            "_guid": "2300b9d6a3bf4ab49ac2312d4c20d5ae",
+            "_checkSum": "8381c756068748ed0e1b29abdc5ba06d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialHasInteger.cs",
+            "_guid": "4449f54db45a98048adfd6a80b8b7207",
+            "_checkSum": "ca49a69db58835a4cf4546d42e1db80d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialHasMatrix.cs",
+            "_guid": "2e470c83f8309e045a6bdb76d26c4703",
+            "_checkSum": "278c43f35d6bec1f6ed92ff81df80264"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialHasProperty.cs",
+            "_guid": "da0cad422b6168243a3f61cb97bfc756",
+            "_checkSum": "f30b434fbc264950dac419521b5544a5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialHasTexture.cs",
+            "_guid": "8fcfcffbdcbb9e749b8df14d70292257",
+            "_checkSum": "afefd1d94d088aa5697271d3cf66b392"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialHasVector.cs",
+            "_guid": "808eeca8ae9944c49bf243a7b31f5ce1",
+            "_checkSum": "60374a60dce76714e59bd19e36c98992"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialIsKeywordEnabled.cs",
+            "_guid": "f0e6ff7eebad01243a0c6ff484282fcf",
+            "_checkSum": "9da561150ec411e95e916b574b0da7da"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialSetColorArray.cs",
+            "_guid": "60594aeb2a5931d43b604404fc842d96",
+            "_checkSum": "6ca69bfd2a130302b24fffc240286a8e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialSetDoubleSidedGI.cs",
+            "_guid": "171a134bc3913fa45b04d2654c2203d1",
+            "_checkSum": "37e9d772520461c592df0d1fb0b5205f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialSetEnableInstancing.cs",
+            "_guid": "b5a2f2c280d8fd74c88fd6d9625f39f7",
+            "_checkSum": "fc8a7e642beaeda1bb95a03d1b26cb0b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialSetFloatArray.cs",
+            "_guid": "9279152847a947643aaea6ff61179a2d",
+            "_checkSum": "6b80570e88b047512125a717709674f1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialSetGlobalIlluminationFlags.cs",
+            "_guid": "daa75bf1b80094b46b027d40c2d7a6df",
+            "_checkSum": "76dedffa2be008045f48ea9a5748ffc8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialSetMatrix.cs",
+            "_guid": "f0a599ec7d462f94bac6a7482bc0f208",
+            "_checkSum": "4f71b3ca8ed35c7f4c7b12e9d24810f0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialSetMatrixArray.cs",
+            "_guid": "8e14b4bd5966d3d4f9dcae5e283d99ed",
+            "_checkSum": "f410ad8105e59c26513f2f082b3afcae"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialSetOverrideTag.cs",
+            "_guid": "164074f7d0a36384c999008f1f8aed8d",
+            "_checkSum": "a388c22a8f7c9e4f3cc326cc8a09e40f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialSetPass.cs",
+            "_guid": "e465290afa555ee4c83108a2ed4261cf",
+            "_checkSum": "e396d30e852aafa81311f5a6f9f9cded"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialSetRenderQueue.cs",
+            "_guid": "591b0fb1dacdc7046923e08a58242b46",
+            "_checkSum": "3e729aea7591aaa377bb80ca9d49af06"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialSetShaderKeywords.cs",
+            "_guid": "acfe67f1b0bb7904fbd061998f1d3837",
+            "_checkSum": "47609150f2f9df2e895333dcef337b20"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialSetShaderPassEnabled.cs",
+            "_guid": "8de85b28707e4ec4ba1d34e0cdf62440",
+            "_checkSum": "6b1b58d2e0e8c2533f4a7e6c05d0c0ed"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Material/Advanced/MaterialSetVectorArray.cs",
+            "_guid": "e3383432c75c58047820fc5607d076dd",
+            "_checkSum": "4293e18cb37a5b6431a9ec7df86006be"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361619518364
+}

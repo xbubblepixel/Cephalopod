@@ -1,0 +1,193 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.vector3-int",
+    "_displayName": "Vector3Int",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Action to work with Vector3Int variables.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Vector3Int.html",
+    "_icon": "Vector3Int",
+    "_tags": [
+        "Actions",
+        "Math"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntAdd.cs",
+            "_guid": "75f4e9acf78344ee94a818db7c8752f7",
+            "_checkSum": "b640d1ce64a0cd77cfc3306d0c511995"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntCeilToInt.cs",
+            "_guid": "43fefa46d6f741f48b7be1d5c61a6ff8",
+            "_checkSum": "1ad401d6dc2af5a4f472b3f51c69c047"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntClamp.cs",
+            "_guid": "fb71a9915e12062488f67188cf52ac74",
+            "_checkSum": "f0e798679686ec58e85cfc4a1044e0cf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntDistance.cs",
+            "_guid": "91fd6c1186f33354d95faf9be222c676",
+            "_checkSum": "1f7b61204884463bb5dbcb08bf5e2c06"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntDivide.cs",
+            "_guid": "ad5a151797ba4536bd182d2d4575ba35",
+            "_checkSum": "56d43109677bfec6afb7aeb713e838b8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntEquals.cs",
+            "_guid": "91d97f91aa2053749a7a114ff44db48b",
+            "_checkSum": "ff39b4acecd7388813aaa0d41fa39c37"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntFloorToInt.cs",
+            "_guid": "979cf3f44d0920c43b0028ebc0818b9e",
+            "_checkSum": "c61df016eaba7a09b719ca9ba8edc9f2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntGetBack.cs",
+            "_guid": "6e732ba16280a4c4d987c84326ab757b",
+            "_checkSum": "58b2400cf313ce1e412767031fd07b2c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntGetDown.cs",
+            "_guid": "6e614ea4252907a4397c81d4c2dc74fd",
+            "_checkSum": "17cf8cd4a7d92c877e476611ed2e925c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntGetForward.cs",
+            "_guid": "a1c3bda1c7370f84597dd02e2dcdfb91",
+            "_checkSum": "82793fc387991c1489beb5f815bced82"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntGetLeft.cs",
+            "_guid": "f8ad7fdd43348c145ad77ccaabdbc7df",
+            "_checkSum": "9def8e4961a554d9596d53b1f09bf8a2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntGetMagnitude.cs",
+            "_guid": "41c99440aae7a574a9eb2b1dc9eaa997",
+            "_checkSum": "52cdd18f29bd66ad77f5ed6ac6d1610e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntGetOne.cs",
+            "_guid": "f43e6ac476cbcf94fab4a70740cd333e",
+            "_checkSum": "f6e604ea1fc38e1ed9b72f4b02fe4f79"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntGetRight.cs",
+            "_guid": "b1e87a58f15a24342bc18d2de5cd8c2f",
+            "_checkSum": "4c252d68dfdda61fb7441344dbb56981"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntGetSqrMagnitude.cs",
+            "_guid": "2007bebd655e1e34b90dc6821de60496",
+            "_checkSum": "51f2725208d2ddb95408229673f15128"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntGetUp.cs",
+            "_guid": "96c5395964f08bd418ff854007851c60",
+            "_checkSum": "8d6c670bb833caa7ad788c9781d39b9d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntGetX.cs",
+            "_guid": "78ce3578000af8a4c97268da980c119a",
+            "_checkSum": "3cda411c6195eabe4cf75e8392aa6143"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntGetY.cs",
+            "_guid": "20545da92fad8a443b63be53031c1b61",
+            "_checkSum": "384097be803f6ffd868287c03cd9ffd9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntGetZ.cs",
+            "_guid": "5d0cd37f864caab44bd461d6711d6b4e",
+            "_checkSum": "323f55fe4691e4c77f99d3f04f760b6a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntGetZero.cs",
+            "_guid": "a5094c472c4f8134195a1ba265370126",
+            "_checkSum": "11695c49e3e86190bc902ba72e6dda8e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntMax.cs",
+            "_guid": "29079feae61671540b3f244c2511a97c",
+            "_checkSum": "e0c0bcef231a65256317dae4a361fce2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntMin.cs",
+            "_guid": "8febabbf9fccb474ca97ab36f02893ee",
+            "_checkSum": "bdb14744e605db1ffeb0d95c0ee5611c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntMultiply.cs",
+            "_guid": "7f0adfb0716c4757aefe063db6d2c06f",
+            "_checkSum": "ae1764c046d99a81a09034311f32e69b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntRoundToInt.cs",
+            "_guid": "a48e30410ee23454f8631effe686c8ec",
+            "_checkSum": "c2e5a18896f6b7c13c42664e21d7822d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntScale.cs",
+            "_guid": "3810f9864b58d2e4f8f00ff7567cad22",
+            "_checkSum": "769b79f8278086594faee04656753a2c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntScaleOperator.cs",
+            "_guid": "f95e92d8c7e1ed24aac9e8f90ce4a796",
+            "_checkSum": "8730fe4009e2ba5a209d7694e8bbbf56"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntSet.cs",
+            "_guid": "4d652710046298b449fc31e18074cb6c",
+            "_checkSum": "380c083047cac54dd2a4410a4a5f468b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntSetX.cs",
+            "_guid": "54bf3660f4bf31a48b4a01379abc5358",
+            "_checkSum": "97692be462aea7a38e5e4e12381bc1ab"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntSetY.cs",
+            "_guid": "985826e5991c75d4d9dfd206cec45b21",
+            "_checkSum": "cf6e94603a2abe72304ea9bd01e86628"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntSetZ.cs",
+            "_guid": "ccefc829d453734469bc724c943f2eff",
+            "_checkSum": "1852937addb97bb12864345f68a7f0f7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntSubtract.cs",
+            "_guid": "46981203459145c4a31343a5c47c608c",
+            "_checkSum": "fdbe8c602cc97a0a7daa25535de9b643"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Vector3Int/Vector3IntToString__Format.cs",
+            "_guid": "3f688a84766ce584e85af417f0329e99",
+            "_checkSum": "0ec3391c5c9c8d889f89691a6288e967"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361277619628
+}

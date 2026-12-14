@@ -1,0 +1,292 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.light",
+    "_displayName": "Light",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to change Light properties at runtime.",
+    "_description": "In most cases these properties are defined at edit time. These actions allow you to get or set them at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Light.html",
+    "_icon": "Colors/Gradient",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetBounceIntensity.cs",
+            "_guid": "86dde57d69d7ab940b1833a5bd1328c8",
+            "_checkSum": "83a726f2e13abd302ef1e960a14a0235"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetBoundingSphereOverride.cs",
+            "_guid": "ec7292b902fdd154680f708e04f107fc",
+            "_checkSum": "8e7bfc238d93e4f2c8875ede0140e4bd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetColor.cs",
+            "_guid": "d36aebe84624cb34f8dd8db0a814e858",
+            "_checkSum": "7438c7a866326427487794366b2b59d4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetColorTemperature.cs",
+            "_guid": "dc40717fd7d3c424595692cd373359ed",
+            "_checkSum": "4851a2aa905fd5350e0cf40cecf18a10"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetCommandBufferCount.cs",
+            "_guid": "bf5bd82b2631f824e9d6154e9cee1422",
+            "_checkSum": "9b220b06efa897d8c0ade032dd26def4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetCookie.cs",
+            "_guid": "22e1b074dca88a24ba21daf23e77f0e1",
+            "_checkSum": "ed6379cc98dbaf0bcf61f4987ccb1d8f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetCookieSize.cs",
+            "_guid": "6a261c3b36f12574b85cf37651c0f386",
+            "_checkSum": "6b288eb01b6824d8d5e59e6fb5fdbaee"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetCullingMask.cs",
+            "_guid": "8812124d2c35f6e4fa81f34cadfeafa4",
+            "_checkSum": "6de04adc13df71fa053b7b5e20d73bfb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetFlare.cs",
+            "_guid": "c4cda9766e9c2364ba7a5c6f1c354bdc",
+            "_checkSum": "00e34930b21d3c478ce13e6e8c64efab"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetInnerSpotAngle.cs",
+            "_guid": "bd5e6d775309ef245b398354ad2c4dba",
+            "_checkSum": "6e404c4cb4b4e7355e4fc990478c255a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetIntensity.cs",
+            "_guid": "6922d47180dd25642a25e0a59b86213a",
+            "_checkSum": "8eec5b512f04501b4e2b417605d20675"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetLayerShadowCullDistances.cs",
+            "_guid": "f042e1715bf1e6444b94c8ba55c6220a",
+            "_checkSum": "e5652a13499348f2b6c6660e910cf006"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetLightShadowCasterMode.cs",
+            "_guid": "958086b86df3d4943a5d80605d9f7135",
+            "_checkSum": "d44453e448252813e5de1ce80c639c1f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetRange.cs",
+            "_guid": "bace239508e52d74db1df86027d8b5fe",
+            "_checkSum": "f6c8586aef69c26becfbddaaf0cb241d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetRenderingLayerMask.cs",
+            "_guid": "84330e1b38f9bf44f86f53641dc812f5",
+            "_checkSum": "ca3e891410a67199e1a10f9fbed8bb05"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetRenderMode.cs",
+            "_guid": "31b470b729369e7469a8697683ec0443",
+            "_checkSum": "e031b82c2ef262774a8aded60bbe4c2a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetShadowBias.cs",
+            "_guid": "92c0c969814eb0541828738abe674144",
+            "_checkSum": "ea0f92c8743396243aec5031c383f1c0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetShadowCustomResolution.cs",
+            "_guid": "d17d019404383c7409c7dc500937bb1e",
+            "_checkSum": "464cb1a39c79da1aa82b0380f9f84b20"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetShadowMatrixOverride.cs",
+            "_guid": "aa5a8373ac9e1a242ab1977cdc334503",
+            "_checkSum": "b0b9e29d636ef52ac37ddef38effc23e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetShadowNearPlane.cs",
+            "_guid": "b49639557b1687448845f7a2e731b9be",
+            "_checkSum": "9f6b1f8e47e9a93226be4139af936cf8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetShadowNormalBias.cs",
+            "_guid": "2a4a8726ea22701419781f70fdf7ab52",
+            "_checkSum": "f00c6ec79d0faa3ccbdcdb011ae7c22a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetShadowResolution.cs",
+            "_guid": "27415132d3624214987907fa24f9050c",
+            "_checkSum": "3478b426d9297b7214bc289e64e191ba"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetShadows.cs",
+            "_guid": "29f61834fc9e8f447a78f9313073bff7",
+            "_checkSum": "1982d40b6164771b334b633cb139c3e0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetShadowStrength.cs",
+            "_guid": "8e3099073101d744e8ff321421d90ca0",
+            "_checkSum": "e06e1b47fcf257ffe4fd6457d834245a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetShape.cs",
+            "_guid": "882972d854c3a6541b2cb2d1c84787f5",
+            "_checkSum": "690f925dd3ad8907d60790c191381dab"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetSpotAngle.cs",
+            "_guid": "a7353409bc6b2b2449c2bfa2d4834ece",
+            "_checkSum": "0945e4a3ce7f817893c10be34d12e8a4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetType.cs",
+            "_guid": "d6ce7c372c7c9a149973801014bbae8e",
+            "_checkSum": "1e08cbdca7312f81a6a1e53fe10e4b62"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetUseBoundingSphereOverride.cs",
+            "_guid": "5e3dedb502dbd1b409bb55142bc22361",
+            "_checkSum": "a378aea1094b9035e5de663ebc1edea8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetUseColorTemperature.cs",
+            "_guid": "1acbff53a8f300244889bb283a2f67b7",
+            "_checkSum": "cd65f7512f9c8503a89e63b4b6981724"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetUseShadowMatrixOverride.cs",
+            "_guid": "bd9654db04dc275479574caf351b560d",
+            "_checkSum": "d0e6fb794910dffdc7636f34e903b150"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightGetUseViewFrustumForShadowCasterCull.cs",
+            "_guid": "878e43c5eae2ff44bb9d5fb417b6cd34",
+            "_checkSum": "ff939f6a0cab6f83938571ba3efb57a8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightRemoveAllCommandBuffers.cs",
+            "_guid": "81d6e70b95c358a4da9b4fd8a378337a",
+            "_checkSum": "88220212adc244771bceb33185ef787f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightRemoveCommandBuffers.cs",
+            "_guid": "95f2128a266d16c4f867dceee47f6a27",
+            "_checkSum": "b6e4dfa5daa0aa074a967c217dd97149"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightReset.cs",
+            "_guid": "cad2591a206f4064f86644c619fc4133",
+            "_checkSum": "9c32be1fe818ff6a8131f5f7633944fd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetBounceIntensity.cs",
+            "_guid": "ff91e84f8a9328a409fdb7a3c17ab560",
+            "_checkSum": "5d25a1c80338af8207088bb92fc493ae"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetBoundingSphereOverride.cs",
+            "_guid": "39694e3311f45a44cbcb460329b832b4",
+            "_checkSum": "e16e1849e8e7a0e0474a77bb8450f6b1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetColorTemperature.cs",
+            "_guid": "6884f199bbf3d054a860d21e23c2a8ce",
+            "_checkSum": "9d0ec4c6265b8e81d157b3174ddfc400"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetCullingMask.cs",
+            "_guid": "0b1132e317a78f946a5dd9cbb822b6fb",
+            "_checkSum": "3dbda84f6eebcde6ffa9c59b22579a93"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetLayerShadowCullDistances.cs",
+            "_guid": "d993376c7059da045a62c40d30c2bc3c",
+            "_checkSum": "4dca319e07dc42eeaf22ffdc97c4ec85"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetLightShadowCasterMode.cs",
+            "_guid": "6c60e471418c47a4fac80d5100e0ffc9",
+            "_checkSum": "e9f44757e24b4d0f384748fdb5ff23f5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetRenderingLayerMask.cs",
+            "_guid": "2a9a6b7cfc14be746a9df7ecd57ab4ad",
+            "_checkSum": "405e7e963f5962a91617587cb4140325"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetRenderMode.cs",
+            "_guid": "9ae58bbbf81bd0447ab45d58de4cd39d",
+            "_checkSum": "3769b1c001dde616862dfacbcf05f770"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetShadowBias.cs",
+            "_guid": "5b3ba7d6c29fb464f8086a0b54c37881",
+            "_checkSum": "8785774c78658d1e0f1fa0f315405dc3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetShadowCustomResolution.cs",
+            "_guid": "b75d6353239143d41b42cd69eeab1297",
+            "_checkSum": "9d0a5d220a18fdd0cdfe89fdb5b5d9f8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetShadowMatrixOverride.cs",
+            "_guid": "909201b09a9945d4e824dfa71627c60b",
+            "_checkSum": "e7258faa0775a6ea0abdd45ccf0f1c70"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetShadowNearPlane.cs",
+            "_guid": "05fc6994cef74e04898ef9248e2ff9db",
+            "_checkSum": "e1a2113df62984798e9ac9237f09bb9d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetShadowNormalBias.cs",
+            "_guid": "9180b9001e7a729428259a05d2d33ddb",
+            "_checkSum": "6fdd92571a8928029fbe5a9f22ea8040"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetShadowResolution.cs",
+            "_guid": "ffc8e53ce2d056946a8b874e43aa709f",
+            "_checkSum": "c883fae8091354a52d74cd0703aef953"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetUseBoundingSphereOverride.cs",
+            "_guid": "dafa42fc261d8d041ad746722f9100dd",
+            "_checkSum": "da029bd715bcfbc5809cf46d7f4faaaf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetUseColorTemperature.cs",
+            "_guid": "9f9fdefc1e540d94bbee399098c8786a",
+            "_checkSum": "7a09e06d19e978d7287576f1074de2e1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetUseShadowMatrixOverride.cs",
+            "_guid": "3b89a4f07619dda47a40e8234e4eeae8",
+            "_checkSum": "5bc60c338b57d2e0657ba43ed4de4e60"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Light/Properties/LightSetUseViewFrustumForShadowCasterCull.cs",
+            "_guid": "8f4d71fc04f6601469b89acfd363376a",
+            "_checkSum": "84c03fb2635f4c17c5beb0dfcee6f38e"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361676260215
+}

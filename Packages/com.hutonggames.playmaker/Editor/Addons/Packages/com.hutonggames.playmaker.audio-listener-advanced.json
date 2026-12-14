@@ -1,0 +1,53 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.audio-listener-advanced",
+    "_displayName": "Audio Listener Advanced",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioListener/Advanced"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Advanced AudioListener actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AudioListener.html",
+    "_icon": "Audio/AudioListener",
+    "_tags": [
+        "Actions",
+        "Audio"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioListener/Advanced/AudioListenerGetOutputData.cs",
+            "_guid": "6843075eb54d5124ab8839a004d9f9d4",
+            "_checkSum": "61bfcefd29ba202db74a8a9a6b6271ce"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioListener/Advanced/AudioListenerGetSpectrumData.cs",
+            "_guid": "e98bf8523fe094b4f809f7f18ebef6ac",
+            "_checkSum": "a6f519812e416bc9672dcfa8e1b21d65"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioListener/Advanced/AudioListenerGetVelocityUpdateMode.cs",
+            "_guid": "0cbeba700f487e94987d7e24fdba0e7d",
+            "_checkSum": "366484a58ba20effcee53bff1cf71332"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioListener/Advanced/AudioListenerSetVelocityUpdateMode.cs",
+            "_guid": "86035ca550c93144d84276f5e324a2cc",
+            "_checkSum": "726f0cb35e936d1e7c0b353923bfb7c3"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361390552386
+}

@@ -1,0 +1,49 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.step-counter",
+    "_displayName": "StepCounter",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/StepCounter"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Input System StepCounter actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.StepCounter.html",
+    "_icon": "InputSystem/StepCounter",
+    "_tags": [
+        "Actions",
+        "InputSystem",
+        "Mobile"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/StepCounter/Actions/StepCounterGetStepCount.cs",
+            "_guid": "feb32f5559704a5a8ee3366e69960775",
+            "_checkSum": "b16c590bc8a3807b6826290cd9b4c1be"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/StepCounter/Constants/StepCounterCurrentValue.cs",
+            "_guid": "34acb9c748094a63936b146f6012bd13",
+            "_checkSum": "090e817cd8e0f6f8d8a1c50a05828d78"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/StepCounter/Variables/StepCounter.cs",
+            "_guid": "0c4dbb9b4ad748e9ba5b012cfaf36ca0",
+            "_checkSum": "3b6769bda3bbe0932b57cda55d258d78"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361748866335
+}

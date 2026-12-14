@@ -1,0 +1,43 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.android",
+    "_displayName": "Android",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Actions/Android"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Android specific actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AndroidJNI.html",
+    "_icon": "Android",
+    "_tags": [
+        "Actions",
+        "Mobile"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Android/AndroidCheckIsTV.cs",
+            "_guid": "30cc565e42f047cf88401d31bf7a4431",
+            "_checkSum": "85e15d5d63b4cf4a27bec683f6097cd1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Android/AndroidGetOsVersion.cs",
+            "_guid": "27f6b7ccda044da29798a62b1aa840ae",
+            "_checkSum": "4b22c8728306b366600c9349fe82930d"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361388833054
+}

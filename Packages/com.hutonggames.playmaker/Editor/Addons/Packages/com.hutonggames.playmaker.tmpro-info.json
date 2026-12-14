@@ -1,0 +1,1258 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.tmpro-info",
+    "_displayName": "TextMeshPro Info",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Action to get advanced information about TextMeshPro components.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.textmeshpro@4.0/api/TMPro.TMP_TextInfo.html",
+    "_icon": "TMPro",
+    "_tags": [
+        "Actions",
+        "UI"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/CaretInfo/CaretInfoGetIndex.cs",
+            "_guid": "71d15d3cd91e2294eb7fd1ca0b0a8425",
+            "_checkSum": "be9f9399930bc98ae6d846ec9eeb5ee8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/CaretInfo/CaretInfoGetPosition.cs",
+            "_guid": "42c62c5b11cbedc4bba6a1cd72d01153",
+            "_checkSum": "93cb7a62330190b8958ec1954f17b27a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/CaretInfo/CaretInfoSetIndex.cs",
+            "_guid": "00ad57fd4ae594f4f94cc39df58463d5",
+            "_checkSum": "749c366e204d170dd751173fbb504800"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/CaretInfo/CaretInfoSetPosition.cs",
+            "_guid": "4b461a526ea854447be16df372dbd556",
+            "_checkSum": "9a45f2129ea3708e5064cfbb30365a31"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetAscender.cs",
+            "_guid": "af6ed5cacd4263b4e97fc594fb3267d0",
+            "_checkSum": "0b135d0833d6e66d1d2e84651f531662"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetAspectRatio.cs",
+            "_guid": "4c5810f3a80d5d948b42fef1f8ed5217",
+            "_checkSum": "ab0b8ed39972e590adcc7542a4550f0b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetBaseLine.cs",
+            "_guid": "4c210cc89c8859f4b9e0b72cccbc513b",
+            "_checkSum": "6b889ac8d5c867c0dbf345be09fa6973"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetBottomLeft.cs",
+            "_guid": "7e31304a81a1eb747b6dc9bd83d90626",
+            "_checkSum": "3cc57740f5940bc798462b1eee1eda31"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetBottomRight.cs",
+            "_guid": "4b5b4d44bdce43d408778d756ebaf1de",
+            "_checkSum": "b71ab2239efd2ec9952a0937a75e5cff"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetCharacter.cs",
+            "_guid": "dcaf8c271a274ed42a027217f75c14e8",
+            "_checkSum": "1882c51cc138b5396ba522c40f33add0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetColor.cs",
+            "_guid": "269633a1643ccc946991818581923a6b",
+            "_checkSum": "e5de150ed2d855aae8af45641f70f7e5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetDescender.cs",
+            "_guid": "4af7882fc3029af4faa82236df5ce34b",
+            "_checkSum": "c51b7da9b30efbb5a0040da7566fbb90"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetElementType.cs",
+            "_guid": "3a1db5b6d86377e42a8977c9e5e24340",
+            "_checkSum": "00ace375d81222c4cb6ea1a418dab3f2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetFontAsset.cs",
+            "_guid": "e208b0d1f2e271544819d9ace464bb68",
+            "_checkSum": "db15fb65a11b7fb49704663519677010"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetHighlightColor.cs",
+            "_guid": "57e907c02a68d4a4782312e07a26f3fd",
+            "_checkSum": "840a6f29707b236af86da68444819c1f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetIndex.cs",
+            "_guid": "e154e56a4545aac4ab64b751d27c48ba",
+            "_checkSum": "7016bd56657664cbd598821e777e8222"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetIsUsingAlternateTypeface.cs",
+            "_guid": "036f0d7b0d0f70f4590a11aa591512e3",
+            "_checkSum": "0f07d6205bfeda35979e88a567c54eb2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetIsVisible.cs",
+            "_guid": "ef79e0ad8dc9e4640b0d44283b9fc2a7",
+            "_checkSum": "1d25e3f9c49571358cb7dfd52c6276fa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetLineNumber.cs",
+            "_guid": "92dcabbc2e89d2049857db5a3d887da2",
+            "_checkSum": "8768df3bdadb56814fa372a0d2208222"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetMaterial.cs",
+            "_guid": "2faf7705049db9f4db56d6daec7bdfa0",
+            "_checkSum": "f815771b72abec91ea3647a44612b9c4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetMaterialReferenceIndex.cs",
+            "_guid": "ba8ffeef6c51f4c4bbb7be8544dc7bb7",
+            "_checkSum": "df4f306f05396cd02b8e8afd31ee26a3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetOrigin.cs",
+            "_guid": "0e191747dbd22a24994f861d8c55149f",
+            "_checkSum": "048101134327c1f90d82df4e806e8e89"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetPageNumber.cs",
+            "_guid": "82844bdad83fc0f4ca93a76f09b5c0dd",
+            "_checkSum": "4585a9e73be13f00ca3024af3f4bbcaf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetPointSize.cs",
+            "_guid": "c30948ed9928d6342a25e26e8253fd0b",
+            "_checkSum": "9e1056ac59f151e1a81c5e7d6e75ee93"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetScale.cs",
+            "_guid": "20e7ec9aa7467724db2ccd580db5c8c7",
+            "_checkSum": "909b485a30e9b573f5356cc7e66661ba"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetSpriteAsset.cs",
+            "_guid": "a55a2ebcb773c7947b1be610964c0498",
+            "_checkSum": "c91326a3bcea00c475e2c294ba49b25b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetSpriteIndex.cs",
+            "_guid": "1e26e8c3a3bb826458f877b2e04c3a5e",
+            "_checkSum": "743dd6aec2fb67d9e31358963309668f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetStrikethroughColor.cs",
+            "_guid": "3d6904558cb00074b9852f95a1553ca6",
+            "_checkSum": "b091e263032625a43af9f367fbf7d1e8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetStrikethroughVertexIndex.cs",
+            "_guid": "a6070a60b8a3d024b871cac9b2e98e4e",
+            "_checkSum": "90fb030ceb4fdfefb6190768e79e65da"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetStringLength.cs",
+            "_guid": "5a855b7a500c7864d98d432807f500f4",
+            "_checkSum": "25ade3013cfe050c6e578395ddf98838"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetStyle.cs",
+            "_guid": "ae14c2fc2c2fba74d8e50dd354c4ff4f",
+            "_checkSum": "322de30062aa02a8c9ae7bc9e4ab26cf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetTextElement.cs",
+            "_guid": "ca6b1742587bd95448156b9a471ae8a2",
+            "_checkSum": "e0528bd6f7fb67c9815a3fbafcb2d438"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetTopLeft.cs",
+            "_guid": "1b03dc8c398ac174ab08bf73c9d5a32e",
+            "_checkSum": "d92d900ab069e347da8df80c651e4747"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetTopRight.cs",
+            "_guid": "0f01ec2f6322ea440b8817ce3dd1b6c7",
+            "_checkSum": "c2003edb05e1f2c8c5a590b09377ba55"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetUnderlineColor.cs",
+            "_guid": "ec0e631ec768f834fbc9d762b40a7e47",
+            "_checkSum": "cfdd78980f7d658c4755315423da32f9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetUnderlineVertexIndex.cs",
+            "_guid": "6e5751c6185372d4690fc5fa2d439217",
+            "_checkSum": "3ad741b090c418f5f27b9090d7dffec9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetVertexIndex.cs",
+            "_guid": "2af6e693d54ec774d8f1cd9f77643f17",
+            "_checkSum": "d669baa83d39800ab7ba249e98bd56c0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoGetXAdvance.cs",
+            "_guid": "acce7767175d9584d9eaa4adc2f521e1",
+            "_checkSum": "653ec6438ebeddd3192a221005287f46"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetAscender.cs",
+            "_guid": "d6181499253257147834bfe7fcb016bd",
+            "_checkSum": "a4dfaa8e646af7f1730d3c69423f849b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetAspectRatio.cs",
+            "_guid": "c745127ddfe418f4abd1876ca99f116f",
+            "_checkSum": "c190cabbb989d88322716f671755e163"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetBaseLine.cs",
+            "_guid": "d372256641de15f45a39169a7a7f8611",
+            "_checkSum": "722620d268f94dbaf58681ed57b32f5f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetBottomLeft.cs",
+            "_guid": "21d83c5761d379b4e8c0c81266c068e3",
+            "_checkSum": "7b93dd7c422500ea41d1cd14a5e2e76d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetBottomRight.cs",
+            "_guid": "79552f4d899edc444b7e3321418e61a6",
+            "_checkSum": "b33faca1ba6edf94ea6d167d1898ebf5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetCharacter.cs",
+            "_guid": "7f8995a30f1b67f4c9f2e911a427f05a",
+            "_checkSum": "3b79a759ec0ca56d6d2ed94e89d87022"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetColor.cs",
+            "_guid": "8963914f3b91e6b469ade18bff30abf6",
+            "_checkSum": "9b8afdd8ef8c652bb4a4c96a4e742c26"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetDescender.cs",
+            "_guid": "81ed75abf24ba7447a7338241ee5a58e",
+            "_checkSum": "86b13a019c8ca55b8dad8722c413238d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetElementType.cs",
+            "_guid": "f103f9e76b28af84fa54c7f497249a0d",
+            "_checkSum": "789613406fab2b5878aab0b0cf944374"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetFontAsset.cs",
+            "_guid": "ed20a3c6ec8ec5b4582efd3e1b1f799a",
+            "_checkSum": "4e8bd7c7b0ea0c4d421d7947cf28804c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetHighlightColor.cs",
+            "_guid": "eefc0b0e450e9a44a84ecefaf3942f64",
+            "_checkSum": "deeb266120bdaecad9b3af7616d4d10f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetIndex.cs",
+            "_guid": "03a2d91e603a40c4299cbb2f0c1365db",
+            "_checkSum": "0a8d9da19cfa221e2697853615ce067c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetIsUsingAlternateTypeface.cs",
+            "_guid": "341e29ba9ad67ba4cbc06466473da75b",
+            "_checkSum": "a8db45b0774539f27daa829ded18d998"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetIsVisible.cs",
+            "_guid": "a71ab6cb84bfaef46b3595fab27cbd2f",
+            "_checkSum": "14bea99727f1a88d1ebbe141a1e93768"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetLineNumber.cs",
+            "_guid": "80cd82d45552817448af96cbddfe415a",
+            "_checkSum": "03e79518f55472c858dc887535e4901e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetMaterial.cs",
+            "_guid": "a19df03d579236149b37c15c686c519c",
+            "_checkSum": "c79547767bec11c3a69ec3106e272fdf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetMaterialReferenceIndex.cs",
+            "_guid": "8f53b58bc004ba443b8b91de236e71ff",
+            "_checkSum": "608b5244ea1c5839adc3e0eea0a50348"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetOrigin.cs",
+            "_guid": "a13491062802049468cccbddfd404707",
+            "_checkSum": "8de4579566098ffb09eb06f4b110d1ea"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetPageNumber.cs",
+            "_guid": "9ed87b9054d9d91438598af0e6dc8a48",
+            "_checkSum": "4320b202416a9896775b711763014d4d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetPointSize.cs",
+            "_guid": "31aa5d9ba71d5ad40b896306c8a588fa",
+            "_checkSum": "e119faf313c285882ff4093b1592f0a3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetScale.cs",
+            "_guid": "965d41fc674c0374bb65d71f0e298435",
+            "_checkSum": "f3275f4f40a1978e0d1891d531ae8ee6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetSpriteAsset.cs",
+            "_guid": "918a92deed9df534b86803f7b13936b5",
+            "_checkSum": "90c14a17b2aae8c69fde48427e5c0a30"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetSpriteIndex.cs",
+            "_guid": "0542725e67672dc42bfd0c0f7bbab2e2",
+            "_checkSum": "e2c37b7f3898ee69ee25796bde89cdd9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetStrikethroughColor.cs",
+            "_guid": "1ed22db7855104d4981c40c0df935c40",
+            "_checkSum": "664458b3824f922dd36532f542839df5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetStrikethroughVertexIndex.cs",
+            "_guid": "3f7ce26d58a5513428606a5b41ad46f2",
+            "_checkSum": "dd086d054e49615cff604d59a1f9cc25"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetStringLength.cs",
+            "_guid": "e0471c54d35faa5469c56a1bc481064d",
+            "_checkSum": "9da868b44270abcfe767536922932465"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetStyle.cs",
+            "_guid": "13701defc84369e48b5c660a20b5390d",
+            "_checkSum": "f27a1f0289b11514a9b7a9d4e07dca26"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetTextElement.cs",
+            "_guid": "40022be04302544488f046fe64cbba54",
+            "_checkSum": "a465cf27225b708a37132e2bf29d5dee"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetTopLeft.cs",
+            "_guid": "cc282f4da9cd17e40a187b958251a335",
+            "_checkSum": "c2973d06309333f94104786e7cd3a540"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetTopRight.cs",
+            "_guid": "ffb932c46482dec4ab0ec746384ad76e",
+            "_checkSum": "d7759eaa952cd0e186fde9ef6d5123f9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetUnderlineColor.cs",
+            "_guid": "3b0fe755017a02b4fb7d49949678ed4f",
+            "_checkSum": "9e9438f1e7020835fb0ed97aeb08d975"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetUnderlineVertexIndex.cs",
+            "_guid": "4ac7f61420651fa459042773b3b225ce",
+            "_checkSum": "e9d03091f4baee8b15ace56c3ac0eea2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetVertexIndex.cs",
+            "_guid": "45f99c5231fd05943a769a048ee1feba",
+            "_checkSum": "27b2e9b620be35572958e0158a6351a4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_CharacterInfo/TMP_CharacterInfoSetXAdvance.cs",
+            "_guid": "aa8218abce7e6cd4daad49880f898927",
+            "_checkSum": "eb9b143e8a55df1a5c65c1b9579eafe1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetAlignment.cs",
+            "_guid": "468ce09e4b34bc84189672d29f4f691b",
+            "_checkSum": "c6bb0bffcfa22f4f1c3cd090c1edae4a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetAscender.cs",
+            "_guid": "2a9a0851e5b053d49907bee4d7ec9446",
+            "_checkSum": "5fe5f48b5f89bd7b5b96998caf4146ce"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetBaseline.cs",
+            "_guid": "ff08a88332a5bfc4c824744243967573",
+            "_checkSum": "184bc848f56b15983a5736a002562565"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetCharacterCount.cs",
+            "_guid": "0c8e5950ed8280c4a8603f1778da36b3",
+            "_checkSum": "3cbb5290ed3e876dc1be83189ebbdbe8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetDescender.cs",
+            "_guid": "8743859d86c2e9340a7d389b1b595965",
+            "_checkSum": "3ab87df5b4107170ff69da1c7046b2cf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetFirstCharacterIndex.cs",
+            "_guid": "6ee292b93f1540545b5aad920a9ddc92",
+            "_checkSum": "862263a9ec3205370cba4da7c3e5614c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetFirstVisibleCharacterIndex.cs",
+            "_guid": "4608bfb2ac3ac5848b1db035bda298dc",
+            "_checkSum": "f731c311293a2cf4936a87c1bf03a863"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetLastCharacterIndex.cs",
+            "_guid": "9b2205eb826f97b41a859d916a877077",
+            "_checkSum": "c827f371ad8d0122d004b983b9b8ce08"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetLastVisibleCharacterIndex.cs",
+            "_guid": "cc8b61317b81e2145929126c42b533b8",
+            "_checkSum": "e81d2f234e2627a10133f677242fad3b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetLength.cs",
+            "_guid": "837ef51825f888048b3aea6abf129cd7",
+            "_checkSum": "d7ea9cde183f7bf1a82da82c45ab6088"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetLineHeight.cs",
+            "_guid": "2c560fd2c7fe73945b55b702f0745fef",
+            "_checkSum": "d9dbed54fee35ab06a1553208c51b011"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetMarginLeft.cs",
+            "_guid": "d4ae5c5687bec1c499cf2f028d71aee1",
+            "_checkSum": "cf0c0db722c2ffe0a64d70874a8d4cbf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetMarginRight.cs",
+            "_guid": "86cc7c8e116415847b1ed5adf38930bb",
+            "_checkSum": "aeff85a07e99d103e8d99f5c4b27cce5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetMaxAdvance.cs",
+            "_guid": "904d7a3484ad4614eaa3685e385e0c85",
+            "_checkSum": "48faf2816463fb3fc329fe1fcfee53b9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetSpaceCount.cs",
+            "_guid": "5c43d051e2f881348a1f049dd25d1b95",
+            "_checkSum": "624e6a3156dbeb4b1e6f892e8a1059f4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetVisibleCharacterCount.cs",
+            "_guid": "c2ecd39289aae12459e8cc7e6cbdf930",
+            "_checkSum": "4eaf4d1ed69aaeadb1b2ff71bf63399a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetWidth.cs",
+            "_guid": "e8270a3793a8f474fa358c2f46e1bb9f",
+            "_checkSum": "92bcee40e42e2b7c00e58b8a37aa03e0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoGetWordCount.cs",
+            "_guid": "46089d30e9f484b42ad075ec8a9a6463",
+            "_checkSum": "84c8b7c2265c90994bdd46e20b1a4a39"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetAlignment.cs",
+            "_guid": "53a2005e434122e41b19c675c1b0cb9c",
+            "_checkSum": "373fcb46cabe5d49184c51e7356d7b54"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetAscender.cs",
+            "_guid": "0d63f259f8a786d4ebae286069f730e1",
+            "_checkSum": "719a387d04b26aebb47d65c0fd3b6612"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetBaseline.cs",
+            "_guid": "b38de3e33b92aa44289a3f01edd68041",
+            "_checkSum": "7babf67a14711ddbcafcc72e2764bd0f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetCharacterCount.cs",
+            "_guid": "bb369d4a6aa0ca9489c2581528f0b6dd",
+            "_checkSum": "e26e2464ca028293a78299f6190d4c3e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetDescender.cs",
+            "_guid": "221fb6a11e1bf0c4192552be45935b3f",
+            "_checkSum": "49856591b461be15a53ec21cea72dad1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetFirstCharacterIndex.cs",
+            "_guid": "b1523db9694791d43abc184b9a5b7334",
+            "_checkSum": "9146125b87caa6a563e2f17c56095e9c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetFirstVisibleCharacterIndex.cs",
+            "_guid": "1229858982240ee43b0bda5fb901ba12",
+            "_checkSum": "db906eae99f4be1b11dfaab49321632e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetLastCharacterIndex.cs",
+            "_guid": "d435397b74deb6f44879f5d9d244266b",
+            "_checkSum": "b835176037e8b883feb47d197c64f59f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetLastVisibleCharacterIndex.cs",
+            "_guid": "64b1bae6df365ac4f998feb4907e2062",
+            "_checkSum": "8bbcbf70142f6021460c7752ffd22990"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetLength.cs",
+            "_guid": "9f3d5f15262de7e4c9b13bee41c66bda",
+            "_checkSum": "888a008a36e713725206bd6004e03314"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetLineHeight.cs",
+            "_guid": "67508eb523a3ed645a53f84dae694fa0",
+            "_checkSum": "718c85ae43df782329c96dafed762b13"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetMarginLeft.cs",
+            "_guid": "dc8281ba72db7fd4aac13f55ce0905dd",
+            "_checkSum": "2b81c4694ea22c61ca7ea30bd39d4570"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetMarginRight.cs",
+            "_guid": "a8ed980ae3a57da499c831ab3d2f9e11",
+            "_checkSum": "5b856969a4bf3b14f0feb258d72dc16e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetMaxAdvance.cs",
+            "_guid": "9e4ad4800e14833448d960a3537b5c41",
+            "_checkSum": "ec14c6b1a7d287789de0920e910237a7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetSpaceCount.cs",
+            "_guid": "523526a258fc5b24ea514eb97ac49d62",
+            "_checkSum": "806a6a329c4588de826d7091a0aa8660"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetVisibleCharacterCount.cs",
+            "_guid": "7c9d06625c272f2418362f012b32da09",
+            "_checkSum": "1fca16b1e643858d325fe5fa23caacbf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetWidth.cs",
+            "_guid": "e984c421564d8e64899044035f8f0ec4",
+            "_checkSum": "9ae67962557f2e2017dd688f7eb7c2a0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LineInfo/TMP_LineInfoSetWordCount.cs",
+            "_guid": "26caa34132274f14082846b192c2c4bc",
+            "_checkSum": "b228df0f7af36abbb627ed0e67087212"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LinkInfo/TMP_LinkInfoGetLinkID.cs",
+            "_guid": "29ee63efc3067f849a9a53fd79bcacf3",
+            "_checkSum": "0d2abb1b37ffdad2979def2d18415079"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LinkInfo/TMP_LinkInfoGetLinkIdFirstCharacterIndex.cs",
+            "_guid": "fe8c5b2b8af3b0c42bae678314b23f22",
+            "_checkSum": "0946874c3e0241aca459d017538ef583"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LinkInfo/TMP_LinkInfoGetLinkIdLength.cs",
+            "_guid": "14573f973de0024429670a3878a824c4",
+            "_checkSum": "d1daf97cbbfe28a69de44df31a3089e1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LinkInfo/TMP_LinkInfoGetLinkText.cs",
+            "_guid": "48968d4ca2b850845bd8ac84e0d23d07",
+            "_checkSum": "f22bcf7c873dc837d7d5e2a5557ef82a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LinkInfo/TMP_LinkInfoGetLinkTextfirstCharacterIndex.cs",
+            "_guid": "f408658531e391747a0b48dac300a222",
+            "_checkSum": "22b52aee5c3b50f75cf3b2b8247523f7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LinkInfo/TMP_LinkInfoGetLinkTextLength.cs",
+            "_guid": "e9c629b7c3cca3e4daefbb162b40fb5d",
+            "_checkSum": "1b2e15643ff012562ac2f4e5198ae9ac"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LinkInfo/TMP_LinkInfoGetTextComponent.cs",
+            "_guid": "436970c753f808944818822d6bc7d4a2",
+            "_checkSum": "961547e1560346ee33a679ce4466ad31"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LinkInfo/TMP_LinkInfoSetHashCode.cs",
+            "_guid": "0d160b3aca7dd7a43a15be0b6169acc9",
+            "_checkSum": "13b942caf61f5891b44bbacec60f775e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LinkInfo/TMP_LinkInfoSetLinkIdFirstCharacterIndex.cs",
+            "_guid": "1a500270d3c6cd949a5f640d7ba82138",
+            "_checkSum": "25ce22c127b09c1c8d8d7f3884dc2e73"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LinkInfo/TMP_LinkInfoSetLinkIdLength.cs",
+            "_guid": "d5c40a676a047f743a34e56307f27adc",
+            "_checkSum": "dad82e85763b0396746cfec6ad20e794"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LinkInfo/TMP_LinkInfoSetLinkTextfirstCharacterIndex.cs",
+            "_guid": "b41a6d4e5d1387440b1e6d00bc6d19e7",
+            "_checkSum": "14f4fe1bfba14bb8cf429118ce0d4d8c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LinkInfo/TMP_LinkInfoSetLinkTextLength.cs",
+            "_guid": "c1424e3284f726e479c3686140f7d36e",
+            "_checkSum": "73b70b75898a22925321ea79f076ce1c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_LinkInfo/TMP_LinkInfoSetTextComponent.cs",
+            "_guid": "7893a7f17dcc57f418bb00ae2ab39441",
+            "_checkSum": "509d760d062c352099022e554105f24d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoClear.cs",
+            "_guid": "c5e69442911a4e24d85cf8c4b7f8202e",
+            "_checkSum": "a4e57b4ce5a79bc9ea25bcae2e157bdc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoClearUnusedVertices.cs",
+            "_guid": "1fc65b49d8e68c243a0053ee871fc66f",
+            "_checkSum": "47b4be0135aa31a3e7dd13d99a00c6a3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoClearUnusedVertices__StartIndex.cs",
+            "_guid": "f0885cfeb96593340b5ae6c200fd2312",
+            "_checkSum": "6ade0bc821469bba86abc52201fc18e5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoClearUnusedVertices__StartIndexUpdate.cs",
+            "_guid": "0b9ae017033a3e8409219f50de5da37a",
+            "_checkSum": "8888fe0932f10c83cb36506a1ce4431d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoClear__UploadChanges.cs",
+            "_guid": "60a6ae369bf033b4aa02951d6b472ed2",
+            "_checkSum": "83e0e84fb70bd4318516aab4b005f1c0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoGetColors32.cs",
+            "_guid": "fe75acbd5d2f32d4f80da5ae8ee60cfb",
+            "_checkSum": "69ae4672d2d016dc7a28e4321e245904"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoGetMaterial.cs",
+            "_guid": "73bde4628ebacbc44b40e2cd0c6be075",
+            "_checkSum": "85ff55c2fe1ff2e5e163f38f33a4b37c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoGetMesh.cs",
+            "_guid": "1d973b4a028bbe64bad65c87a742a6bc",
+            "_checkSum": "3fee2e93e1723d98877237f78520f2aa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoGetNormals.cs",
+            "_guid": "8a01cecd553e49b408a278114d1c2f61",
+            "_checkSum": "064a4fcd0c33c446f0948551ea8fdf7f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoGetTangents.cs",
+            "_guid": "156746543b09dce4ea9229795eb50dcd",
+            "_checkSum": "0d789a348f7a4dc27703f714658770f4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoGetTriangles.cs",
+            "_guid": "f4b438baebb33714d95a86aafc4a5f99",
+            "_checkSum": "9399251b31e116d29f33c6e6bd35457f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoGetUvs0.cs",
+            "_guid": "9ce8650b3f4564d46ba4e7056b4f53be",
+            "_checkSum": "dedeca3e8df4967bd6b252eff1e49e3e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoGetUvs2.cs",
+            "_guid": "eda42659f585c5d4a9cd08378992a18e",
+            "_checkSum": "0aedfbf5c8b4dda8766cd3975c2040b4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoGetVertexCount.cs",
+            "_guid": "7a9293b77dba33146bde11f627d442e8",
+            "_checkSum": "b92701a02d582c6b539162d6987649da"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoGetVertices.cs",
+            "_guid": "f1c48b40b0c5ea44381e3d44a4df3d5a",
+            "_checkSum": "d7c5d4e55fac4c02d6ec04ac02776bf2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoResizeMeshInfo.cs",
+            "_guid": "9a9e8f2d5ca62be499f2071c44c48af0",
+            "_checkSum": "533bc64e74ec3f2393ebf3808ff62e4f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoResizeMeshInfo1.cs",
+            "_guid": "c60a3cc15aa6248449215bbf59b30c6a",
+            "_checkSum": "a5d0ac4b36bfc94ed183571f678ff895"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoSetColors32.cs",
+            "_guid": "490e7479e6886f04e990d27b770bd769",
+            "_checkSum": "d36080ccec8be24f8bdf24f1d97ee415"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoSetMaterial.cs",
+            "_guid": "23d854e0d29c2724385c2ba77d73ae5a",
+            "_checkSum": "460972f321c041bd42a2ea384231b7d7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoSetMesh.cs",
+            "_guid": "73f2cbc74e789ef4c92ddb46a16e4e58",
+            "_checkSum": "871915400ad5429c61c25c2658f3be37"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoSetNormals.cs",
+            "_guid": "bef5bce2b0184ae4181da7f660256f2c",
+            "_checkSum": "f19ec55c4c7e6e4d83753b1f3805c1d9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoSetTangents.cs",
+            "_guid": "d376505d5a9d27a45ba0299ccdc32122",
+            "_checkSum": "112d2f5f30f3243e57e759e2a258e650"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoSetTriangles.cs",
+            "_guid": "08d3f4025a633ef44a9ca2414ad31422",
+            "_checkSum": "a85cf65973adc709087e6827519535bb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoSetUvs0.cs",
+            "_guid": "4005bfc246fd5794aa1a7e23a6dd72eb",
+            "_checkSum": "7031bf314c910759090e878eec256ca1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoSetUvs2.cs",
+            "_guid": "6a7053dc87e1bb348a7ca67c24df1c86",
+            "_checkSum": "afc55b2843a4c8fab781a73097b6557c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoSetVertexCount.cs",
+            "_guid": "13af494d0d0194d4b833ad3e046b89cd",
+            "_checkSum": "d7973e0a7e8fdb2a06a3951f83e894b9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoSetVertices.cs",
+            "_guid": "2c0acbbdab45aed408ac0d947566b3f7",
+            "_checkSum": "0816f6e397d7e6f4ad43aed977d50506"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoSortGeometry.cs",
+            "_guid": "197061a00b6c6424eb85522470da7da0",
+            "_checkSum": "f798521981fab9853a1ef839701cec5d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_MeshInfo/TMP_MeshInfoSwapVertexData.cs",
+            "_guid": "b396682923b9fff4496d80c38b23dc57",
+            "_checkSum": "9c175685e601c97fcf288b2ae0b37d10"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Offset/TMP_OffsetGetBottom.cs",
+            "_guid": "b8ce6ae0e99d49e459c42bf6c9eb7006",
+            "_checkSum": "c987ab5a18317696d7ecf2ece6e7941b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Offset/TMP_OffsetGetHorizontal.cs",
+            "_guid": "8f37375e6258afd47aa6e9daa0387cc0",
+            "_checkSum": "91a764aed1d5f13697895e9badf50d80"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Offset/TMP_OffsetGetLeft.cs",
+            "_guid": "723caa994204c984eb499b34d1908175",
+            "_checkSum": "3800c0dfca7c8706ea71beb823708ae7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Offset/TMP_OffsetGetRight.cs",
+            "_guid": "924abff0f3feb1b4587b8982a83dc6cd",
+            "_checkSum": "0c1bba525165ca3d94d1a3c6aa21bb06"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Offset/TMP_OffsetGetTop.cs",
+            "_guid": "458ada8fdb79a5a4f97bbe67d5ed9e15",
+            "_checkSum": "fe14e9bc143078863aebce0a6598340c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Offset/TMP_OffsetGetVertical.cs",
+            "_guid": "4c108c47dd4fefa4fb6aebb5ca7cc42a",
+            "_checkSum": "97a3c6b984447b71786d2be9851f0b59"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Offset/TMP_OffsetSetBottom.cs",
+            "_guid": "1e2d8ee35671aa648ac3f713fd8e65c4",
+            "_checkSum": "560a79fc3bc2a441708e7f1e5f65994a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Offset/TMP_OffsetSetHorizontal.cs",
+            "_guid": "a91a683d6a7e37e4ea74937115a5605e",
+            "_checkSum": "66c798610bacd932c18337bee7490f13"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Offset/TMP_OffsetSetLeft.cs",
+            "_guid": "dec28addb59be9b469d960b46fb037f8",
+            "_checkSum": "78236eeaec63685960b94c8e49de8743"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Offset/TMP_OffsetSetRight.cs",
+            "_guid": "f3b0af5c8f99fe34e8e8a8ccfe0adc06",
+            "_checkSum": "a72c738736fcd541bc4f4fc66b9b8670"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Offset/TMP_OffsetSetTop.cs",
+            "_guid": "5f08a63d0606949429d3926f0bcc3c60",
+            "_checkSum": "6812c528bf43d9334766ff2c5da36d32"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Offset/TMP_OffsetSetVertical.cs",
+            "_guid": "bccdfc08ddae60c45acb0d1dae4a1c3f",
+            "_checkSum": "54f2f0ab26b79e8470679a29fc3a7169"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_PageInfo/TMP_PageInfoGetAscender.cs",
+            "_guid": "fcffd647bcb31d944bc988141434418f",
+            "_checkSum": "3210d306641632bbc192e39ab169221d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_PageInfo/TMP_PageInfoGetBaseLine.cs",
+            "_guid": "248669906c83fd0488d0d8f3982d7f74",
+            "_checkSum": "3a58da3b1b70cdf6cd755da96b4125c4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_PageInfo/TMP_PageInfoGetDescender.cs",
+            "_guid": "c76437b00646cc94d918f94fc069f36c",
+            "_checkSum": "707e85bca53de19fd9b303a00a81fd22"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_PageInfo/TMP_PageInfoGetFirstCharacterIndex.cs",
+            "_guid": "a00fc3b0d5ae4324884be823be3e65b0",
+            "_checkSum": "e306b368a8b5737fd469526b892e0fe9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_PageInfo/TMP_PageInfoGetLastCharacterIndex.cs",
+            "_guid": "193f12f4ed6e1dd47891333d4c420d61",
+            "_checkSum": "a7b01fd939a9a07effdb078a955a49a3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_PageInfo/TMP_PageInfoSetAscender.cs",
+            "_guid": "5a2d0eb8a3dee414f8147953543ac29e",
+            "_checkSum": "4ef979981845341e3733103e70f0555e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_PageInfo/TMP_PageInfoSetBaseLine.cs",
+            "_guid": "8d1325d81a7bb55458bb535f30758595",
+            "_checkSum": "76b3705b452e58ce440cdff1b66793ec"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_PageInfo/TMP_PageInfoSetDescender.cs",
+            "_guid": "fbf91be1f07c2d846be2859823072dce",
+            "_checkSum": "8926a1272df9199a425ce1416ba6d064"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_PageInfo/TMP_PageInfoSetFirstCharacterIndex.cs",
+            "_guid": "006c58df4c058214f854fb514f0f0437",
+            "_checkSum": "4aa03f24656fb963584f2c32f8290d27"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_PageInfo/TMP_PageInfoSetLastCharacterIndex.cs",
+            "_guid": "efb0be464167a414f9273ac4da2b96c2",
+            "_checkSum": "5c2d48eadd769b222c5dfbf2cb9c3213"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_SpriteGlyph/TMP_SpriteGlyphGetSprite.cs",
+            "_guid": "6970e5a16cf3a6b428f4ffef4606eed6",
+            "_checkSum": "bec92a5fb14b09c242e785809b83a085"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_SpriteGlyph/TMP_SpriteGlyphSetSprite.cs",
+            "_guid": "40a5729b39991154fb0b0bea302cbec2",
+            "_checkSum": "6e1377e4bb582dde9b45f284b98220aa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_SpriteInfo/TMP_SpriteInfoGetCharacterIndex.cs",
+            "_guid": "7307e1f087bcd1048a27b354ef75735d",
+            "_checkSum": "a3db74df1aebc59bce1a5ce072e49f54"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_SpriteInfo/TMP_SpriteInfoGetSpriteIndex.cs",
+            "_guid": "117f8a39286283c4e9298a4429a0e210",
+            "_checkSum": "f1e97b0d1012d6b95a9a0a10d364e9c6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_SpriteInfo/TMP_SpriteInfoGetVertexIndex.cs",
+            "_guid": "250f19742d889454fb2d30607075bfd1",
+            "_checkSum": "2542ac1f1818891723a0b1ccb680c603"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_SpriteInfo/TMP_SpriteInfoSetCharacterIndex.cs",
+            "_guid": "9e1ffc3e020e0ad45901e1baaba1c893",
+            "_checkSum": "6b9d2013f58bd0f53270b8d88dd304a2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_SpriteInfo/TMP_SpriteInfoSetSpriteIndex.cs",
+            "_guid": "484e6874a5fc63247ad4d90bd2991632",
+            "_checkSum": "2f0d9a699c99acbaa7ebd9c3ca4f643c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_SpriteInfo/TMP_SpriteInfoSetVertexIndex.cs",
+            "_guid": "5174616a843f9b3468801387c7b98540",
+            "_checkSum": "8e63478f40c9ed2cd0cb44269d3ebdde"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextElement/TMP_TextElementGetElementType.cs",
+            "_guid": "046f115926081f34ba095c9684e7f373",
+            "_checkSum": "fd8bda055d01146668071b213c5612d0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextElement/TMP_TextElementGetGlyph.cs",
+            "_guid": "fb4b04ca160172046bb747d558ff4c9c",
+            "_checkSum": "7bda65156a2bd2ba7e592a7ecd4e6afd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextElement/TMP_TextElementGetGlyphIndex.cs",
+            "_guid": "81e4115e0b06f3745ad901e71be06e45",
+            "_checkSum": "13c9efb9d2be3e1e8debfdc5d7b70c99"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextElement/TMP_TextElementGetScale.cs",
+            "_guid": "1244a52f1b962b24e95c6c5fde8389bd",
+            "_checkSum": "f7f2a74264b0d3ecb423ccdb055a1ba4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextElement/TMP_TextElementGetUnicode.cs",
+            "_guid": "d2dc3fda1e9244246a1878c6824f4579",
+            "_checkSum": "b4a436fe87db3bb94e1130b4aa06c1dc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextElement/TMP_TextElementSetGlyph.cs",
+            "_guid": "6cb4a0ae11a0f08479aa70a4059659c5",
+            "_checkSum": "cbea681058ded26a727e6d07da168f16"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextElement/TMP_TextElementSetGlyphIndex.cs",
+            "_guid": "39439260cd89dea4cb267d6b3ce602a9",
+            "_checkSum": "bdd8d07fc3fce0db37bf990463552195"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextElement/TMP_TextElementSetScale.cs",
+            "_guid": "e6d03191fba4e0144a3765411cac248f",
+            "_checkSum": "485aaacd72d71dddbdaab89997d60154"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextElement/TMP_TextElementSetUnicode.cs",
+            "_guid": "90316fce934adf34995b6533c1c89ce0",
+            "_checkSum": "e1de84ab4bdb1df72b0d27c0781c187a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoClear.cs",
+            "_guid": "589601610367722478dc01f76b9c88fd",
+            "_checkSum": "a539a94bee7c000749e1eb755c2a5517"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoClearAllMeshInfo.cs",
+            "_guid": "08852abc270d15049a77fe1e316b85e5",
+            "_checkSum": "c83c89f80328c29ce83022c9a8c94f04"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoClearLineInfo.cs",
+            "_guid": "fa8f9350eaaf0ee4db785bb4b5b68ad6",
+            "_checkSum": "17519fb80512f9407f7a5bf0ac968c43"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoClearMeshInfo.cs",
+            "_guid": "c35f27501fd088247b7f5be8fa26d7c9",
+            "_checkSum": "0047116960265e761c4fe94472f2d2d1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoClearUnusedVertices.cs",
+            "_guid": "24ef3c84d3214d447af733cfceee2790",
+            "_checkSum": "2ef7a3817a8045be2b91aea32d936158"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoCopyMeshInfoVertexData.cs",
+            "_guid": "75d0088309ab4754782b39efd9f0e6d3",
+            "_checkSum": "4ff951446c5b2a0ed6a2e6ac0ef4ce0b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetCharacterCount.cs",
+            "_guid": "7c09532a1ba8a224a80a563289da278a",
+            "_checkSum": "d58e976ff3a02a302407162208622204"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetCharacterInfo.cs",
+            "_guid": "28341fe5f3fbed249a334863f7f272ca",
+            "_checkSum": "88967175088c5dd0ac570eb249d09e0a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetLineCount.cs",
+            "_guid": "7f412a53aa7efdf4b9c9b13376b848f6",
+            "_checkSum": "c661c133d9d072c2d49cea74918e50d3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetLineInfo.cs",
+            "_guid": "1071333d608d2f14186124dc6801cef0",
+            "_checkSum": "ad0266e1290cc34cb61c09cbf939cf0e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetLinkCount.cs",
+            "_guid": "7aee5357ad584784abdb486128091699",
+            "_checkSum": "86ff9503f79662ad2b59f0bb46be4b48"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetLinkInfo.cs",
+            "_guid": "808948b3c9c299245942881d3c7fc196",
+            "_checkSum": "0734f4e4da4cb3964291b08e971b4321"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetMaterialCount.cs",
+            "_guid": "fe5f199920a89604d824c496ab79bece",
+            "_checkSum": "b3370aa4eead7c0c7d3f6960269f9718"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetMeshInfo.cs",
+            "_guid": "daddc00852be1e14e9ab085001d3d5ca",
+            "_checkSum": "00fa1d072323c6e6d367d1f19682b672"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetPageCount.cs",
+            "_guid": "0eecfe7cdafd31940804a3f04ddab219",
+            "_checkSum": "0fc8fbb2971504977743bd26a00b5ddc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetPageInfo.cs",
+            "_guid": "9ecdab2370661c64db01352b6009f2c8",
+            "_checkSum": "4090760208268774607c22e701b2da76"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetSpaceCount.cs",
+            "_guid": "9532636132e886241b02a6718f80ec10",
+            "_checkSum": "a977daea303318316178874afcbc25d5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetSpriteCount.cs",
+            "_guid": "810df1331e255184985b7859614f63e9",
+            "_checkSum": "e0819c23ad278e2cb69727855d3ef765"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetTextComponent.cs",
+            "_guid": "01c0c6c29f298e845a0cfd6c5c4296fc",
+            "_checkSum": "91ba20d4e75385ff3aadfa37d6d282ab"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetWordCount.cs",
+            "_guid": "61ef6c2f63853c1428c25eb4266912d6",
+            "_checkSum": "5e6531e6c33312634da8b5d93981271f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoGetWordInfo.cs",
+            "_guid": "7df9fb7e34e939f4b8c548605e14a779",
+            "_checkSum": "e93067da20d1112c0819a650e39e5222"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoResetVertexLayout.cs",
+            "_guid": "be480c5f7d957c14a9f450387f49b691",
+            "_checkSum": "704963088863637e9a2eb7b177b21a88"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetCharacterCount.cs",
+            "_guid": "f57a1070a3ea35345b273ffe1fa20bfa",
+            "_checkSum": "c69ef661893f834f9edc80a8edd523b5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetCharacterInfo.cs",
+            "_guid": "3ad242f92867f03468e6ed1d1dfb4f10",
+            "_checkSum": "ab00b0432d3109911190e58c26755b4d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetLineCount.cs",
+            "_guid": "cc10cae17ad357143a0e4567a843de50",
+            "_checkSum": "c0714381d7ceb2cd8e025f12309a8bd7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetLineInfo.cs",
+            "_guid": "aeb33de7b16658841870ad395b2a744a",
+            "_checkSum": "90b692a6ac1568cfaf6692e5e37d440e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetLinkCount.cs",
+            "_guid": "3752961bc22e74f4993ef84f50eb0c49",
+            "_checkSum": "fe0bb5472263e4317145c93e6b218a3c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetLinkInfo.cs",
+            "_guid": "e441441f54c7a494eb4b80a076f54482",
+            "_checkSum": "4c104e4453ac6cd51fa87e7b6817dfd8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetMaterialCount.cs",
+            "_guid": "9d3317d71111b184b935ff46170536b0",
+            "_checkSum": "11f2af12f0d6b72b6a1650f7dcc9889a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetMeshInfo.cs",
+            "_guid": "906f1d6c6c68da2459aa82d4bd5b41e5",
+            "_checkSum": "47d67d2b3b58eece2cf928bb4961c23f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetPageCount.cs",
+            "_guid": "044e614364a61714285167e3846274ff",
+            "_checkSum": "8c1cf9551b840314c75c188c0d9359ed"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetPageInfo.cs",
+            "_guid": "75723620234a40e4fb0033bf60985b0f",
+            "_checkSum": "b8769c2d5b7d9b27c8d4883dd6adf8e0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetSpaceCount.cs",
+            "_guid": "6fb4fe4da8142d842941a5ab8ca33e1b",
+            "_checkSum": "e264003555250a184c0657710944f3fc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetSpriteCount.cs",
+            "_guid": "94174c2911fd7f7409325de6f5d69120",
+            "_checkSum": "55af322ac7331a7a3f1a4d4849b3227d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetTextComponent.cs",
+            "_guid": "94afec4638744e24ca13634eb567a6a4",
+            "_checkSum": "26e53fb6ae08ee736f2175fdfaa68016"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetWordCount.cs",
+            "_guid": "e393e38877716d8448e91b21d9632c98",
+            "_checkSum": "a18ece6591d22b14dd1655c391d057d2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_TextInfo/TMP_TextInfoSetWordInfo.cs",
+            "_guid": "a8e5e9ca878e4634e8f81c3b72e693c1",
+            "_checkSum": "7566eefb1328c92f2ac89ae6b965f398"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Vertex/TMP_VertexGetColor.cs",
+            "_guid": "c7a8847b514f17340a37e31f5ff17b7d",
+            "_checkSum": "d7daa00c99541c05e42abf495551902d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Vertex/TMP_VertexGetPosition.cs",
+            "_guid": "62d3e105fa55c7045bcf4de83baf3109",
+            "_checkSum": "466327604e8ce3eb3c70551692742f2a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Vertex/TMP_VertexGetUv.cs",
+            "_guid": "d15908695ff6c4f43934502999f5f32b",
+            "_checkSum": "98ca38d1dd188146c9930366d775623a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Vertex/TMP_VertexGetUv2.cs",
+            "_guid": "2311915092a593c4a97c2852e78e7db5",
+            "_checkSum": "e0c736d6c965daa99a88bb4579b536d1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Vertex/TMP_VertexGetUv4.cs",
+            "_guid": "660b852d5a65b0342a5c229c9122d91d",
+            "_checkSum": "d778c76855889f9c3f5ae9fb603aea65"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Vertex/TMP_VertexSetColor.cs",
+            "_guid": "b9eb92f5ff96af14bafb2456f164b6d5",
+            "_checkSum": "6a7cd3c365bb1e064eab08f3e38113f0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Vertex/TMP_VertexSetPosition.cs",
+            "_guid": "3e408836faffd754b961d599bf902311",
+            "_checkSum": "f5d2ae0e62a4fa6ce3aaae7cf048839a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Vertex/TMP_VertexSetUv.cs",
+            "_guid": "81b369e367fe68942b45d5b94338c8d0",
+            "_checkSum": "54cce8bf65feda8f26d33d40ae2c8aef"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Vertex/TMP_VertexSetUv2.cs",
+            "_guid": "242446e3345e87f48a96d38a9876cd29",
+            "_checkSum": "1876dc88b475e474b714241023b81113"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_Vertex/TMP_VertexSetUv4.cs",
+            "_guid": "fd6e190148479f048824a5d01877c9df",
+            "_checkSum": "da5c246c76e8c085d946bd4a4043775e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_WordInfo/TMP_WordInfoGetCharacterCount.cs",
+            "_guid": "1ce10fd737fa56040b64c145e8deb48e",
+            "_checkSum": "ada6fd810b54115426acea4ecf7d32b2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_WordInfo/TMP_WordInfoGetFirstCharacterIndex.cs",
+            "_guid": "2f6b82af8bb7dae4d894dd4444326650",
+            "_checkSum": "8259a95167f21a5ddd6e02f031205d70"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_WordInfo/TMP_WordInfoGetLastCharacterIndex.cs",
+            "_guid": "7a00dac253014db48bf03d544feaf78f",
+            "_checkSum": "16d6c2862e907f7fbb8f6fab1599fb28"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_WordInfo/TMP_WordInfoGetTextComponent.cs",
+            "_guid": "f15c5ac5405810a48803d36d51572e70",
+            "_checkSum": "fbd72665cb8747d65048b85525332341"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_WordInfo/TMP_WordInfoGetWord.cs",
+            "_guid": "48e048d9357dd42418517b56011ca9c3",
+            "_checkSum": "fae827e60d93960575a806d5302e4ad5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_WordInfo/TMP_WordInfoSetCharacterCount.cs",
+            "_guid": "3f7d8fefe165ae847882be7a1bfe1435",
+            "_checkSum": "e8ccc2b086370ea50f70dfbb5dc3ffbf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_WordInfo/TMP_WordInfoSetFirstCharacterIndex.cs",
+            "_guid": "2f948f5156d9442488600709ff1d0390",
+            "_checkSum": "b6ae0e6199c77f763a5338d4161abecb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_WordInfo/TMP_WordInfoSetLastCharacterIndex.cs",
+            "_guid": "e6a9d7fca46a6694c8719cfcc4019c35",
+            "_checkSum": "1b22f2a43bc634e46a5ee6893ec7da63"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/Info/TMP_WordInfo/TMP_WordInfoSetTextComponent.cs",
+            "_guid": "fc6cd315df1ae584ebd126d2a673f159",
+            "_checkSum": "dbfc28e163b4767016991bd35372517b"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361439196347
+}

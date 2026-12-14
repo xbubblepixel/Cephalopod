@@ -1,0 +1,193 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.animator-ik",
+    "_displayName": "Animator IK Actions",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to control IK.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Manual/InverseKinematics.html",
+    "_icon": "Animation/Animator",
+    "_tags": [
+        "Actions",
+        "Animation"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetBodyPosition.cs",
+            "_guid": "50619ece9244774489d46d39247bc236",
+            "_checkSum": "073f9ea9c5d8267c21b826aeefede4b7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetBodyRotation.cs",
+            "_guid": "cb0849972d453774fa841823b3f0c0b1",
+            "_checkSum": "602ea81019621352ee23d36867933b44"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetFeetPivotActive.cs",
+            "_guid": "f775ea39aca3ef4418a787f431608815",
+            "_checkSum": "0f5cff9391a5d29478612426663dac9a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetIKHintPosition.cs",
+            "_guid": "1b6c799f2dfac9c41b732b6e44393119",
+            "_checkSum": "0bbc8238d3e66750a3fbbb6dfffac7fb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetIKHintPositionWeight.cs",
+            "_guid": "b7fe93d8785f5354f91361ee09786758",
+            "_checkSum": "3b90cf459ec6bd9fefd962f4f34444c3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetIKPosition.cs",
+            "_guid": "01d5379dff4442d4d91ad6a449500944",
+            "_checkSum": "cf598abc8b8630fa35ca24fe417d22de"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetIKPositionWeight.cs",
+            "_guid": "523878005143f524ab185574c221e5c6",
+            "_checkSum": "fa1abbd5cd8bb155f223edaba1a52243"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetIKRotation.cs",
+            "_guid": "9e7ff2d75ca98be408d9a3d5b44e5db6",
+            "_checkSum": "d96ade87aa4d1148446c44fe65ebed1a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetIKRotationWeight.cs",
+            "_guid": "2f890ac2a6eac4e4f814303d0ee0c401",
+            "_checkSum": "057fb8e82361372268a840ff93bf8229"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetLeftFeetBottomHeight.cs",
+            "_guid": "765305bb595d1e44690517f861eb39f3",
+            "_checkSum": "65bc4bb9fc1197c264282b517927e5be"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetPivotPosition.cs",
+            "_guid": "ad143368c2f56234893bd0dd55f8ef38",
+            "_checkSum": "19415cceafe4aefde2b4b361e3fc62e4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetPivotWeight.cs",
+            "_guid": "d8e7a97f8e2916e4ea22b86cd2fb14bd",
+            "_checkSum": "00b95a7e88025a787fa5db9ec60588d2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetRightFeetBottomHeight.cs",
+            "_guid": "bc1b7d5cb0cd3bc4983ec65a6d003a47",
+            "_checkSum": "c6e9d364e96424eee83e48c3d9af0636"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetRootPosition.cs",
+            "_guid": "7f8139d3e62561741a0c04cfc328ac98",
+            "_checkSum": "aab8373391a7b481daefd1f15feddf67"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorGetRootRotation.cs",
+            "_guid": "ddf171cf3d0a27149937d0744fce6782",
+            "_checkSum": "eb6a0369db7266bc00ea052370a3cdda"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetBodyPosition.cs",
+            "_guid": "42d209c67b216f34b91b5a3738ef7871",
+            "_checkSum": "694876cdad857194ae2f2dd48b379f72"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetBodyRotation.cs",
+            "_guid": "29e4625c3c485db4daac68e1e72a2adb",
+            "_checkSum": "455d5f19a40d465a84d774056687fb73"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetBoneLocalRotation.cs",
+            "_guid": "8f98f35deb4fe6346bc1535e1fcccce4",
+            "_checkSum": "afe1814d16906b4bad32caba55492c17"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetFeetPivotActive.cs",
+            "_guid": "061527ffcc836e5459b044a117d7fc5c",
+            "_checkSum": "0c9f972561d12cbbdcaa5088e0275f4f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetIKHintPosition.cs",
+            "_guid": "f77f2232ee1471e449399d59e1b39424",
+            "_checkSum": "07b20ac978b9b12c5ecf7c861ecf4433"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetIKHintPositionWeight.cs",
+            "_guid": "e5ea2d5d041c9de46a2caaef54777e58",
+            "_checkSum": "215043c629a5d55d7f309144cfb08537"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetIKPosition.cs",
+            "_guid": "e5a8cf9167cb0264b9986b474c5c0de1",
+            "_checkSum": "dec2244bc9b17bbf39379e17386076b9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetIKPositionWeight.cs",
+            "_guid": "cdec0d6749e0a1f488d5b081a346a7bf",
+            "_checkSum": "bbc648af1f02fdeda1b61c1ac96d2500"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetIKRotation.cs",
+            "_guid": "c19eb57c238052447952746ee3b6e5b3",
+            "_checkSum": "63c7b8a58c13479aed60274be8dbf0f0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetIKRotationWeight.cs",
+            "_guid": "9423d6dbcb83fdc469adca77cdffc0b2",
+            "_checkSum": "4aa7410afd3b4ec42b8df8f1c56674ac"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetLookAt.cs",
+            "_guid": "88e4f634c9df4669a48652c8ead802e6",
+            "_checkSum": "af079ab23781c5c0b4d30a49e0052add"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetLookAtPosition.cs",
+            "_guid": "422e58e9b381ff54da24ffc7802248aa",
+            "_checkSum": "0dbb3ad22205b16d436be1e50e8f3a82"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetLookAtWeight.cs",
+            "_guid": "bd3132be304316d48b8018c794364e6c",
+            "_checkSum": "8fdfa165d9183743d2501092b2622338"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetRootPosition.cs",
+            "_guid": "29b9ab78074a5ed4f9d94b323935d83d",
+            "_checkSum": "286c93f099e7d68c26fe0a6c5cbfe41c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/AnimatorSetRootRotation.cs",
+            "_guid": "b3840000aaafbb840ae4bc9c9ca6dbdd",
+            "_checkSum": "12487e2cf0e440ebf8544dc9ae40a4bf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/BaseAnimatorIKAction.cs",
+            "_guid": "c7802088db974547bbef330496c2c805",
+            "_checkSum": "2060dfba5b2ace32b342d4a9f5f7f197"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/IK/TODO.txt",
+            "_guid": "99a38d751efd481286c02fbde38c203e",
+            "_checkSum": "b73acf7e8dac5fa6cbd947f884c9f473"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361639085882
+}

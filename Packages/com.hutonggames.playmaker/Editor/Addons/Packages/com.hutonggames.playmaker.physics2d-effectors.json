@@ -1,0 +1,404 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.physics2d-effectors",
+    "_displayName": "Physics2D Effectors",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions for Physics2D Effectors.",
+    "_description": "Normally these are set up in the editor, but you can use these actions to change settings at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/Manual/Effectors2D.html",
+    "_icon": "Physics 2D/Effector2D",
+    "_tags": [
+        "Actions",
+        "Physics",
+        "2D"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/Effector2DGetColliderMask.cs",
+            "_guid": "840de676a7e2e394b950b9e3c7123673",
+            "_checkSum": "b5e300a409ca69daf4adfb03c5b4fc90"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/Effector2DGetUseColliderMask.cs",
+            "_guid": "898626f4d43151646a06e7d0207d1072",
+            "_checkSum": "79e403155501370e706b06a32832eed7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/Effector2DSetColliderMask.cs",
+            "_guid": "0ef15175e29f859488f7636dab467b39",
+            "_checkSum": "750eadfb2784a4f41acf4c7d520fbdb5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/Effector2DSetUseColliderMask.cs",
+            "_guid": "0760726659cb22640a27d61145354f3a",
+            "_checkSum": "f63c373c9e7ac752bb1573be2b6883ef"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/AreaEffector2D/AreaEffector2DGetAngularDrag.cs",
+            "_guid": "9f435de41785a544ba24aea331fab00b",
+            "_checkSum": "1983ebc2c140d2c22be1c9f633b95f0b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/AreaEffector2D/AreaEffector2DGetDrag.cs",
+            "_guid": "46b35a727b295ca41956f8777e3ce4e6",
+            "_checkSum": "35e51bdd2ffdc804655649ce8a41ed4f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/AreaEffector2D/AreaEffector2DGetForceAngle.cs",
+            "_guid": "d90bf4a8bf572f54ab86eaa0ca910ebd",
+            "_checkSum": "247c3b7b8a67a5a01e05110b08ac33f7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/AreaEffector2D/AreaEffector2DGetForceMagnitude.cs",
+            "_guid": "d661073ebff75dc40bb146cc8cc00a8c",
+            "_checkSum": "e31ce6bf44e6d7070a8d73508b47a963"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/AreaEffector2D/AreaEffector2DGetForceTarget.cs",
+            "_guid": "ef46e6f834872dc42b41c6a5f2e2920d",
+            "_checkSum": "61e4875b5321514a1f1c9fd990a55b54"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/AreaEffector2D/AreaEffector2DGetForceVariation.cs",
+            "_guid": "9bdfc973ca614bc4d94d3a1035bd503c",
+            "_checkSum": "52f3aa5714b1ad5d5aff77b60b87015d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/AreaEffector2D/AreaEffector2DGetUseGlobalAngle.cs",
+            "_guid": "fc85773aab8ed4e438c8a083a9a7803b",
+            "_checkSum": "9b72a75f3d8b0529f547f9f454ba83dc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/AreaEffector2D/AreaEffector2DSetAngularDrag.cs",
+            "_guid": "3ddf34925a9ab414688163d8555dbe27",
+            "_checkSum": "697009b3bff6b4793807710544a7e3db"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/AreaEffector2D/AreaEffector2DSetDrag.cs",
+            "_guid": "23e89960b43f37c4fb4234da8038b065",
+            "_checkSum": "b1ae9f657544a6897ebb291d3c087c36"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/AreaEffector2D/AreaEffector2DSetForceAngle.cs",
+            "_guid": "78711cafbcc7b8347853f4e7168cd1ad",
+            "_checkSum": "7e6722654c1c31974a62402091585f86"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/AreaEffector2D/AreaEffector2DSetForceMagnitude.cs",
+            "_guid": "8494ccb0f50a21e4aa96c0f2c502cb16",
+            "_checkSum": "72d1dda7ef117675494f4918a6da1dce"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/AreaEffector2D/AreaEffector2DSetForceTarget.cs",
+            "_guid": "6070420bff86a1941b325b6446f4b849",
+            "_checkSum": "593e2b2b8518b447d603710b4b2b31bd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/AreaEffector2D/AreaEffector2DSetForceVariation.cs",
+            "_guid": "c87e154749dfc9e46938d89ac79b4b9b",
+            "_checkSum": "86a5dc4b4b1ab2069bad57ce264edef2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/AreaEffector2D/AreaEffector2DSetUseGlobalAngle.cs",
+            "_guid": "4b29b21a6fc767543bc8dd24acf2150a",
+            "_checkSum": "908622987e5b57193e9b9d991931b94c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/BuoyancyEffector2D/BuoyancyEffector2DGetAngularDrag.cs",
+            "_guid": "32216c360781dfb459c5cbea8e911151",
+            "_checkSum": "ac6afaa3c37b789b1c8e167ca7d69706"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/BuoyancyEffector2D/BuoyancyEffector2DGetDensity.cs",
+            "_guid": "718aaa1dd4a7b284386aa52f3796cd2f",
+            "_checkSum": "91e80b9aec0b789f6bf6d0cb982ced7b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/BuoyancyEffector2D/BuoyancyEffector2DGetFlowAngle.cs",
+            "_guid": "672c35fd01af2604bb3f72587c606006",
+            "_checkSum": "eda72a7e0b657d8b0741ad5c0a6308ec"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/BuoyancyEffector2D/BuoyancyEffector2DGetFlowMagnitude.cs",
+            "_guid": "eecc195b1f0964f4c97003c6bd47518e",
+            "_checkSum": "f07f1310398310bccf913cc05ebf9609"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/BuoyancyEffector2D/BuoyancyEffector2DGetFlowVariation.cs",
+            "_guid": "13271a2869aa9f94fb4122fd43c1aacf",
+            "_checkSum": "6c248c4ab16d72225c40f9cba6484a24"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/BuoyancyEffector2D/BuoyancyEffector2DGetLinearDrag.cs",
+            "_guid": "b30d6305665a7ae469fb9af61cb4ec19",
+            "_checkSum": "70058fef80011ceffb20e36f5a9496e1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/BuoyancyEffector2D/BuoyancyEffector2DGetSurfaceLevel.cs",
+            "_guid": "6f549096958add8438e8d3361634d18c",
+            "_checkSum": "03d6700ae3366cb87aa2d203aaa0306c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/BuoyancyEffector2D/BuoyancyEffector2DSetAngularDrag.cs",
+            "_guid": "c5356f9f21c0d9549a0a2aef81573daa",
+            "_checkSum": "45ecf7218d7c72631b8cc946fa5d1b84"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/BuoyancyEffector2D/BuoyancyEffector2DSetDensity.cs",
+            "_guid": "d1ed3ca51673640439f8f79455d81137",
+            "_checkSum": "69470f860a1c5f886eb3749b23077430"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/BuoyancyEffector2D/BuoyancyEffector2DSetFlowAngle.cs",
+            "_guid": "de6e359888061cf47be35365e4371055",
+            "_checkSum": "4147bc8edae4d15cd37a61e64eae21c5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/BuoyancyEffector2D/BuoyancyEffector2DSetFlowMagnitude.cs",
+            "_guid": "31bdd16bb79818c4c818b1fd0c82fa86",
+            "_checkSum": "9150dc5ed172d1b6aeb1fd297b2978ab"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/BuoyancyEffector2D/BuoyancyEffector2DSetFlowVariation.cs",
+            "_guid": "9bab8c99c4b99f24290a1ea80860b5b7",
+            "_checkSum": "e625d9b0031756cfee947941a46173f0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/BuoyancyEffector2D/BuoyancyEffector2DSetLinearDrag.cs",
+            "_guid": "b567fadcdb560cd4e9034e0bf732cc60",
+            "_checkSum": "b9c173f06845df5b3696c17d0929d151"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/BuoyancyEffector2D/BuoyancyEffector2DSetSurfaceLevel.cs",
+            "_guid": "a76537e96094466478d0b1caa4fcd9e4",
+            "_checkSum": "bba3a991dc5f7338dcf3da136fcef13e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PlatformEffector2D/PlatformEffector2DGetRotationalOffset.cs",
+            "_guid": "1386ad1d7c403af46817b5e055c9c06e",
+            "_checkSum": "75280d5d20e510fc965ed83b8943b0b3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PlatformEffector2D/PlatformEffector2DGetSideArc.cs",
+            "_guid": "169aa4e4ebdfc9348a291fc222aab5a5",
+            "_checkSum": "8d42aadd00607db34f339a8368963cd6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PlatformEffector2D/PlatformEffector2DGetSurfaceArc.cs",
+            "_guid": "2c0a56842c6d6af4d8f25bd142727bc4",
+            "_checkSum": "27b884730773f9ec5b5abd6a7c323134"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PlatformEffector2D/PlatformEffector2DGetUseOneWay.cs",
+            "_guid": "674c010829204fe4b941d34aaec3cc36",
+            "_checkSum": "b8e2ea85c2d44f4d28a4f8e02a485d51"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PlatformEffector2D/PlatformEffector2DGetUseOneWayGrouping.cs",
+            "_guid": "82f4f3058f8449243b6bfdf6012cfff8",
+            "_checkSum": "e3c09716511de6daf9ff8aaa78c8ac1d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PlatformEffector2D/PlatformEffector2DGetUseSideBounce.cs",
+            "_guid": "97b7bcb7310cc6a48b171aa799902d53",
+            "_checkSum": "780653067e5ff50102934fbe42c8c35e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PlatformEffector2D/PlatformEffector2DGetUseSideFriction.cs",
+            "_guid": "b69482598780e9e4ebf9a5cd535f31ed",
+            "_checkSum": "4a03868a07f02056202f9610538a2225"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PlatformEffector2D/PlatformEffector2DSetRotationalOffset.cs",
+            "_guid": "64edb1ed34cf2e2459a47db09b736369",
+            "_checkSum": "b3cbbf34527bce25be87dbb09c8e0226"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PlatformEffector2D/PlatformEffector2DSetSideArc.cs",
+            "_guid": "21c4d4247e4d36548ae70c42a3eebb91",
+            "_checkSum": "e50366a597f0d72b19ae3fef900e1b68"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PlatformEffector2D/PlatformEffector2DSetSurfaceArc.cs",
+            "_guid": "6828aa1b4bf716b4baef0b5521525265",
+            "_checkSum": "1c6e03800b1bec833ffdf61be93961d3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PlatformEffector2D/PlatformEffector2DSetUseOneWay.cs",
+            "_guid": "de192213521191942bcb35d0d8647a40",
+            "_checkSum": "c9b50cafc8f36208caa1abc940a4eff5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PlatformEffector2D/PlatformEffector2DSetUseOneWayGrouping.cs",
+            "_guid": "3bad2faafdfa12d4dbf3a54b57d7a1dc",
+            "_checkSum": "355cc010252ca69b41d52bef4859166f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PlatformEffector2D/PlatformEffector2DSetUseSideBounce.cs",
+            "_guid": "ca1b3252008cb5849b43d63868305d44",
+            "_checkSum": "38eada619576d6f1dec9500e5162357c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PlatformEffector2D/PlatformEffector2DSetUseSideFriction.cs",
+            "_guid": "99ef77134a248e04ab9a35c865ee2687",
+            "_checkSum": "728e2896905db60805f110bbb5488daf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DGetAngularDrag.cs",
+            "_guid": "ada0db6be5f370042b4fadbc609edc67",
+            "_checkSum": "96cd76616ececf677a5f2babe827fa68"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DGetDistanceScale.cs",
+            "_guid": "efcfa7536ba58c54db83dbb25c7ae8a9",
+            "_checkSum": "a2220d89f1f6e558daa2191acac0f4cc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DGetDrag.cs",
+            "_guid": "5f5243cffaffd47459254ba0f94ab59f",
+            "_checkSum": "3c1004cb1fee4738c0da491589d9b92a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DGetForceMagnitude.cs",
+            "_guid": "58b535d99621bdf469d47cc272eed3b8",
+            "_checkSum": "9a611e0333cc45faddc644143862237b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DGetForceMode.cs",
+            "_guid": "fc65e2ac09b20b249b9afc0b3d31edf6",
+            "_checkSum": "7cd856bade6923d606b1b07106ba4ccd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DGetForceSource.cs",
+            "_guid": "699e176f0c3937c40bb19566edae8c46",
+            "_checkSum": "79202189c3d4cd5dd5180972b2d254d8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DGetForceTarget.cs",
+            "_guid": "988f19842c38d3245afc865c09a63de0",
+            "_checkSum": "916654942c3be7da6db624da14e6ac32"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DGetForceVariation.cs",
+            "_guid": "ffb17a8980578824281a1164edb3840f",
+            "_checkSum": "e0177e8be987cef1d13a7e66a86b86fd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DSetAngularDrag.cs",
+            "_guid": "5110ed50fc4272c4093dd603085649fe",
+            "_checkSum": "bfbcfec2d4050a39bcff222187c1d51a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DSetDistanceScale.cs",
+            "_guid": "0091b9de68bd8d449bc736a987f3500f",
+            "_checkSum": "453beb84984680ec588bcd949df9b44e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DSetDrag.cs",
+            "_guid": "3437b28e73420474580c95a6e1970c98",
+            "_checkSum": "8a90d3ba7e6b214947ee6b9859ded1a1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DSetForceMagnitude.cs",
+            "_guid": "454e7a9be002d7b43a6a5145f631f548",
+            "_checkSum": "497aad649fffcede618a590cf5653939"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DSetForceMode.cs",
+            "_guid": "6e77998f97a2e8f41a88797ae5955797",
+            "_checkSum": "3fb598b6e50dcc32e2aa98f239b75c11"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DSetForceSource.cs",
+            "_guid": "ab1ed561596895d4ab2691cd73635996",
+            "_checkSum": "a2fd96299471817599b05151916fe6bc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DSetForceTarget.cs",
+            "_guid": "70666368082b51243b993ca1edb2c6c1",
+            "_checkSum": "86dec598a83da807b681312b95c47543"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/PointEffector2D/PointEffector2DSetForceVariation.cs",
+            "_guid": "bca56b1a90a47d246918c0b935a76959",
+            "_checkSum": "42a086c3a9929ed4a105ee36ef8898ce"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/SurfaceEffector2D/SurfaceEffector2DGetForceScale.cs",
+            "_guid": "a2aeb0dd18af60b47bc73821423aea0e",
+            "_checkSum": "3030167b19f9dd14e1185df3d95cf8e0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/SurfaceEffector2D/SurfaceEffector2DGetSpeed.cs",
+            "_guid": "9830d582c1ec5ec46bb5b8e55d213afd",
+            "_checkSum": "69e4d6b534b198c7bfd4c256852b3e67"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/SurfaceEffector2D/SurfaceEffector2DGetSpeedVariation.cs",
+            "_guid": "120de0d602f7c6342a61ca2ab4838c4f",
+            "_checkSum": "1189a7449001d65fae3fd7614fcf2ce1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/SurfaceEffector2D/SurfaceEffector2DGetUseBounce.cs",
+            "_guid": "de416546e301a20438533dda9bc85b68",
+            "_checkSum": "6fd887599879f80dc31993c710f8b8dd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/SurfaceEffector2D/SurfaceEffector2DGetUseContactForce.cs",
+            "_guid": "f8b3b6560ce7f9043a4cf8939376be59",
+            "_checkSum": "093be9ab1ef41625eb0881b06ef683ce"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/SurfaceEffector2D/SurfaceEffector2DGetUseFriction.cs",
+            "_guid": "0e32f4f3ccaf5c346a4f14e34021e2f4",
+            "_checkSum": "1c68453f9c89f217134d2a8773905dce"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/SurfaceEffector2D/SurfaceEffector2DSetForceScale.cs",
+            "_guid": "0c0757611f549894c8c6f73476139f11",
+            "_checkSum": "97c839db93c5006ba52007a16391ffaf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/SurfaceEffector2D/SurfaceEffector2DSetSpeed.cs",
+            "_guid": "c16039767f58411479c16b496a40d3f6",
+            "_checkSum": "72ba0fc48982adfe57cde85dc2d5bfe1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/SurfaceEffector2D/SurfaceEffector2DSetSpeedVariation.cs",
+            "_guid": "1eaf5e58f41fa6445929cc1a41d00e7f",
+            "_checkSum": "685c065d97563d592e443669fe7d1365"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/SurfaceEffector2D/SurfaceEffector2DSetUseBounce.cs",
+            "_guid": "503e886fcc0ad4a4daeb03ae3c1cea6f",
+            "_checkSum": "1b7db21379e22f55718635b731e0afae"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/SurfaceEffector2D/SurfaceEffector2DSetUseContactForce.cs",
+            "_guid": "4084967d949f2f64ab494da02c493908",
+            "_checkSum": "a34eb917db7f97989809670ee1ef9347"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/Effector2D/SurfaceEffector2D/SurfaceEffector2DSetUseFriction.cs",
+            "_guid": "84a7971f9eef06747ac09e5eeaed91ba",
+            "_checkSum": "b671e696c008f18aafbf06bdc8dc1801"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361647707330
+}

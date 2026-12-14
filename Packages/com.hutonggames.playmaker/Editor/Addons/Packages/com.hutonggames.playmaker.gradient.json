@@ -1,0 +1,77 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.gradient",
+    "_displayName": "Gradient",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Gradient/Properties"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to change Gradient properties at runtime.",
+    "_description": "In most cases these properties are defined at edit time. These actions allow you to get or set them at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Gradient.html",
+    "_icon": "Colors/Gradient",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Gradient/Properties/GradientGetAlphaKeys.cs",
+            "_guid": "c4cfd58281e58974cbc40730a1fb14d8",
+            "_checkSum": "ccbb4384176b44b65400a758987cc3a8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Gradient/Properties/GradientGetColorKeys.cs",
+            "_guid": "602e8b012dcfaca47bad8f03c543df6c",
+            "_checkSum": "9f275276d24d9337e6ee29c253cb46e0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Gradient/Properties/GradientGetColorSpace.cs",
+            "_guid": "66d254b467625234fa686848e0f74310",
+            "_checkSum": "9f4985e0b19810d5e0af1bed149ad478"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Gradient/Properties/GradientGetMode.cs",
+            "_guid": "03157fe2a26227d4bbd0dd52887bb4f9",
+            "_checkSum": "d7e56fad2b58f214e5cb6b7d634c670b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Gradient/Properties/GradientSetAlphaKeys.cs",
+            "_guid": "c8a5bc91e56e2cb4691d3d029eefbbb2",
+            "_checkSum": "4db93b448943c67daa7fbd0f0efd1164"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Gradient/Properties/GradientSetColorKeys.cs",
+            "_guid": "c221a6b6a5a202144a644af6dc86e305",
+            "_checkSum": "682e111cbc311ad8ef0976180e621e64"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Gradient/Properties/GradientSetColorSpace.cs",
+            "_guid": "c0269776472bec048be5183f56fcba8f",
+            "_checkSum": "1b09cb55e500987d7da377d659c3557a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Gradient/Properties/GradientSetKeys.cs",
+            "_guid": "93c6d8ab1eb10464fb1ddbdccba7c61f",
+            "_checkSum": "314473c91187bad54241a5a62488b690"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Gradient/Properties/GradientSetMode.cs",
+            "_guid": "dbcd207606f6a2c4fa1dc08422ae557c",
+            "_checkSum": "c0b1424b20e691963263dc70b17e0680"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361281386425
+}

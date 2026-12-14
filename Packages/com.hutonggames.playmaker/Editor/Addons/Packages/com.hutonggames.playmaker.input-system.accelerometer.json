@@ -1,0 +1,49 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.accelerometer",
+    "_displayName": "Accelerometer",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Accelerometer"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Input System Accelerometer actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.Accelerometer.html",
+    "_icon": "InputSystem/Accelerometer",
+    "_tags": [
+        "Actions",
+        "InputSystem",
+        "Mobile"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Accelerometer/Actions/AccelerometerGetAcceleration.cs",
+            "_guid": "aa8fe57c4b0f4096bb1fb4e40b422d02",
+            "_checkSum": "66c9b9ad3152cee1cd7a7510ddd2704b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Accelerometer/Constants/AccelerometerCurrentValue.cs",
+            "_guid": "3c3dbfa4a53048a382e0f0878dfdc5b0",
+            "_checkSum": "12d39093584a8ecf24ce2f865ac303c6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Accelerometer/Variables/Accelerometer.cs",
+            "_guid": "9cd38b7c0f8f4a3bb6bebc8d99c2de84",
+            "_checkSum": "10b47db4b8c01cbef39359a006876175"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361621261871
+}

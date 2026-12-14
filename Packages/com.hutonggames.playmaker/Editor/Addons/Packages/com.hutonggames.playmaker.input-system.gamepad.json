@@ -1,0 +1,123 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.gamepad",
+    "_displayName": "Gamepad",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "InputSystem Gamepad actions.",
+    "_description": "Normally you would use PlayerInput and Actions for more flexibility, but you can use these actions to access Gamepads directly.",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.Gamepad.html",
+    "_icon": "InputSystem/Gamepad",
+    "_tags": [
+        "Actions",
+        "InputSystem"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/BaseGamepadAction.cs",
+            "_guid": "d0e8b3c3e1002eb4c973a86079df8e35",
+            "_checkSum": "5991a46f2cf9d2804068bc82ddbfffa7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/GamepadCheckButtonIsPressed.cs",
+            "_guid": "a6bca6b2c3e9494fa804140ee48a8de8",
+            "_checkSum": "6e128951a0c2d58efa5819b024677782"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/GamepadCheckButtonWasPressedThisFrame.cs",
+            "_guid": "49e15d571a4746b9be7eb9b12be6d972",
+            "_checkSum": "87cf713521ceced4c25ef4661cef13e2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/GamepadCheckButtonWasReleasedThisFrame.cs",
+            "_guid": "80ac779d9a7e4bc0b665a6d60d2184ca",
+            "_checkSum": "c31fc0362e6a42b31600e9dd8e074ecb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/GamepadGetAll.cs",
+            "_guid": "dc32c590c0b26464f9434a499e008004",
+            "_checkSum": "f5542d1fc802dd7c59d3830a29e6d215"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/GamepadGetCount.cs",
+            "_guid": "ce9840408556442ab5042f7df5ae81c4",
+            "_checkSum": "2d101e03919c3c956d2756a1d496e60b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/GamepadGetName.cs",
+            "_guid": "4c870f96bf5045548f8c279c0754f047",
+            "_checkSum": "c9f0f472e74abab6bb915ac25d94b62a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/GamepadHelper.cs",
+            "_guid": "f4cc39f93a874bd787d89d80009a2c66",
+            "_checkSum": "07a21cd4bdede766bd857c6e09b5762d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/GamepadMakeCurrent.cs",
+            "_guid": "61b50b90dff465740815fbb74cadf919",
+            "_checkSum": "5a9f765f54999251030e59e0f7525851"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/GamepadPauseHaptics.cs",
+            "_guid": "b1db8b785dcc2544c9252e00fb84ac7d",
+            "_checkSum": "9f8926a4717a136c99e1c55dd09a1f65"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/GamepadReadButtonValue.cs",
+            "_guid": "82576548469dfc84cb95c43a3f31ab89",
+            "_checkSum": "277864d5b5fbbd7ae1b0c6d08d7ab50d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/GamepadReadStickValue.cs",
+            "_guid": "1fcbc14fa933a1846b6993a162d46fea",
+            "_checkSum": "c9faeea5aa294128910fa9df61d06699"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/GamepadResetHaptics.cs",
+            "_guid": "6955be10a6e804f41a78085ca991acf9",
+            "_checkSum": "ed89affc3de7f7f01c63e27a99ea649d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/GamepadResumeHaptics.cs",
+            "_guid": "5af6fe0ba94ce3644a5b5b6f9b4e08da",
+            "_checkSum": "7b8ec84ba4237693265ae22f0f194a37"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Actions/GamepadSetMotorSpeeds.cs",
+            "_guid": "479975ebd9b074f46b9598e2ea254aa6",
+            "_checkSum": "73967ed4d6e388b90d3688cae3f49536"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Constants/GamepadCurrentValue.cs",
+            "_guid": "6598dfc287f44a99960ba430d37d6fd2",
+            "_checkSum": "7ad33e31323dda4d1df5dfbe2bea6198"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Variables/Gamepad.cs",
+            "_guid": "75085c05515f4514b601839041e978c8",
+            "_checkSum": "857ea58ca96664c205751102af74b071"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Gamepad/Variables/GamepadButton.cs",
+            "_guid": "965a9ff5276c8524caabe9cefdd62005",
+            "_checkSum": "86cf8aa15c7aa9e74193d69397906686"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361478393641
+}

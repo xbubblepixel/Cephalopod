@@ -1,0 +1,90 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.xr-interaction-toolkit",
+    "_displayName": "XR Interaction Toolkit",
+    "_packageVersion": "1.0.1",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/XRInteractionToolkit"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [
+        {
+            "Name": "com.unity.xr.interaction.toolkit",
+            "MinimumVersion": "2.0.0",
+            "MaximumVersionExclusive": ""
+        }
+    ],
+    "_minimumUnityVersion": "2022.3",
+    "_summary": "PlayMaker actions for XR Interaction Toolkit.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.0/manual/ui-setup.html",
+    "_icon": "InputSystem",
+    "_tags": [
+        "Actions",
+        "UI",
+        "XR"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/XRInteractionToolkit/HutongGames.PlayMaker.XRInteractionToolkit.asmdef",
+            "_guid": "cf5e95b461e84edbad823a8b7337cd62",
+            "_checkSum": "3c48b83d9d962310ee546ffe06509e5e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/XRInteractionToolkit/Actions/InteractionLayerMask.cs",
+            "_guid": "846c74ac91a543f09e66a97d647609cd",
+            "_checkSum": "8be55b1ef3499e62d6b315bc1a0ec758"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/XRInteractionToolkit/Actions/InteractionLayerOperation.cs",
+            "_guid": "15ac38d39bab46df96607af81f6fee97",
+            "_checkSum": "6f67efc7530776746ba949d77a6881ff"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/XRInteractionToolkit/Actions/XRBaseInteractable.cs",
+            "_guid": "1f6e030ed8304b7eb3357b050138be4f",
+            "_checkSum": "281afa4ffac5312f2291b4ac69a9524d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/XRInteractionToolkit/Actions/XRBaseInteractor.cs",
+            "_guid": "463ddf58fdcf4c8dad547fe0a619478f",
+            "_checkSum": "e58373bfb1fb27a5e80ac07c2f615644"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/XRInteractionToolkit/Actions/XRInteractableGetInteractionLayers.cs",
+            "_guid": "5ef91eb7588b4192937efdc997754077",
+            "_checkSum": "2f99c63557611e02990b48b4cab2275b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/XRInteractionToolkit/Actions/XRInteractableSetInteractionLayers.cs",
+            "_guid": "fa538dffc0944e51a1e452c121ae8e18",
+            "_checkSum": "02b792906ba95f5d9586e1a3a07c7b26"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/XRInteractionToolkit/Actions/XRInteractorGetInteractionLayers.cs",
+            "_guid": "15f0e9b32bf145a893070b0a847dd1a3",
+            "_checkSum": "aa1d74020c38428bbd065aad627c95a0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/XRInteractionToolkit/Actions/XRInteractorSetInteractionLayers.cs",
+            "_guid": "bfbfed3edd5249a3b7b4d915c0b23d6d",
+            "_checkSum": "1bae73d01b3cab127baf0dacac84da2c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/XRInteractionToolkit/Actions/XRUIInputModulePointerEvent.cs",
+            "_guid": "a928edafe18344e9b9197e366b1ec7f9",
+            "_checkSum": "c76cdab3478b5334deb9064881db8cc5"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361724267443
+}

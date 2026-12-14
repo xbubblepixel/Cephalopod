@@ -1,0 +1,133 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.skinned-mesh-renderer",
+    "_displayName": "Skinned Mesh Renderer",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Skinned Mesh Renderer actions.",
+    "_description": "Normally the Skinned Mesh Renderer is set up at edit time, but you can use these actions to configure the renderer at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/SkinnedMeshRenderer.html",
+    "_icon": "Rendering/SkinnedMeshRenderer",
+    "_tags": [
+        "Actions",
+        "Render"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererBakeMesh.cs",
+            "_guid": "9d0a75e24e010c84dae76ac0e5355d8d",
+            "_checkSum": "a2dfaf5662f27f823ebb9b48f2638c65"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererBakeMesh__UseScale.cs",
+            "_guid": "25e2c3fd1c839bb44bd1a390e7a161c1",
+            "_checkSum": "b17b28f0cd8c03a135a166be687a0b29"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererGetBlendShapeWeight.cs",
+            "_guid": "e24db04f10c4cd74cb1744f838493042",
+            "_checkSum": "465e43e5968ac6d633f662318bfc41f2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererGetBones.cs",
+            "_guid": "1ae1a65acb8eb5d4997900c9a9cdc476",
+            "_checkSum": "815402b0095a7921246eba35082dcb07"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererGetForceMatrixRecalculationPerRender.cs",
+            "_guid": "de9bdca2159dfc0458f5cc637de4fdec",
+            "_checkSum": "17184f7a22d3812221a09d1dd2aa4204"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererGetQuality.cs",
+            "_guid": "805f4172cd1a31045bf293bdad45a04e",
+            "_checkSum": "32ea486316b83ddf5dedde56b016d672"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererGetRootBone.cs",
+            "_guid": "7dcb1df78a1a7634ba64cde32b276a14",
+            "_checkSum": "4f234ee72b5077d940ab8e69ad0e0cc6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererGetSharedMesh.cs",
+            "_guid": "af42e378a3e7e874681bf2b477801f02",
+            "_checkSum": "0830115692e0b1d50aa493306888b088"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererGetSkinnedMotionVectors.cs",
+            "_guid": "2ea861b55f9623b4baad2aab4f3fa63d",
+            "_checkSum": "744d209f6503de80c853f769f24b2861"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererGetUpdateWhenOffscreen.cs",
+            "_guid": "42ae10a1c5eea4842bfd0f3c53c5dc23",
+            "_checkSum": "046b586e1f310c5d4e70fc879ad5742d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererGetVertexBufferTarget.cs",
+            "_guid": "bf666dc8dccdc3d4589a5464c79bc68d",
+            "_checkSum": "0c668299e3af74c802ee0f8e4a690b65"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererSetBlendShapeWeight.cs",
+            "_guid": "82bd530331cff4145af8d592a8eb40f7",
+            "_checkSum": "ca7e6047d8aa4a236da910dd15756edc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererSetBones.cs",
+            "_guid": "d15f7b8aba277514c8ea6b8a91e84c59",
+            "_checkSum": "4e1263c2bcf02e99c83af86a5c4dcf67"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererSetForceMatrixRecalculationPerRender.cs",
+            "_guid": "3bdc36adc321028409233f2a1d49c2b3",
+            "_checkSum": "c51c268c3eaf475bc280db53a0c42f90"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererSetQuality.cs",
+            "_guid": "c09921b98ec534d4e8b67024ae778c89",
+            "_checkSum": "d277fe94530d873ab9a5ed0812dddb5c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererSetRootBone.cs",
+            "_guid": "acb78d93a2c873e47af63e1d30ff5cfc",
+            "_checkSum": "0788f60006bd0e561da3999f9f241278"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererSetSharedMesh.cs",
+            "_guid": "8944abefc613a374fb777f3d7439736d",
+            "_checkSum": "bcdf61346debf6087634298a8f728f41"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererSetSkinnedMotionVectors.cs",
+            "_guid": "c7a883ab92075c44cb28a16f174620ad",
+            "_checkSum": "89e262201e6ef80f7d1f78e6ef9ce1ca"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererSetUpdateWhenOffscreen.cs",
+            "_guid": "249a53610748f3042a6a430f37ba71fb",
+            "_checkSum": "f2a0ff8f2a6378869e9b1ee6b6c7fe2b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SkinnedMeshRenderer/SkinnedMeshRendererSetVertexBufferTarget.cs",
+            "_guid": "5397ac186bb57b04e94303762cecd0e7",
+            "_checkSum": "5604d41342abf34d32b5c109909eff3a"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361410252477
+}

@@ -1,0 +1,132 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-location-service",
+    "_displayName": "Input Location Service",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationService",
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationInfo",
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Variables/LocationInfo.cs",
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Variables/LocationServiceStatus.cs"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to get device location.",
+    "_description": "Location Service actions require location permission on supported platforms. Add the permission text in Edit > Project Settings > Player > Other Settings > Configuration > Location Usage Description.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/LocationInfo.html",
+    "_icon": "Input/LocationService",
+    "_tags": [
+        "Actions",
+        "Mobile",
+        "Input"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationService/LocationServiceGetAltitude.cs",
+            "_guid": "80d17e2954264054bc72dd91dfdbe726",
+            "_checkSum": "02c5bfe82eb5873fab03c72eb5a080b2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationService/LocationServiceGetHorizontalAccuracy.cs",
+            "_guid": "a3b6718a23f04e8991c937ea117bb8d0",
+            "_checkSum": "e24917c50f5cd214527ad2009ed4cd77"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationService/LocationServiceGetIsEnabledByUser.cs",
+            "_guid": "cce85911dfb5e23458cc63de7a47d09a",
+            "_checkSum": "b03cffb9d04dd0fb84af20e6ec3321ba"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationService/LocationServiceGetLastData.cs",
+            "_guid": "5ce5ebe14dd5487698162b3d22b98033",
+            "_checkSum": "4ef704a4506d954c9fc23a6bfd67e259"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationService/LocationServiceGetLatitude.cs",
+            "_guid": "cdab2e7598614c61890bc5859389de44",
+            "_checkSum": "a1ebbcb4667029044e6151543a3b0537"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationService/LocationServiceGetLongitude.cs",
+            "_guid": "25bf7d1bbae84e3dbdc949131c27a248",
+            "_checkSum": "815a213def07a13e4d3180d10fa25f22"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationService/LocationServiceGetStatus.cs",
+            "_guid": "7e47bef05f905ee40ab3e65efa87c467",
+            "_checkSum": "4c7ba71daaaf82e18f8502c2ba5db244"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationService/LocationServiceGetTimestamp.cs",
+            "_guid": "ef5526380f4241309ae0f277439e85d0",
+            "_checkSum": "10b66dfd53bf42b0220d3701538e3d33"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationService/LocationServiceGetVerticalAccuracy.cs",
+            "_guid": "a2504dd1e93d43af84d6c07020107184",
+            "_checkSum": "c2e936780872717b1ab5f90e1010688c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationService/LocationServiceStart.cs",
+            "_guid": "468560d6407a89a419873b9dec94dde5",
+            "_checkSum": "fe03e9b6eebc5bf8fa9507a8a15ecb03"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationService/LocationServiceStop.cs",
+            "_guid": "695ebd3530795224294dec301023eb02",
+            "_checkSum": "93a95c7a84061ea19343ad413f6f9a17"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationInfo/LocationInfoGetAltitude.cs",
+            "_guid": "0fa92cb8ace4f684c8b24314ab14beb5",
+            "_checkSum": "78fbd9672d95a67f59ad8d2ef495bde9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationInfo/LocationInfoGetHorizontalAccuracy.cs",
+            "_guid": "cd72cedfe4e2cb44182b054459ff68a0",
+            "_checkSum": "275ecece1e0e357251ab4785e3e8924c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationInfo/LocationInfoGetLatitude.cs",
+            "_guid": "3d670126610c467428eae105d79dc30f",
+            "_checkSum": "d244779ad30f91def6aadc7bf50208b7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationInfo/LocationInfoGetLongitude.cs",
+            "_guid": "2653cf25a914ff644b00e677932a085a",
+            "_checkSum": "b860371627231941cd73110dcbc3574c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationInfo/LocationInfoGetTimestamp.cs",
+            "_guid": "444d1afdc6d6ad246bed5e924aa8c73f",
+            "_checkSum": "3637b6b079a2ca1cb3c414e54cc91f16"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/LocationInfo/LocationInfoGetVerticalAccuracy.cs",
+            "_guid": "bb46b28633d66cd4e92699cb3025a692",
+            "_checkSum": "5308baa5c09fb40e37ad7f9ca54d6ceb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Variables/LocationInfo.cs",
+            "_guid": "1b7f404be65c4bec89feb131c98d243a",
+            "_checkSum": "bdc5d920c1ebba9322dbecff350ae864"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Variables/LocationServiceStatus.cs",
+            "_guid": "674f8eceee234a8f97d941e9823796b1",
+            "_checkSum": "d0540cc3d27f77e627482c06e98afeab"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361565034054
+}

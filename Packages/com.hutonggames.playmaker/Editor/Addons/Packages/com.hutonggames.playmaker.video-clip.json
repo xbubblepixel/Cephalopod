@@ -1,0 +1,97 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.video-clip",
+    "_displayName": "Video Clip",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoClip"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to get information about a VideoClip.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Video.VideoClip.html",
+    "_icon": "Video/VideoClip",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoClip/VideoClipGetAudioChannelCount.cs",
+            "_guid": "5814b8eed9a4f164ab65a29720665cc3",
+            "_checkSum": "3f2139202ef73d42158317865960ba27"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoClip/VideoClipGetAudioLanguage.cs",
+            "_guid": "a15c6280a6f78f74684b42804880ce73",
+            "_checkSum": "70958bca7b382025333012b40f8305f2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoClip/VideoClipGetAudioSampleRate.cs",
+            "_guid": "5136118e6e0e6ca4fbdafb816c5aeb3f",
+            "_checkSum": "5c3d1b44dcce2ae4085e95b69d9a0cb1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoClip/VideoClipGetAudioTrackCount.cs",
+            "_guid": "15d93c252794c84428e98dee2284eb25",
+            "_checkSum": "4918feebe9aef5544bcb98268a9af286"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoClip/VideoClipGetFrameCount.cs",
+            "_guid": "6ac70702eeffd6243b4e81e609dbdeec",
+            "_checkSum": "7b5ca329e5ec72358f9ce839d59887bd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoClip/VideoClipGetFrameRate.cs",
+            "_guid": "13be9fc574504344b89e859d3ae774a5",
+            "_checkSum": "a8fb609d40df9e499ac155dfc43b40fe"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoClip/VideoClipGetHeight.cs",
+            "_guid": "1938ad3e1254c3048875ecad43da31a8",
+            "_checkSum": "787f27a52a8a389de3d58bad0280bb0b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoClip/VideoClipGetLength.cs",
+            "_guid": "95c5288669a8fcb4f952ccbea3d75a11",
+            "_checkSum": "6569494c5993a7a22d25ba020befe9a7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoClip/VideoClipGetOriginalPath.cs",
+            "_guid": "e9b04c18e8d82ca448d1f6f9bea4653e",
+            "_checkSum": "494156308b8de55b07a787f9b3d487c0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoClip/VideoClipGetPixelAspectRatioDenominator.cs",
+            "_guid": "28599d31a73d1654994f5155d45b56ad",
+            "_checkSum": "aff3e619119125a847405f562461fc4f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoClip/VideoClipGetPixelAspectRatioNumerator.cs",
+            "_guid": "7ace092c2a95e204db99bf872a78d730",
+            "_checkSum": "7265bf039b80d507b5964a9328878509"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoClip/VideoClipGetSRGB.cs",
+            "_guid": "9af3bb6339e729740878b9240e96aea5",
+            "_checkSum": "312537b8b84124dca6f7b4663bd6ea63"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoClip/VideoClipGetWidth.cs",
+            "_guid": "3d8b38215f1b2b843a3cdcf0f740cade",
+            "_checkSum": "be9e0b2da32aa4830e783756f046aece"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361589930573
+}

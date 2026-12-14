@@ -1,0 +1,49 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.magnetic-field-sensor",
+    "_displayName": "MagneticFieldSensor",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/MagneticFieldSensor"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Input System MagneticFieldSensor actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.MagneticFieldSensor.html",
+    "_icon": "InputSystem/MagneticFieldSensor",
+    "_tags": [
+        "Actions",
+        "InputSystem",
+        "Mobile"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/MagneticFieldSensor/Actions/MagneticFieldSensorGetMagneticField.cs",
+            "_guid": "c5d381426e0b423ca54c3d0f4ae1b0dd",
+            "_checkSum": "3e5c96a1f017dca8ed8bdea5a9532ef9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/MagneticFieldSensor/Constants/MagneticFieldSensorCurrentValue.cs",
+            "_guid": "6770f4993ee3469d87631ba273e8a02e",
+            "_checkSum": "c0aae611a9ea98614970f7ad13d6501d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/MagneticFieldSensor/Variables/MagneticFieldSensor.cs",
+            "_guid": "fda617788bcb4c39b4e16c6d27fcdb46",
+            "_checkSum": "f2a3e365fc116227bce27115bf3b95b3"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361269205022
+}

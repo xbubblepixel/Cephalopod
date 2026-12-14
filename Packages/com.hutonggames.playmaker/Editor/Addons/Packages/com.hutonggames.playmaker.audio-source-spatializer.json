@@ -1,0 +1,58 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.audio-source-spatializer",
+    "_displayName": "Audio Source Spatializer Actions",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Spatializer"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Advanced audio spatializer actions.",
+    "_description": "Custom spatializer effects improve the realism of sound propagation by incorporating the binaural head-related transfer function (HRTF) such that the listener can better sense the directionality of the sound through the filtering of the head and the micro-delays between the ears. Unity supports custom spatialization effects as optional plugins through the native audio plugin system.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AudioSource.html",
+    "_icon": "Audio/AudioSource",
+    "_tags": [
+        "Actions",
+        "Audio"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Spatializer/AudioSourceGetSpatialize.cs",
+            "_guid": "831e9a5132f9ea54696b62164236e9e6",
+            "_checkSum": "e9ab53e59d5e61850e404d7c2d31a0b0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Spatializer/AudioSourceGetSpatializePostEffects.cs",
+            "_guid": "096d08e4915a35b4d84d1fdb63737e5a",
+            "_checkSum": "0a5d652b053b39e1fc1b543fe54b5498"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Spatializer/AudioSourceSetSpatialize.cs",
+            "_guid": "4b58fa0cf02530747ae0ff7543f5747f",
+            "_checkSum": "5ee30ee2023023e763b3c868341a6db0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Spatializer/AudioSourceSetSpatializePostEffects.cs",
+            "_guid": "2c2540b998fab734b86d47fd097d1a10",
+            "_checkSum": "f0136cd800b511e199c970820b3f953a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSource/Spatializer/AudioSourceSetSpatializerFloat.cs",
+            "_guid": "b115527833ca7db479e9924ef7fccb5b",
+            "_checkSum": "9e49ff00fd02d229eaeba200b28511c8"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361421168085
+}

@@ -1,0 +1,37 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.accessibility",
+    "_displayName": "Accessibility",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Accessibility"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Accessibility actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Accessibility.VisionUtility.html",
+    "_icon": "Accessibility",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Accessibility/Actions/VisionUtility/VisionUtilityGetColorBlindSafePalette.cs",
+            "_guid": "e971022d47dfae747b244ac9ca05e4f6",
+            "_checkSum": "29acc47f91f321c73a5b03453e469866"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361403155714
+}

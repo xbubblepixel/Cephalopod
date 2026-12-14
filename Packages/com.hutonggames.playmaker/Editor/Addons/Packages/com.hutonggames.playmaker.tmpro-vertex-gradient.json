@@ -1,0 +1,73 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.tmpro-vertex-gradient",
+    "_displayName": "TextMeshPro Vertex Gradient",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/VertexGradient"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Action to set vertex gradients in TextMeshPro.",
+    "_description": "Normally these are setup at edit time, but you can use these actions to change settings at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.textmeshpro@4.0/api/TMPro.VertexGradient.html",
+    "_icon": "TMPro",
+    "_tags": [
+        "Actions",
+        "UI"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/VertexGradient/VertexGradientGetBottomLeft.cs",
+            "_guid": "9e6c9b636e1a0244698bf3c7c8f1cda4",
+            "_checkSum": "cc35b45b86467ef508cf4e60d5a93a4d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/VertexGradient/VertexGradientGetBottomRight.cs",
+            "_guid": "babae6d6c8a3c624bb58615825c2989a",
+            "_checkSum": "1c8768736a7897e8f0704875a6b2bce8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/VertexGradient/VertexGradientGetTopLeft.cs",
+            "_guid": "1c0af99f5f41d54479f224b77ca675f6",
+            "_checkSum": "ab5afac55573bde1f38199910bcf0d9a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/VertexGradient/VertexGradientGetTopRight.cs",
+            "_guid": "949eba795cecdd84dabe1dd8f4bced2a",
+            "_checkSum": "3f868f088991182e6a87ec0ae545fc6d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/VertexGradient/VertexGradientSetBottomLeft.cs",
+            "_guid": "95dbb3faf94558b46988c8f269edc2c3",
+            "_checkSum": "6bd74dd25743ebad7362bfbd52a22734"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/VertexGradient/VertexGradientSetBottomRight.cs",
+            "_guid": "d8697f4660b6d19459108dbc0d661cd9",
+            "_checkSum": "d28481b36fb8e275c80725d90677600a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/VertexGradient/VertexGradientSetTopLeft.cs",
+            "_guid": "b6402281489a0ab43898783919e1c6f4",
+            "_checkSum": "b0e911a28a2b3fda170d9b636edd734f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/VertexGradient/VertexGradientSetTopRight.cs",
+            "_guid": "43a7917dfcf327542a908b61b41e3aff",
+            "_checkSum": "3e5e90b9dde767d914ffb33b9848831c"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361437045663
+}

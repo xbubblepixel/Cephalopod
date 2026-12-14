@@ -1,0 +1,108 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.tmpro-text-utilities",
+    "_displayName": "TextMeshPro Text Utilities",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Various TextMeshPro Utility actions.",
+    "_description": "Can be useful for advanced applications that require dynamic text manipulation.",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.textmeshpro@4.0/api/TMPro.TMP_TextUtilities.html",
+    "_icon": "TMPro",
+    "_tags": [
+        "Actions",
+        "UI"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesDistanceToLine.cs",
+            "_guid": "498348fe7bb17e04a8b1dc9d8ccb43ab",
+            "_checkSum": "415345bed32630eb53cc2a7c45813687"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesFindIntersectingLine.cs",
+            "_guid": "e1ed890ae71893843901b2d97185769a",
+            "_checkSum": "b6d11ae4acf007af43dad1f8597e13c7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesFindIntersectingLink.cs",
+            "_guid": "98e67783740c0a649a9aeaf768a2ab74",
+            "_checkSum": "19fe00396d07e53e65ac6290280128f1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesFindIntersectingWord.cs",
+            "_guid": "240aabc40067e9a4eb6799c3f501e3ef",
+            "_checkSum": "152f51d37e1306fa972ac73e5bb515a6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesFindNearestLine.cs",
+            "_guid": "6d9fa0968f3254245bd838dce3fb9d90",
+            "_checkSum": "04cc6a1749247c507109143beca7b6fc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesFindNearestLink.cs",
+            "_guid": "2d2340d097f49454eadf83306446e549",
+            "_checkSum": "9e8cb751c689b95496ce5ca1f181011e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesFindNearestWord.cs",
+            "_guid": "88bf65cc14dbdb74da0d6d6e5a9715d2",
+            "_checkSum": "a0545b9bd29414387659121e5ae063a9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesGetCursorIndexFromPosition.cs",
+            "_guid": "73f26b2634ab45e40ab1e4f7fd0772a1",
+            "_checkSum": "bd6cc1f67cc79463599e0a16a331c4ae"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesGetSimpleHashCode.cs",
+            "_guid": "badcc8369ea852a4eadcaa1681a84168",
+            "_checkSum": "ff73fdca6c7b96fef8784106dc0e59c0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesGetSimpleHashCodeLowercase.cs",
+            "_guid": "a339f93193df41a418a1cc024cb5240d",
+            "_checkSum": "f7252afb283c707f16ca7e8ba733b5ba"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesHexToInt.cs",
+            "_guid": "dd0b6147c7ce65a439e99f2670214ba0",
+            "_checkSum": "65d963284656ae18403f53c1b5bb8a5e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesIsIntersectingRectTransform.cs",
+            "_guid": "231dc0f6f4788cd4bbfc1ea8b49c75cb",
+            "_checkSum": "168f95e101268badd8d6eb5f3b2406fc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesStringHexToInt.cs",
+            "_guid": "e334475f2f147c34bb0c7acd4e54d58a",
+            "_checkSum": "cb251f06156b9e0860cc8102d2922e96"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesToLowerFast.cs",
+            "_guid": "46eea9224bdc929498a6e6e27984dbb2",
+            "_checkSum": "70b9dbae7c1578720d9a104fb40beb23"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/TextMeshPro/Actions/TMP_TextUtilities/TMP_TextUtilitiesToUpperFast.cs",
+            "_guid": "1ac80c019bc9b6b4e93ee34e40374d42",
+            "_checkSum": "c23a65520587ff9ebf602201adfc4f1f"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361316411395
+}

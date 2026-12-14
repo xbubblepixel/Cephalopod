@@ -1,0 +1,63 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.animator-clip-info",
+    "_displayName": "Animator Clip Info",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/AnimatorClipInfo"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Information about clip being played and blended by the Animator..",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AnimatorClipInfo.html",
+    "_icon": "Animation/Animator",
+    "_tags": [
+        "Actions",
+        "Animation"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/AnimatorClipInfo/AnimatorClipInfoGetClip.cs",
+            "_guid": "28e04559ea35f164fa74218c453e6ca2",
+            "_checkSum": "55061357c2a5021aaa536233a84ea99b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/AnimatorClipInfo/AnimatorClipInfoGetWeight.cs",
+            "_guid": "eb016a142c3b9974a8cbfbc6b57e1b7a",
+            "_checkSum": "c7bc57dafcbfd365e3d0f20eeb5e42ee"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/AnimatorClipInfo/AnimatorGetCurrentAnimatorClipInfo.cs",
+            "_guid": "296f6ed4c20adf84fb8b6b99f46757a1",
+            "_checkSum": "be27d8d52d5b31fc758aa67dc526eb3f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/AnimatorClipInfo/AnimatorGetCurrentAnimatorClipInfoCount.cs",
+            "_guid": "bffc7d6db9904364fb189017dfde7113",
+            "_checkSum": "c5b2a0296e1bea96aac7b58090e8aca3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/AnimatorClipInfo/AnimatorGetNextAnimatorClipInfo.cs",
+            "_guid": "2959db7c78265f348a117b2a5f8b5286",
+            "_checkSum": "d48a9df4fd8baabff54aea1be0f3cdbc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/AnimatorClipInfo/AnimatorGetNextAnimatorClipInfoCount.cs",
+            "_guid": "d30163ca182dd444e82ad0a0e5f7c448",
+            "_checkSum": "3eb2504f0ff6d15a7328176cdc0a0ff6"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361740206044
+}

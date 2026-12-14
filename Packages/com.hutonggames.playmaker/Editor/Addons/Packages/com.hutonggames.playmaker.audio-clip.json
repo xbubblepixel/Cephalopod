@@ -1,0 +1,98 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.audio-clip",
+    "_displayName": "Audio Clip",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioClip"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to change audio clip settings at runtime.",
+    "_description": "In most cases these properties are setup at edit time. These actions allow you to get or set these audio clip properties at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AudioClip.html",
+    "_icon": "Audio/AudioSource",
+    "_tags": [
+        "Actions",
+        "Audio"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioClip/AudioClipGetAmbisonic.cs",
+            "_guid": "a42ddb6acf571864a8b064776db9da65",
+            "_checkSum": "57a1409d14a1779d4083f7671e588b76"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioClip/AudioClipGetChannels.cs",
+            "_guid": "2e73d2062b7077240b3108270cd4adf4",
+            "_checkSum": "32fc67b51732459e58a96f65a965307c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioClip/AudioClipGetData.cs",
+            "_guid": "697dcda50d407564c85c99bd9016d231",
+            "_checkSum": "52a1b59ca79f39a725bf7b228866bf67"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioClip/AudioClipGetFrequency.cs",
+            "_guid": "4d08b2be6f64ae046a9dc69ceb87434c",
+            "_checkSum": "350694aff9c1ac86cb5b9018260197f0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioClip/AudioClipGetLength.cs",
+            "_guid": "7a38c9172b3d1cf4191b68c07a227968",
+            "_checkSum": "a62dfe391484d41d42fc7b9912cf908c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioClip/AudioClipGetLoadInBackground.cs",
+            "_guid": "aa8c9803df9bb3844aa1b8f76951aae2",
+            "_checkSum": "81f7e8febd8491962c1518ef89880bcc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioClip/AudioClipGetLoadState.cs",
+            "_guid": "b678121b4a2409b478916bda2d33a2d0",
+            "_checkSum": "fe282695822be2baa292041a6e2446c0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioClip/AudioClipGetLoadType.cs",
+            "_guid": "5dfaa84bfcddcc446966f3344d2c6ee4",
+            "_checkSum": "c859fd02a135e50267dd90dde9ac4128"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioClip/AudioClipGetPreloadAudioData.cs",
+            "_guid": "3f374a7b6d6beb448b83b392517a289e",
+            "_checkSum": "782b768bf51d96387099e6458672dcc1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioClip/AudioClipGetSamples.cs",
+            "_guid": "ab40e26919a221841b940696e9c77024",
+            "_checkSum": "dbfb4d710a10a5728cddce9523e8ec48"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioClip/AudioClipLoadAudioData.cs",
+            "_guid": "c6914daed9c72694a8b8dbca5c2bace8",
+            "_checkSum": "3abed3dc02a28f0fdae47b8a3a701b63"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioClip/AudioClipSetData.cs",
+            "_guid": "53c4b32fab048f449a261f1561239091",
+            "_checkSum": "c65e0d7b9e573b432c86fa025b3d9d83"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioClip/AudioClipUnloadAudioData.cs",
+            "_guid": "45b68b858f09be64484f36cbdaa21ae6",
+            "_checkSum": "7e9e8d3f74364bea995123fdeea5de73"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361403771391
+}

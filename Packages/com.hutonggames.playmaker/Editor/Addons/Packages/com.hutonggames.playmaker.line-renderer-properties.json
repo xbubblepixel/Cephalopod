@@ -1,0 +1,153 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.line-renderer-properties",
+    "_displayName": "Line Renderer Properties",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Less common LineRenderer properties.",
+    "_description": "Most of the time these are set at edit time, but you can use these actions to access them at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/2022.3/Documentation/ScriptReference/LineRenderer.html",
+    "_icon": "Rendering/LineRenderer",
+    "_tags": [
+        "Actions",
+        "Render"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetAlignment.cs",
+            "_guid": "20a08ed508898d14d99b2367c7c2c764",
+            "_checkSum": "e11b3b051795be7899075f7d3610f1f0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetColorGradient.cs",
+            "_guid": "d1373428f0b948f48819669baaf148f6",
+            "_checkSum": "0190fab5c78fed95fceade740cd3028f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetEndColor.cs",
+            "_guid": "62e2517dbe984464693fea363c126d00",
+            "_checkSum": "d4de02863f3971ca0158b540fd0a379f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetEndWidth.cs",
+            "_guid": "8b8d4f6346d1a5a449f5eec5ba7bdafc",
+            "_checkSum": "be8e62c8d0c2a8ab3d76549bc8baa1f1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetGenerateLightingData.cs",
+            "_guid": "753f031c62070da49bfb86eb516dd541",
+            "_checkSum": "9dc51ac32bd23d4c5b5e1b77de97bdac"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetLoop.cs",
+            "_guid": "3da069d5c2f92c948beb4ba09b0bfe4c",
+            "_checkSum": "c0d8ba9eacb1eb5a3a1714bcfdf12603"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetMaskInteraction.cs",
+            "_guid": "0eddb839893ecc348924ae0bc08bdc81",
+            "_checkSum": "d0aaa8a1b0f5bc6d0df3bf0d97f01fa5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetNumCapVertices.cs",
+            "_guid": "5a718e85efe1c1743a4451ca2a59ca79",
+            "_checkSum": "1ebc9bad13a4c3d2269717677fc930c7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetNumCornerVertices.cs",
+            "_guid": "f8532942065b25345b717b8b1899e190",
+            "_checkSum": "88f3da08a0ca1437b1d22e1259cf788e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetShadowBias.cs",
+            "_guid": "0e8950ca37ceb464a8b520153e183488",
+            "_checkSum": "a1b66ff78bd34c4a1a2f121681d28183"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetStartColor.cs",
+            "_guid": "4e8c83e3c3c081247b008edcd227b891",
+            "_checkSum": "b4acb0cb43eb8e4fa0896e96ee0eeb20"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetStartWidth.cs",
+            "_guid": "eec312a81155cca428bf2bd0a6a22fc5",
+            "_checkSum": "86245188fd70d3f78c74ea3765eb8fb6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetTextureMode.cs",
+            "_guid": "5e3d3af779902244bbac144ea0af094d",
+            "_checkSum": "4ff873aba5d7e42bd42b2b71be0dcd3c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetTextureScale.cs",
+            "_guid": "35b8b54c41d0e8647b745e3ad3d621a2",
+            "_checkSum": "1e2fecd52fe3a5aa15e45efa800901e8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetUseWorldSpace.cs",
+            "_guid": "6ad2c8fca2877174b9390755ba196f44",
+            "_checkSum": "c6fd46580f1730433c503bd0d565f0ca"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetWidthCurve.cs",
+            "_guid": "01231e60bdbf533489d591739fa5b6b8",
+            "_checkSum": "7d79fee936e15efa690934ff1a072d45"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererGetWidthMultiplier.cs",
+            "_guid": "a613f3782e2fdd644b1fb239bbb2b220",
+            "_checkSum": "0cb028a84e80abf1ffad91944681e55c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererSetAlignment.cs",
+            "_guid": "df60853738b1dfe48b9610f8cd6979a3",
+            "_checkSum": "77f26bed7910a589d55607b51f76be84"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererSetGenerateLightingData.cs",
+            "_guid": "168f8b3631f27a2478247a3b185d4e1d",
+            "_checkSum": "fdebe6ee032a91176c5c393010b3a27d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererSetMaskInteraction.cs",
+            "_guid": "40058d2d56dae0b48a21311fc2b81ea0",
+            "_checkSum": "619b44271db4bd92a8e90a92ed662de3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererSetNumCapVertices.cs",
+            "_guid": "8b1c692e6f092de45a9ae0a001e4fbb5",
+            "_checkSum": "bd200b06dd329e44e324a2d493268517"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererSetNumCornerVertices.cs",
+            "_guid": "04f6d510959376c44b61eee19d853ce5",
+            "_checkSum": "3a967cbef646149a6fa37bcbebe00833"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererSetShadowBias.cs",
+            "_guid": "958297efe9a54ea40afa49e4fe8232f4",
+            "_checkSum": "1518440550595476590355dc29c22e07"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/Properties/LineRendererSetTextureMode.cs",
+            "_guid": "0ffebe78db65fe04b872f5db6ea4eda3",
+            "_checkSum": "ca729dd537e3336cc43e9c09b8d2714d"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361693834887
+}

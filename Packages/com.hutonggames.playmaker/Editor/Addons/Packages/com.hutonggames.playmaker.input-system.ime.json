@@ -1,0 +1,54 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.ime",
+    "_displayName": "Keyboard IME Actions",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Actions/IME",
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Variables"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "InputSystem Keyboard IME actions.",
+    "_description": "Input Method Editors (IMEs) convert keystrokes to characters in another language.",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.Keyboard.html",
+    "_icon": "InputSystem/Keyboard",
+    "_tags": [
+        "Actions",
+        "InputSystem"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Actions/IME/KeyboardSetIMECursorPosition.cs",
+            "_guid": "649b29530eb95a44f85762f7bc33464e",
+            "_checkSum": "ad313e5f045203540ab7881395dac468"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Actions/IME/KeyboardSetIMEEnabled.cs",
+            "_guid": "c4824af256e4ec54daab967f59c4594e",
+            "_checkSum": "d032c9369a93bdf6cf1f87bc1bdead04"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Variables/Key.cs",
+            "_guid": "0d8fca16a8d0e714e9b6eddaea5b837e",
+            "_checkSum": "39d627410485d3571b3c8900193c2589"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/Keyboard/Variables/Keyboard.cs",
+            "_guid": "3cb85264599f4efc985de4193c71c8d6",
+            "_checkSum": "044eb783cc98b9820dbd5ceb93aac7d7"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361421941025
+}

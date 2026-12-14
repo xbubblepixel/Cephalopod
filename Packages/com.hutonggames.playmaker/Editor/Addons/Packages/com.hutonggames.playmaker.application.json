@@ -1,0 +1,292 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.application",
+    "_displayName": "Application",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Provides access to application runtime data.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Application.html",
+    "_icon": "Application",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationCanStreamedLevelBeLoaded.cs",
+            "_guid": "d6e3cb2fe6b525344883375f23541106",
+            "_checkSum": "426fae877b8cc505537bcb9b76438ef3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationCanStreamedLevelBeLoaded__Name.cs",
+            "_guid": "d1eb09bb7f28efb469f40a875c5ee433",
+            "_checkSum": "7e27a1867718c70e1a83cdb108022d90"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationDeepLinkActivated.cs",
+            "_guid": "8d43059d77a924643948d4bf4cd98311",
+            "_checkSum": "2430f494a2869b117b8f173280da5694"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationFocusChanged.cs",
+            "_guid": "e681bc9ab593fa9479a2ea9ed7758217",
+            "_checkSum": "ea78379c394f84319f44627ac75b5621"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetAbsoluteURL.cs",
+            "_guid": "fa5fb0c2395ea8c4ba7c1f21f9aede79",
+            "_checkSum": "b3c7e3f78a61fc537386e7d1caa9d2dd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetBackgroundLoadingPriority.cs",
+            "_guid": "0820f75d0dd478345980fa7140efac98",
+            "_checkSum": "3e4013501118c476d11b067d6778bc7d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetBuildGUID.cs",
+            "_guid": "1336b8cb91284d242a54088b701e72db",
+            "_checkSum": "a9aff8e8909ec2cad21483e72900686f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetCloudProjectId.cs",
+            "_guid": "6d0b62f0e4d34a54188a8752a5964b96",
+            "_checkSum": "774c0b0fac3e1c66d2678149dcc37209"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetCompanyName.cs",
+            "_guid": "2093780c37cda4f4f99c2e8434e8d5a9",
+            "_checkSum": "7053817cb6b3f91330bede877f4fa88b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetConsoleLogPath.cs",
+            "_guid": "8764281b962d40e459986f3bc546b626",
+            "_checkSum": "e1544d71da005d3a7bb98d3d27c672d1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetDataPath.cs",
+            "_guid": "30c7c7cde9165504493f4a6f9944a35a",
+            "_checkSum": "7427abfedccc7a485aae224088007cd6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetGenuine.cs",
+            "_guid": "2c5c4e996ecf12a49aed8f14df04eb9e",
+            "_checkSum": "2294235f102baf7f7c251f1db3c616d8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetGenuineCheckAvailable.cs",
+            "_guid": "39381f7bad484b74aa8d7c9dcaca594f",
+            "_checkSum": "cd58a0a7e3c3ad26777f2925424f8d8f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetIdentifier.cs",
+            "_guid": "e21c78c12c46e5a40b1cdf474311d18b",
+            "_checkSum": "9315a3626afd20832307232ec16c96cb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetInstallerName.cs",
+            "_guid": "c73557016919a2c4f81fdfa38d7a6891",
+            "_checkSum": "00080021ac6f472fd4a4bbe0e1f23ea0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetInstallMode.cs",
+            "_guid": "91df3669d1a480645ba69c46ab52b33b",
+            "_checkSum": "250b5bfa055632399fc50f20166d9caf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetInternetReachability.cs",
+            "_guid": "87024d0b6c84f094ea0632a56891f1e7",
+            "_checkSum": "ef1577826961841016f437dcd9bce242"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetIsBatchMode.cs",
+            "_guid": "ae42bbebcc6b0d04388864b09bb1bc2c",
+            "_checkSum": "67d9230d50a5dd7165e6dc1be660eab2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetIsConsolePlatform.cs",
+            "_guid": "8212624038fc046479a9a3e27776cb1c",
+            "_checkSum": "529febc0d3905291273cd334c7229e3a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetIsEditor.cs",
+            "_guid": "bdbe1aa2862a0ca469c0f31f8444aadc",
+            "_checkSum": "77aa155548611d33d7a328a9afb36baa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetIsFocused.cs",
+            "_guid": "0b00ba3d9b7d61449be9df1fd70f3610",
+            "_checkSum": "fe19ef0216519c739f60fea72edb98fd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetIsMobilePlatform.cs",
+            "_guid": "001bfc6b2d6cb6e448f4a4fda3e785a4",
+            "_checkSum": "6a0e81c9afa0a21346049c28b958e298"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetIsPlaying.cs",
+            "_guid": "b54c108a816683146b6c597f6d2ac76b",
+            "_checkSum": "3628248d1da8def6b3baca1533500457"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetPersistentDataPath.cs",
+            "_guid": "8bf50ff49ea5d404686c39f78f23671d",
+            "_checkSum": "89df4073131b8f6136936ad8c6430b9e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetPlatform.cs",
+            "_guid": "aa713af6aed928e42ba9d9e028b23713",
+            "_checkSum": "c03a2820b88d105d930b67369be5ec3a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetProductName.cs",
+            "_guid": "14caf556ce74b6c43a57756f6570c516",
+            "_checkSum": "56d31cb535dd1930415c7403a0ca3858"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetRunInBackground.cs",
+            "_guid": "51a2522d22ebc554197ec0d1af9664fc",
+            "_checkSum": "a2c2ec6c9efbe732911f6572ed2879bf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetSandboxType.cs",
+            "_guid": "0b9d9201cad77df4fb3f8c6e85f5c132",
+            "_checkSum": "5efe68834c96232d6ca8c4de1c01bcc1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetStreamingAssetsPath.cs",
+            "_guid": "0333f1e8c2a4f2d448099c8eeb30b814",
+            "_checkSum": "c9f8f5f21a6ac948c09ba7df6c4b4530"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetSystemLanguage.cs",
+            "_guid": "d7baed66067f135448b641e2ee3ea4e6",
+            "_checkSum": "09e54ef4dc3873cb57f81974c94ecea7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetTargetFrameRate.cs",
+            "_guid": "0ad243421ee67534a9838b33afb636a7",
+            "_checkSum": "fcc75deb599129365ee184a2106c1d41"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetTemporaryCachePath.cs",
+            "_guid": "46e21671391e1f14e939541377e1b152",
+            "_checkSum": "aa18669c21c2b7d67f1ba03ceefc4503"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetUnityVersion.cs",
+            "_guid": "8dfef33958a87044f872c29769a42b3f",
+            "_checkSum": "4c6ac0647ef8f5cf2fd18fa32118810e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationGetVersion.cs",
+            "_guid": "bf222bbee9dc96e4db18d55f93275902",
+            "_checkSum": "d3edea4936d3e519c0e2e3009f0ad1e8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationHasProLicense.cs",
+            "_guid": "9116c89c807e3e74d9801ade236a09e7",
+            "_checkSum": "33329fc0e1f06a00812b95b437d92daf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationHasUserAuthorization.cs",
+            "_guid": "be878fe01ba50804cb5e2d1042a127f7",
+            "_checkSum": "9544264c9dbcc6c937604b3e2ae3767d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationIsPlaying.cs",
+            "_guid": "f937d1800bf343e4981fec6d5fcb67d6",
+            "_checkSum": "c098a3add9d26ed2d73a75156e95c382"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationLogMessageReceived.cs",
+            "_guid": "ac33ae0c1fbacae4a890baa51d9b060f",
+            "_checkSum": "285c200a9504f3754d318d0b52b40803"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationLogMessageReceivedThreaded.cs",
+            "_guid": "299dc43b2b6352548aa3f15c1bb0e651",
+            "_checkSum": "dbe4bdaf874e835cba34d936e15d0cd0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationLowMemory.cs",
+            "_guid": "d16596745849fe64ea2c450c6269124a",
+            "_checkSum": "39baf81418ee77353b154f0f45785870"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationMemoryUsageChanged.cs",
+            "_guid": "adbae13ad3fac0b449f307f982b7c639",
+            "_checkSum": "341cd2a5eb26ef55c93961c0f1a7a316"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationOnBeforeRender.cs",
+            "_guid": "addacbe2c5c386d469e6511c63032190",
+            "_checkSum": "a0e583165c0725c40490a4e65615b017"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationOpenURL.cs",
+            "_guid": "6836f6028e7bfbf42ae496dcfadc9956",
+            "_checkSum": "d53f396504f7615c603e6d8677b705e3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationQuit.cs",
+            "_guid": "f19a47286ffd6a04bad543e8d2edd753",
+            "_checkSum": "fe94c54414cb8ea78703e0c5943a5190"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationQuitting.cs",
+            "_guid": "74bdf77f36325ed43b1e930f94e7d71a",
+            "_checkSum": "bfbb907e7b177e393c58e62c382b5279"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationSetBackgroundLoadingPriority.cs",
+            "_guid": "c978cca7aaccf6447aed783c811ac989",
+            "_checkSum": "ee03f7c61cc2f9cba872d6b418931482"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationSetRunInBackground.cs",
+            "_guid": "c22c8e83aaae2884fa613d0b0eef059e",
+            "_checkSum": "4b94369d9f8af1c23ede6852b781fa45"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationSetStackTraceLogType.cs",
+            "_guid": "bd95cb4f0dadd9d468cd802b1877cf9b",
+            "_checkSum": "d497d0f20c7bfb2829a8d2c46b389885"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationSetTargetFrameRate.cs",
+            "_guid": "c62ec8563c186694581c3ce45bdc9bc6",
+            "_checkSum": "82ee80a96402a585a9851d362e4bc293"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationUnload.cs",
+            "_guid": "7b66fd28f00f37c449275d49ff51432f",
+            "_checkSum": "ed25d7915c8c2cc5ac4d4c453d921b8a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationUnloading.cs",
+            "_guid": "2c889a734842afb4fa7b7b425963de62",
+            "_checkSum": "e132051ca3ee80c74686b0d971907b88"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Application/ApplicationWantsToQuit.cs",
+            "_guid": "980b30eaa4a26504e89d71581826e017",
+            "_checkSum": "ca913e19a711203098c761992b827409"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361431728144
+}

@@ -1,0 +1,21 @@
+{
+    "name": "HutongGames.PlayMaker.Localization.Editor",
+    "references": [
+        "HutongGames.PlayMaker",
+        "HutongGames.PlayMaker.Editor",
+        "HutongGames.PlayMaker.Localization",
+        "Unity.Localization",
+        "Unity.Localization.Editor",
+        "Unity.ResourceManager"
+    ],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true,
+    "defineConstraints": ["UNITY_LOCALIZATION"],
+    "versionDefines": [
+        {
+            "name": "com.unity.localization",
+            "expression": "1.4.0",
+            "define": "UNITY_LOCALIZATION"
+        }
+    ]
+}

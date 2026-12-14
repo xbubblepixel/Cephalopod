@@ -1,0 +1,77 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.texture3d",
+    "_displayName": "Texture3D",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture3D"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions for handling 3D Textures.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Texture3D.html",
+    "_icon": "Rendering/Texture3D",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture3D/Texture3DApply.cs",
+            "_guid": "6e3772fdefb47b14ab7ce109a42e59c4",
+            "_checkSum": "70b693e850321d6c3bf087350584af07"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture3D/Texture3DGetDepth.cs",
+            "_guid": "e6c175ca98465b041bcf11118cd02b91",
+            "_checkSum": "0c51335abb98580f74607026557a2df7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture3D/Texture3DGetFormat.cs",
+            "_guid": "dc2f3ecda96cb8b45886bdfc9f59929e",
+            "_checkSum": "ca787d61796bc62a7e8658159d4ca964"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture3D/Texture3DGetIsReadable.cs",
+            "_guid": "80e806f795e44b44c843bb28e875683f",
+            "_checkSum": "7be194ae615cf8aa5dd67e70b8857646"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture3D/Texture3DGetPixel.cs",
+            "_guid": "2184ce66fc74d1c4499788d03266f5ee",
+            "_checkSum": "c040224880ba5ef437209d9af5bbbd00"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture3D/Texture3DGetPixelBilinear.cs",
+            "_guid": "4f6368f30841db449a56cf8d4637087e",
+            "_checkSum": "23eaebf63fa0e8455408b02197dceb87"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture3D/Texture3DGetPixels.cs",
+            "_guid": "a36bf9ab1eb08fa41b386fef4b83e4f3",
+            "_checkSum": "797f5c276c88a0115323785336e29ca2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture3D/Texture3DSetPixel.cs",
+            "_guid": "7c55d84f79b39dc4da956fa74b26892b",
+            "_checkSum": "fdfa6d59d0796a6aa5f2797153687e24"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture3D/Texture3DSetPixels.cs",
+            "_guid": "e1ad6a66c7560844e855d1390b8f16dc",
+            "_checkSum": "bc9c8b8dc4380fb8cfbb0e6c1faf333a"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361276522079
+}

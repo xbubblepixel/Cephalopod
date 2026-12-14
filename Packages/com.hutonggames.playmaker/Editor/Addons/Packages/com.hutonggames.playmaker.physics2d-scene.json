@@ -1,0 +1,99 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.physics2d-scene",
+    "_displayName": "Physics2D Scene",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/PhysicsScene2D"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to control a separate Physics2D Scene.",
+    "_description": "These actions are for advanced scenarios where you need multiple Physics2D Scenes.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/PhysicsScene2D.html",
+    "_icon": "Physics 2D/PhysicsScene2D",
+    "_tags": [
+        "Actions",
+        "Physics",
+        "2D"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/PhysicsScene2D/PhysicsScene2DIsEmpty.cs",
+            "_guid": "fa03395f96f2dd34cbcacd90e6d57a7e",
+            "_checkSum": "f5fc8e7c717d8e4dbe66ce0c3d653edb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/PhysicsScene2D/PhysicsScene2DIsValid.cs",
+            "_guid": "860f057edca93b043831d8dea7008ea8",
+            "_checkSum": "636c6b12f3d9d73c5ac254f2a3d999c4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/PhysicsScene2D/PhysicsScene2DOverlapArea.cs",
+            "_guid": "1a03f8cda91d1124b89efa0bdaf86a95",
+            "_checkSum": "05b30acfa75665bbd7e50ccc7a6b1bb1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/PhysicsScene2D/PhysicsScene2DOverlapArea__ContactFilter.cs",
+            "_guid": "5652dbb8007ff224c9193a6bc159042d",
+            "_checkSum": "610cb95e2aec010c98a1b5a4aa670d06"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/PhysicsScene2D/PhysicsScene2DOverlapCircle.cs",
+            "_guid": "6c39a47e116ae274daf483d5d757d139",
+            "_checkSum": "267ca24da2ce836b6e8c2c218d5ab6ab"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/PhysicsScene2D/PhysicsScene2DOverlapCircle__ContactFilter.cs",
+            "_guid": "1fd5763e02cc5b74a8f296abf95dd994",
+            "_checkSum": "fa26fe484eed7bf223261c954251d8c9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/PhysicsScene2D/PhysicsScene2DOverlapCollider.cs",
+            "_guid": "ce4372515f07bd7489e15cd4579efbda",
+            "_checkSum": "b213188944fa19b2dd70a156840bc66f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/PhysicsScene2D/PhysicsScene2DOverlapCollider__ContactFilter.cs",
+            "_guid": "8e76cc2bfde1dd848b12981bb54a79f5",
+            "_checkSum": "7ea283b2bff8d51a1ec095fb06c2d8f1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/PhysicsScene2D/PhysicsScene2DOverlapPoint.cs",
+            "_guid": "714e7bfb2deb3834f831e96c828eb7e9",
+            "_checkSum": "4581dbcf80346007b655e1b9a8ce61e0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/PhysicsScene2D/PhysicsScene2DOverlapPoint__ContactFilter.cs",
+            "_guid": "b6ddc6e6181ba834ead9c6b3d3ae275a",
+            "_checkSum": "149bd72b950348ededf849064689eb55"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/PhysicsScene2D/PhysicsScene2DOverlapPoint__ContactFilterNonAlloc.cs",
+            "_guid": "4e2a012a8002c054ebcc024cea11ec5e",
+            "_checkSum": "524f0c7ca42bc6918a41e79ef1ac8460"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/PhysicsScene2D/PhysicsScene2DOverlapPoint__NonAlloc.cs",
+            "_guid": "2536274eae927bd4884e4c7546f31891",
+            "_checkSum": "ea06747b4c162b1d461f6abb7d440cb8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics2D/Actions/PhysicsScene2D/PhysicsScene2DSimulate.cs",
+            "_guid": "f5b470829444a9b4da950721fbc0295a",
+            "_checkSum": "862bdfa7418705c5c0e4f535d69db9e9"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361706251247
+}

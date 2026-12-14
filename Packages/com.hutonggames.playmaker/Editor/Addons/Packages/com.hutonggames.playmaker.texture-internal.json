@@ -1,0 +1,62 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.texture-internal",
+    "_displayName": "Texture Internals",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Internal"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Access more advanced Texture parameters at runtime.",
+    "_description": "Most of the time these parameters are set at edit time, but you can use these actions to control the setup at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/2022.3/Documentation/ScriptReference/Texture.html",
+    "_icon": "Rendering/Texture",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Internal/TextureGetAllowThreadedTextureCreation.cs",
+            "_guid": "1b75fec2935a1ba45922d1d997ca9613",
+            "_checkSum": "3656825c9deecde2da3549d15c6f55f4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Internal/TextureGetAnisotropicFiltering.cs",
+            "_guid": "5007be6c8b46f334abe51905018e137a",
+            "_checkSum": "543fdc32f01fc2e06319562ca83f3d9e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Internal/TextureGetUpdateCount.cs",
+            "_guid": "0f6e8a93083f7f0499f12ff5cc7a06d6",
+            "_checkSum": "a2a425dfee6d8d01c04b516fba9ef9c8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Internal/TextureIncrementUpdateCount.cs",
+            "_guid": "079ab55498c3c774aba0e8b07157193e",
+            "_checkSum": "c422c4330b2ae32cc47e89bc23bb39d1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Internal/TextureSetAllowThreadedTextureCreation.cs",
+            "_guid": "a465e6501258ba3448ba6c2b4ee66c40",
+            "_checkSum": "c7ae97f5988155ceeb18448facdd7545"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Internal/TextureSetGlobalAnisotropicFilteringLimits.cs",
+            "_guid": "df398a1d10961c04ab6124f51636e62f",
+            "_checkSum": "171dd444386a62ace4bb82356e4569e3"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361630230561
+}

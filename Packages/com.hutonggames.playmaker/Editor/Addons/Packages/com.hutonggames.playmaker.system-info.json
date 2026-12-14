@@ -1,0 +1,532 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.system-info",
+    "_displayName": "System Info",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Action to get System Info.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/SystemInfo.html",
+    "_icon": "SystemInfo",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetBatteryLevel.cs",
+            "_guid": "139398e0520c3404298212456c847af7",
+            "_checkSum": "7575657c00532b97dad478d0c4be7ece"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetBatteryStatus.cs",
+            "_guid": "14c5475fca774214d9b14d4afeb127a2",
+            "_checkSum": "f6c77384ac5f771ab5c9111a75cc2400"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetCompatibleFormat.cs",
+            "_guid": "ffc8208065e8c2c4e87074a3e6752fa6",
+            "_checkSum": "89499a9d5b2ca9acb24e4aa715503e4e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetComputeSubGroupSize.cs",
+            "_guid": "a524c56b8552cee4ba13ad2bcda4d281",
+            "_checkSum": "892a9a71cc347241b9c3e128774818da"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetConstantBufferOffsetAlignment.cs",
+            "_guid": "2706bf2234d74ac44a4867846a8b99fc",
+            "_checkSum": "e160d141055c82f8b53a98e62a00d43a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetCopyTextureSupport.cs",
+            "_guid": "dca1bed19c15f4a49aad0670746b4295",
+            "_checkSum": "3d01e0bf61f3295e5dad5e0921f43a59"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetDeviceModel.cs",
+            "_guid": "7a1b6bc5ca0e34341a71bdae292c90e8",
+            "_checkSum": "ede2dba1ea5750967d7acb1c9ba344d4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetDeviceName.cs",
+            "_guid": "798ae925a532a2b4aa6af5c75662c297",
+            "_checkSum": "90c226343a2fe5a2b34d24455238735e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetDeviceType.cs",
+            "_guid": "ea0185182f81e2248900d3404d15edd8",
+            "_checkSum": "6dd1b3c75b40d092e606bdb8a8f78fef"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetDeviceUniqueIdentifier.cs",
+            "_guid": "bb49682507d622042bd9d38698d4950e",
+            "_checkSum": "1870c4f36f72ede7006aef92e4ed2938"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetFoveatedRenderingCaps.cs",
+            "_guid": "2dbc5b78c47a2c24a994af5830ee0db1",
+            "_checkSum": "76d87a355f886059aafe381d76014f5e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetGraphicsDeviceID.cs",
+            "_guid": "ae3d925021bfc3f42888f731541e9b24",
+            "_checkSum": "2c8b98e1080badaddb8dce68d40b63d3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetGraphicsDeviceName.cs",
+            "_guid": "d96233fe1b0d32640a79c1bd0195a985",
+            "_checkSum": "d6d0e44d079c546ffecdd37b97ed61fc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetGraphicsDeviceType.cs",
+            "_guid": "2681646871644d24ab1b03882cf36dc7",
+            "_checkSum": "c1f6fc8556c111104b993c7a54aaaf20"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetGraphicsDeviceVendor.cs",
+            "_guid": "a1dfbfbf0e8ae364ba41fa2fe2edb3d2",
+            "_checkSum": "c5ffa74a69378124cd43a15498157a02"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetGraphicsDeviceVendorID.cs",
+            "_guid": "85a0eec42092a254b8ecea24c2687d1a",
+            "_checkSum": "8f8d6d41bd7e744e42bbf4f4bfd1ec59"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetGraphicsDeviceVersion.cs",
+            "_guid": "ebf9d153b44f4da469b90dd117be08c6",
+            "_checkSum": "3f08066da751003d31d92c5aae60d002"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetGraphicsFormat.cs",
+            "_guid": "f340ffb08b00c2a488e9db8b097d9e0e",
+            "_checkSum": "dcb4264cef5d10c06cccc33df2ade298"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetGraphicsMemorySize.cs",
+            "_guid": "346d79ede3b67a64f9e44f182cd52bab",
+            "_checkSum": "4cfe478bc717e57e0ef2ae76a469b9fa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetGraphicsMultiThreaded.cs",
+            "_guid": "3eac937e5c51ce5468500f2f680d04a2",
+            "_checkSum": "ba348a13f1cb5838ffcb99ce4364fe2f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetGraphicsShaderLevel.cs",
+            "_guid": "d12d754701a5e64409c176e2ccd1c953",
+            "_checkSum": "6fbd9c722c306849543caad1b1dcea3f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetGraphicsUVStartsAtTop.cs",
+            "_guid": "4585ac14c66b698459d1fbf03eff52b8",
+            "_checkSum": "0edd36e12f1444a2d47c8d78c9a3589f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetHasDynamicUniformArrayIndexingInFragmentShaders.cs",
+            "_guid": "be91f1f4ff9e4944e8366da6307cab57",
+            "_checkSum": "ebeb28cb234d6572cae8794bf0edcb03"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetHasHiddenSurfaceRemovalOnGPU.cs",
+            "_guid": "c8afd9556a4028b4e9accd7279a781ec",
+            "_checkSum": "56773b35aa7e1b3d71919344a4914f1f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetHasMipMaxLevel.cs",
+            "_guid": "8ac1769b58c6d344fac05b2e5aa84fdb",
+            "_checkSum": "5eb1770509e1896ac314def974a390d5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetHdrDisplaySupportFlags.cs",
+            "_guid": "a54b3e1f5a2fbef438f5e53727572b43",
+            "_checkSum": "b1234e7d76e1889a654d676ef974051d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxComputeBufferInputsCompute.cs",
+            "_guid": "5b0909e1f922a8544b04e833158f7686",
+            "_checkSum": "9b92580e2190e65b98b331b1e05882f5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxComputeBufferInputsDomain.cs",
+            "_guid": "f41b6062cc031e349a4d09cf1d695f5f",
+            "_checkSum": "aa627b099f89dbbfc4fcb5b9c9a1a0e0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxComputeBufferInputsFragment.cs",
+            "_guid": "460f3ec55baaf3140ac0c8500c14a135",
+            "_checkSum": "79a673622fdd0663c5a046edf1b24e6c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxComputeBufferInputsGeometry.cs",
+            "_guid": "d24fcadb259546144aed72e701571155",
+            "_checkSum": "5758664c7ba7dd75b02e3676921ae53f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxComputeBufferInputsHull.cs",
+            "_guid": "e37b3bd6256e5ed4cb026f9a2fb07cd4",
+            "_checkSum": "0acacbf3c9f9e6ef5739048c34b5fe17"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxComputeBufferInputsVertex.cs",
+            "_guid": "3f3b88722dcbd2d4f8f5df782f4a2918",
+            "_checkSum": "0bc84f8ec8cfffd3ad890a69a29b8631"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxComputeWorkGroupSize.cs",
+            "_guid": "7d93615d993fa014f8b67fbf5a50deda",
+            "_checkSum": "f784935ec2c4c1192d2f1c1e2c031b1d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxComputeWorkGroupSizeX.cs",
+            "_guid": "ff1a09f8ba228f1438c7b055bfa451dd",
+            "_checkSum": "f3b3fcc2bcb5ee7ae166e4e6cc555b7e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxComputeWorkGroupSizeY.cs",
+            "_guid": "d41d16d1304f59f428214afd2e691e85",
+            "_checkSum": "376bb8d69492cb5a594c89f83da1a62b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxComputeWorkGroupSizeZ.cs",
+            "_guid": "787c8a1166fe712408b5091563ecad3a",
+            "_checkSum": "d8453f5d9e49ed57a8e773a754d7c52d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxConstantBufferSize.cs",
+            "_guid": "2714bb9d41b773c4cad10094f9ce420b",
+            "_checkSum": "8a65fde363b6dff8e3406f24549dee57"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxCubemapSize.cs",
+            "_guid": "2c4e59f3152f9e746944589903b3e3d5",
+            "_checkSum": "9c33a912f8f91dcc5ace2904dce9e0ff"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxGraphicsBufferSize.cs",
+            "_guid": "89443a0067c240e4eafdaf3acc9561f5",
+            "_checkSum": "30f66e1f79102bcd9ab95b42b1d8f15b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxTexture3DSize.cs",
+            "_guid": "fa7d23c35b045eb4e92067f12bae21dc",
+            "_checkSum": "32599f75d94d43cfcb33496eb87c63ac"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxTextureArraySlices.cs",
+            "_guid": "96388e268f92479438ef036e7e56224d",
+            "_checkSum": "26ab188c88ec5810c531a05f89d3d83b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetMaxTextureSize.cs",
+            "_guid": "702230cc72db7ef4988b76fc3957a842",
+            "_checkSum": "bc411f9c7db36bb3041370ee19ab734a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetNpotSupport.cs",
+            "_guid": "9a8cbf53b2ed24348ac3d7cc17448288",
+            "_checkSum": "1f5a839596b0a5c7617cfafc4d43831d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetOperatingSystem.cs",
+            "_guid": "9f603c96bad7fd043861eac3c49f9db7",
+            "_checkSum": "c91427874d51399400f54fb3f238f23f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetOperatingSystemFamily.cs",
+            "_guid": "02d645ea30a5830469e8ac40a3a3710d",
+            "_checkSum": "685f2b3d1468dd4afd65499ee62af12a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetProcessorCount.cs",
+            "_guid": "a43516090789acc4d9789e149907df84",
+            "_checkSum": "a46abe3515115798b3aa8efbb68cfa1e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetProcessorFrequency.cs",
+            "_guid": "545683cd68edcca45b3cb024291e6c47",
+            "_checkSum": "33e1bb7bbb77c0ba35d104eb7cbc22b8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetProcessorType.cs",
+            "_guid": "8763b5d4744d6eb4383facc119c62849",
+            "_checkSum": "528a1d4c5952328fb03120bc21d9fe86"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetRenderingThreadingMode.cs",
+            "_guid": "6be580773b5bfa6428044a5ac93f5c31",
+            "_checkSum": "9d58003b7dd75a29fed0ce89744ce862"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportedRandomWriteTargetCount.cs",
+            "_guid": "92da4f62f8df81242904967127c98658",
+            "_checkSum": "5646351a35f72e56d26c2629c90b705b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportedRenderTargetCount.cs",
+            "_guid": "1f9cf9481e5ff5e458de6c06d8bb8075",
+            "_checkSum": "5e20c2d10f120a81246d53b25fdc1398"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupports2DArrayTextures.cs",
+            "_guid": "09ac3bed4a3342241ace3539918fd5eb",
+            "_checkSum": "f7a26719e704f743f6d83b8fc9e403c6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupports32bitsIndexBuffer.cs",
+            "_guid": "7cc19016d3f0d924c9ecac04405fb38c",
+            "_checkSum": "ab052a0a658e5fac34acd28f448dc974"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupports3DRenderTextures.cs",
+            "_guid": "2027e02d2fd529b44bc27b010dcf251b",
+            "_checkSum": "d1f0d8110e19095c611f24170e1960a7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupports3DTextures.cs",
+            "_guid": "a33c2f6bce9df984a936a29e714a6de7",
+            "_checkSum": "c3c8cae2420880d43becd44704b3ad36"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsAccelerometer.cs",
+            "_guid": "362795baf38a21242aaac4506274ae45",
+            "_checkSum": "0c93d441aba2d97c763fe0fc27cc3923"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsAsyncCompute.cs",
+            "_guid": "211abeefb3570184abf042cc500a90a2",
+            "_checkSum": "8d4f556aaaba8d084ee04d5c1f10b12b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsAsyncGPUReadback.cs",
+            "_guid": "f8da2ed817da00e49b42adee956a7572",
+            "_checkSum": "f4833dbe3e71f450db27302a8d161170"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsAudio.cs",
+            "_guid": "bea5f4a93b1a6254182ff5ef61a6e64b",
+            "_checkSum": "4fa43340ad20b31602fad661b746f86c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsCompressed3DTextures.cs",
+            "_guid": "1163bcfa307ee5b40be43d1ac7b8b773",
+            "_checkSum": "93ef118da9b020033fba08d9e7a47dc5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsComputeShaders.cs",
+            "_guid": "8c8eef6c1940f9547ad1a255318585eb",
+            "_checkSum": "58f3fef678f238eaa725392eea1182dd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsConservativeRaster.cs",
+            "_guid": "0e3bc89be72d4d2438c36629a864f077",
+            "_checkSum": "b28c73e7417e51b49db18fe0a1687753"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsCubemapArrayTextures.cs",
+            "_guid": "f7b354d9b6ecf8c4b8014ce64a9f6fa7",
+            "_checkSum": "0d5ce50a3c282b6097480166487bcc59"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsGeometryShaders.cs",
+            "_guid": "aba15d14307a2c3439a37beb86eef7b1",
+            "_checkSum": "c93f2fe5131455e801e6f3151d898a0c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsGpuRecorder.cs",
+            "_guid": "7fd39902c3dd2c1419347a8ebedd0865",
+            "_checkSum": "38d660e88b25e880e686d5649b005622"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsGraphicsFence.cs",
+            "_guid": "33bea4f125dbf224ba522662e7eee99d",
+            "_checkSum": "d5e39cdd0a7b915f77f06f522d5aca21"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsGyroscope.cs",
+            "_guid": "7f9885c21fb84c34f9de8faffb3086ae",
+            "_checkSum": "c50f1657a6fe0d33612250f35a0ad8b8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsHardwareQuadTopology.cs",
+            "_guid": "7a3c4705a04efb04fb48f2a5b8365864",
+            "_checkSum": "738b3fbde568e35f8560bbe0afba15d7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsIndirectArgumentsBuffer.cs",
+            "_guid": "23ae12ce533ae1e49ad64acf1cf19505",
+            "_checkSum": "6f8e080dfbc673369f3b9fbf2faeae25"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsInstancing.cs",
+            "_guid": "54f1a33b7961b4e47b9c38675d4ba414",
+            "_checkSum": "5f444f3904158f4f5231cc6569743396"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsLocationService.cs",
+            "_guid": "9dc472b066dddb64a901cc4accab5ed9",
+            "_checkSum": "c33d40f23b7190ab8c57e6eb75bc6630"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsMipStreaming.cs",
+            "_guid": "af10dececd2898240b6caaa5612a1770",
+            "_checkSum": "e65c393b714e37b9df939c3160f0af8e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsMotionVectors.cs",
+            "_guid": "e79742cc36f141843ab1c3255e4e2495",
+            "_checkSum": "5e5eb38b3e9e18697d25e27ff47752bf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsMultisampleAutoResolve.cs",
+            "_guid": "9a243eee1ffbf99499022a533f0c25b6",
+            "_checkSum": "b700204ef9faac273bbaaa197bc3e012"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsMultisampled2DArrayTextures.cs",
+            "_guid": "69398d93d2140eb4e86fd0edbb220251",
+            "_checkSum": "f5f69e11e7293ccbb6c8aca6a68f605a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsMultisampledTextures.cs",
+            "_guid": "52d073df5479d98409bda1ea6fff743b",
+            "_checkSum": "68377caa65708a73464992c579c5ded1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsMultisampleResolveDepth.cs",
+            "_guid": "7ca251dba54fc3646bdb577a45642194",
+            "_checkSum": "8a0147b83165ee52f75d6fb104b19f67"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsMultisampleResolveStencil.cs",
+            "_guid": "5c8480be1748f5b429792d501ca583c9",
+            "_checkSum": "98321b0d57243d27c64fbe3b1821387a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsMultiview.cs",
+            "_guid": "68988e18ecd63dc4d9b3daa08067631e",
+            "_checkSum": "2f60ccb0250cf9a59133954b10c6c38a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsRawShadowDepthSampling.cs",
+            "_guid": "26317365c0b153c4cab320d5ab72b367",
+            "_checkSum": "a9fe3fed858361577d5a8c034a53df27"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsRayTracing.cs",
+            "_guid": "6bb79fbc81aba8048b958a23a13d9117",
+            "_checkSum": "fd70887f0d835d00e1017eaef206ce5c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsRenderTargetArrayIndexFromVertexShader.cs",
+            "_guid": "32fbfc42866769a43922f02af8a66631",
+            "_checkSum": "bb17dbf61f84f2cd81b6e732c83e22fd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsSeparatedRenderTargetsBlend.cs",
+            "_guid": "7d03842f8bb930747b19c1491761157d",
+            "_checkSum": "5b772a1ee84f6fda213213d32c8596cb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsSetConstantBuffer.cs",
+            "_guid": "3952677f9ff8e774d8f3027f2a9b7d58",
+            "_checkSum": "dc23519c2384e9dc26f11b144f56a048"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsShadows.cs",
+            "_guid": "cb82b5fa7f84eab4ca28ce70c90ddb03",
+            "_checkSum": "7a58dc3f85296a8fa02c3821e8fb0183"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsSparseTextures.cs",
+            "_guid": "f3b91abd8c28e2a459c22d718cbb2eb7",
+            "_checkSum": "59ff0215c1eee59b5fafd94d2e553591"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsStoreAndResolveAction.cs",
+            "_guid": "e0475cdcc7efd734b8722a936a83dce2",
+            "_checkSum": "06b743d93697701b81adb918fa9f9daf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsTessellationShaders.cs",
+            "_guid": "0bd937e033710424688e1ea81cbf5393",
+            "_checkSum": "14c58bc6a06da6fd2966dbe9fc3d76b3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsTextureWrapMirrorOnce.cs",
+            "_guid": "c169b77c4bb17cb4898ee6774610ef8b",
+            "_checkSum": "c42131c8060f051ef73ca21b8a1a5278"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSupportsVibration.cs",
+            "_guid": "f75f819a76b2d3b4aabcb6ef2394eeba",
+            "_checkSum": "c2b3429233783bc97cec948ad699f719"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetSystemMemorySize.cs",
+            "_guid": "e201e1151c260714cb6c5b90483bff99",
+            "_checkSum": "b4005e8f208cc8523ed166816fbca76a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetUnsupportedIdentifier.cs",
+            "_guid": "2a7cbb1fd44aae4479161a6968f953c2",
+            "_checkSum": "304333a764bb0f1579587978fb71b267"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetUsesLoadStoreActions.cs",
+            "_guid": "dbf9151bee1699c47a55a504e35524f3",
+            "_checkSum": "fe0bab2e5b10f82f03162be071740fe1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoGetUsesReversedZBuffer.cs",
+            "_guid": "ef34ee6124a49f64ba36ad3a1881a588",
+            "_checkSum": "d97fc165bd64f742a2d0e25146a7b5a4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoIsFormatSupported.cs",
+            "_guid": "d15c72bf40b3558429e935038987bef1",
+            "_checkSum": "f69775ceaa1d92fb8b77db193f456af5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoSupportsBlendingOnRenderTextureFormat.cs",
+            "_guid": "05725e66640cea84a8dda27854fe5623",
+            "_checkSum": "fb554b7f1886d7b231a0a08e9a470961"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoSupportsRandomWriteOnRenderTextureFormat.cs",
+            "_guid": "ccaf5792017818a4c85ec4f5ab7dae93",
+            "_checkSum": "edae62c20b87f08ff029e2dc4773e760"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoSupportsRenderTextureFormat.cs",
+            "_guid": "26f1b3b48e5eb83419ec0191d4b4b09e",
+            "_checkSum": "2f35d060247d732e92fea26f915412c4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoSupportsTextureFormat.cs",
+            "_guid": "398efd8cc7c245543b32ed892b0d371a",
+            "_checkSum": "894cc5e93c330ac79b3df40eb630924c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/SystemInfo/SystemInfoSupportsVertexAttributeFormat.cs",
+            "_guid": "d92aca5800d020e45b1e4c5c293d7257",
+            "_checkSum": "c9e7f135765579deb77169ab4acfb5db"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361352735377
+}

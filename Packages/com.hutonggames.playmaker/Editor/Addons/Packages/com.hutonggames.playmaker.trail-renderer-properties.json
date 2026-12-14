@@ -1,0 +1,162 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.trail-renderer-properties",
+    "_displayName": "Trail Renderer Properties",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Less common TrailRenderer properties.",
+    "_description": "Most of the time these parameters are set at edit time, but you can use these actions to access them at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/2022.3/Documentation/ScriptReference/TrailRenderer.html",
+    "_icon": "Rendering/TrailRenderer",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetAlignment.cs",
+            "_guid": "136e98fdad6147749ab98a67550f80e3",
+            "_checkSum": "a51a0def62e29015cbf85989cb5caed9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetAutodestruct.cs",
+            "_guid": "ebcaca577c939024c84202360f112df3",
+            "_checkSum": "1f0f1278cdaea330bfbb91c731ff7b66"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetColorGradient.cs",
+            "_guid": "9e482b1fa1cd1ea418d2d222ba593133",
+            "_checkSum": "7b54f8b1bb6cb6d62ea3a3619a601407"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetEmitting.cs",
+            "_guid": "b722937764ed6004bb2ed0058b2259f5",
+            "_checkSum": "6a305148bbc6e95c29d10841576c63a2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetEndColor.cs",
+            "_guid": "adc1b2279ecf34441a2afa5be179b6f9",
+            "_checkSum": "4a17bc5ca6b50ed1fd0398769f600131"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetEndWidth.cs",
+            "_guid": "7c951a8850ee40f408112b7de255e0b5",
+            "_checkSum": "43853374c265db390f2c995317c08728"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetGenerateLightingData.cs",
+            "_guid": "7465bf59736e6fd46b4095e68a766e20",
+            "_checkSum": "3ffa8c3859d351b28dbbdadaec4c51c8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetMaskInteraction.cs",
+            "_guid": "9941f7767cd258643b85f4f0bc585085",
+            "_checkSum": "5f324fdc8b61c710f613c63f52b8b1c1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetMinVertexDistance.cs",
+            "_guid": "059af059854e2ee48956ad4ae6e64e56",
+            "_checkSum": "beb9aff03e874a439d73676198bef6bf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetNumCapVertices.cs",
+            "_guid": "9b0b382df049f9644a01d0981410dbf5",
+            "_checkSum": "638cb20581d9880e3f6150abcfaf418b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetNumCornerVertices.cs",
+            "_guid": "e87b3af1ae1bb2d468cac5906041fb53",
+            "_checkSum": "7a5f402a8d09326ea4a9e6dfb7a35cec"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetShadowBias.cs",
+            "_guid": "be0d032ebfe9cf2479a23670bf38a593",
+            "_checkSum": "dd40bee4bee2f7d602b2ebc982bea348"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetStartColor.cs",
+            "_guid": "f8a080d313044c2468474ded0d4b206f",
+            "_checkSum": "5ce3e7e174e4d8305a6ea438e971904a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetStartWidth.cs",
+            "_guid": "122e8548901d8164cac0f477f8935edb",
+            "_checkSum": "532a0d9102f03b7c70909b43d2b154f2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetTextureMode.cs",
+            "_guid": "4c4575c9d05a5494a8c338bd6c8bc28f",
+            "_checkSum": "287f5c311cd5291d2283986464a7aec8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetTextureScale.cs",
+            "_guid": "6edc2b7c4a4a5fe41b489e8f2b8838e4",
+            "_checkSum": "fc0841d0770852a0e5180e370988fdb0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetTime.cs",
+            "_guid": "228da91e63d98ca40aff6dac4ca00ce1",
+            "_checkSum": "6c7fe4ba8653d67d261f596eae820e5b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetWidthCurve.cs",
+            "_guid": "78ea94f4aa25ac34d9fb3e01050d4f49",
+            "_checkSum": "85fdaad6f1973d35eec3bb616f3225c5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererGetWidthMultiplier.cs",
+            "_guid": "3df56b8976996934f9f7e23109392b12",
+            "_checkSum": "9503f4a88fb7361a8a0c58892702b2d9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererSetAlignment.cs",
+            "_guid": "160b2c05209aa8e43acb80a4cf723f19",
+            "_checkSum": "cf37522294f8603f33e7b1552431b41b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererSetGenerateLightingData.cs",
+            "_guid": "221a68dbbad0e1141b1c537a8f42dc55",
+            "_checkSum": "fa723ea6df80c366bacbf62fd09cc4e4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererSetMaskInteraction.cs",
+            "_guid": "3c10a0021eaf5af44b14cebfc75fa392",
+            "_checkSum": "5874a297cd049b3a727264e97a08db94"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererSetNumCapVertices.cs",
+            "_guid": "e1f6021c818ba99409ee086c81b742f0",
+            "_checkSum": "5b315b7b7631bc1a8f0ab266b3b29fe4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererSetNumCornerVertices.cs",
+            "_guid": "39c690d048443a2419d10534ab22b9d8",
+            "_checkSum": "2d2a8764af56819a2d58127b260c9abf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererSetShadowBias.cs",
+            "_guid": "5fbac41e41b2cc24dadaf78ec491efa5",
+            "_checkSum": "9d5b015949427f6f47750540693f2a7a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/TrailRenderer/Properties/TrailRendererSetTextureMode.cs",
+            "_guid": "d09505c5d2646d24794366ce3ef5777c",
+            "_checkSum": "43de5b6230f8c11232419b65124506a7"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361618266779
+}

@@ -1,0 +1,49 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.gravity-sensor",
+    "_displayName": "GravitySensor",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/GravitySensor"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Input System GravitySensor actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.GravitySensor.html",
+    "_icon": "InputSystem/GravitySensor",
+    "_tags": [
+        "Actions",
+        "InputSystem",
+        "Mobile"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/GravitySensor/Actions/GravitySensorGetGravity.cs",
+            "_guid": "13a40c431a31480eaa1a56de5a51a8e7",
+            "_checkSum": "a0c94aa52bf9f0f53b6340ef077d5262"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/GravitySensor/Constants/GravitySensorCurrentValue.cs",
+            "_guid": "1d983be6bc0d4cb799a71d38dc0d5b58",
+            "_checkSum": "67146219c5b78b4c07555bad6fa7f0e5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/GravitySensor/Variables/GravitySensor.cs",
+            "_guid": "fa73bc6712a246728cbd6d26b9bf7f41",
+            "_checkSum": "69ada853b5ea4bf9f4989f29e9e04255"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361565863992
+}

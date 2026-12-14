@@ -1,0 +1,73 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.audio-settings",
+    "_displayName": "Audio Settings",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSettings"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Audio Settings normally set at edit time.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AudioSettings.html",
+    "_icon": "Audio/AudioSettings",
+    "_tags": [
+        "Actions",
+        "Audio"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSettings/AudioSettingsGetDriverCapabilities.cs",
+            "_guid": "23e706ec308c95442b215c055d80a41b",
+            "_checkSum": "0fae38b513858c2906cf53082c62c727"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSettings/AudioSettingsGetDspTime.cs",
+            "_guid": "1da268d466c182646a7ca57e0b02bb4c",
+            "_checkSum": "8651a7c2fb18e216c09b35e28101a854"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSettings/AudioSettingsGetOutputSampleRate.cs",
+            "_guid": "998453f9f0d51aa4caaeb2582ccff91f",
+            "_checkSum": "11bfcfd8779cb6dd8592c6436bbc87cc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSettings/AudioSettingsGetSpatializerPluginName.cs",
+            "_guid": "48f4da5572833a1468ee1e9ff5cc32c2",
+            "_checkSum": "3a6e5c2d3afd0254fc457f2949b8b313"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSettings/AudioSettingsGetSpeakerMode.cs",
+            "_guid": "0eeb4bf03b1c6a4438c205626bb0f3f9",
+            "_checkSum": "cae5c18f0ddcab6e3a62f7974fb3a701"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSettings/AudioSettingsOnAudioConfigurationChanged.cs",
+            "_guid": "c04940f7ada426e4b9dd50e57771ba47",
+            "_checkSum": "e16e3cf94d652ebd7a5220355db7765f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSettings/AudioSettingsSetOutputSampleRate.cs",
+            "_guid": "6f54409f9aa585345858b7afc7fb43c2",
+            "_checkSum": "930d5effcc25a5011f3e6b43e8592c75"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/AudioSettings/AudioSettingsSetSpeakerMode.cs",
+            "_guid": "9110f151287927b4c8c117377de097e0",
+            "_checkSum": "2eaaf8b480bebdd385b3012d4c7ad699"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361740806481
+}

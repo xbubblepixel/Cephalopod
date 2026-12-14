@@ -1,0 +1,878 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.ui-properties",
+    "_displayName": "UI Properties",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions for less common UI properties normally set at edit time.",
+    "_description": "Use these actions to access these properties at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/index.html",
+    "_icon": "Accessibility",
+    "_tags": [
+        "Actions",
+        "UI"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ButtonGetOnClick.cs",
+            "_guid": "f30d655338667f34faff7dbd27c27420",
+            "_checkSum": "bc989ddf3f615a640467a2c98d4a3f7d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetAdditionalShaderChannels.cs",
+            "_guid": "bcd7b8d7ab4782046b6c3329976fd4ad",
+            "_checkSum": "76febf238b6301ca7416d9594aa0b648"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetCachedSortingLayerValue.cs",
+            "_guid": "8e3eaa32556d1064e839f6dba8b9f962",
+            "_checkSum": "97a649afbe9f62580785ece45a6de3b3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetDefaultCanvasMaterial.cs",
+            "_guid": "76b204749c453f24fbc747ef6e228f2f",
+            "_checkSum": "ec0b8bec4a6867c62ae83caa7e4f8195"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetETC1SupportedCanvasMaterial.cs",
+            "_guid": "e7d283a924aea3c40ad6d19456cf42a0",
+            "_checkSum": "9b858b428672d2a63ca7a5f8ddf5c336"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetIsRootCanvas.cs",
+            "_guid": "ff82ac2e1aab35f40b7c1075c62f393d",
+            "_checkSum": "a73cc9890e9680322fe532a12ec38bba"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetNormalizedSortingGridSize.cs",
+            "_guid": "c320771b18d06d841902a81f870322bc",
+            "_checkSum": "104a4327de317c05491cb545a76831b6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetOverridePixelPerfect.cs",
+            "_guid": "b1b2df8f45b01c541a01afe30cd01fa1",
+            "_checkSum": "69ff50ef12961167861243424bd8b7ef"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetOverrideSorting.cs",
+            "_guid": "af9d46a247b41bf4ab738b00110ea317",
+            "_checkSum": "b4bc6799e67d4bd2a55a73e4446cec0d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetPixelPerfect.cs",
+            "_guid": "0c2f6b5dbfaa24c41bf48b6dd6c7d5f9",
+            "_checkSum": "c8fc0ee5885966218472803b018b800d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetPixelRect.cs",
+            "_guid": "3e855723e5b47214fba866152fecbfbf",
+            "_checkSum": "6b95fa2f1562b56e68b599ebd85db365"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetPlaneDistance.cs",
+            "_guid": "93887ba88a72aa24497b66f9ffa20a0e",
+            "_checkSum": "1f47e9743ed2df52b1cff86a9a0c9022"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetReferencePixelsPerUnit.cs",
+            "_guid": "c94c25969c850ea46a10217c77496df4",
+            "_checkSum": "b03f34aeff4d0c6d70ea293fba8b0549"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetRenderingDisplaySize.cs",
+            "_guid": "0448c2070c5c0824b95283fe58fd6cd3",
+            "_checkSum": "67fd5ae92f88dff307cfa86581e53a9d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetRenderMode.cs",
+            "_guid": "98f84b305152e914daa72c1998ccf037",
+            "_checkSum": "64d7252d209c37dce3d469ee14ba4377"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetRenderOrder.cs",
+            "_guid": "cc204d8483ac88745b2143d58fd6f67f",
+            "_checkSum": "e29427494c96b75552eeba75c25fde4c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetRootCanvas.cs",
+            "_guid": "8902dc33ef9f6ac47acec3e52d4955b4",
+            "_checkSum": "83b85342a4ae25af6259c9da73608c3a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetScaleFactor.cs",
+            "_guid": "7ae3efb8eb65861469af1be8d9cb2936",
+            "_checkSum": "a2a3760f6a63c765f9933e3b6b4ad6e2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetSortingLayerID.cs",
+            "_guid": "0831dc3fdc2434d458e31a3665711700",
+            "_checkSum": "b93aa8c6064c3d13229bd1f3b563cf36"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetSortingLayerName.cs",
+            "_guid": "1fcb1529fc1060e47972d76400c13292",
+            "_checkSum": "24fe903a1c923b4d7e3b16622c55d2e2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetSortingOrder.cs",
+            "_guid": "338aa48381df7604ab2f529461926f7a",
+            "_checkSum": "feff96580c406509b7183d49c3ac4b62"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetTargetDisplay.cs",
+            "_guid": "1e4ceaa56be792646a3ba8388afc287e",
+            "_checkSum": "233c420b2ecb6f441b86bfbe03a6ad3c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetUpdateRectTransformForStandalone.cs",
+            "_guid": "176a24e93f98b7148905112666d35b1e",
+            "_checkSum": "16916b868e791595945fc0785bbde133"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetVertexColorAlwaysGammaSpace.cs",
+            "_guid": "85b27802891b6a248a86fe6449693ba5",
+            "_checkSum": "867742ca6da49ace108f056da1472d40"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGetWorldCamera.cs",
+            "_guid": "c56d1545646e4a546ba2fea693d522c6",
+            "_checkSum": "bbc06b7876dc9a2bd13e6d64b048e7c9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGroupGetAlpha.cs",
+            "_guid": "e197e9b738392f04cbcbe26bb7b786f4",
+            "_checkSum": "f71884ab9a0f35ace53065c3d0e9787f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGroupGetBlocksRaycasts.cs",
+            "_guid": "bb378e65658bb4d4db45118e6e0b2ae9",
+            "_checkSum": "fbb8e0d7e2b8e39ffb4a875e6eff200e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGroupGetIgnoreParentGroups.cs",
+            "_guid": "f8bf9d4976963ab479f0c2c8a56e471b",
+            "_checkSum": "45054979762a0ee1bb33d4fb46fb2888"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasGroupGetInteractable.cs",
+            "_guid": "1f7e05a676b6cc045a3a9be2afb5c557",
+            "_checkSum": "303ed1362018cebfa3c5d7e6c8c3ef47"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetAbsoluteDepth.cs",
+            "_guid": "a326171712394d748a5a61d517cd787c",
+            "_checkSum": "4c8c74bade701efc95a5d4cea7a7b558"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetAlpha.cs",
+            "_guid": "bcc75022cee916942a7da89540600c85",
+            "_checkSum": "f013ccbfb8cd6cd5f85fe38918a4b50d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetClippingSoftness.cs",
+            "_guid": "d8f74161998ba49438663bd87618f197",
+            "_checkSum": "52050a4bee65e3ee08a9e87c83a103df"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetColor.cs",
+            "_guid": "dd23dfa6b5e74264faee0d8d99f75455",
+            "_checkSum": "f99db9c0c37949e49d036c0254ff190e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetCull.cs",
+            "_guid": "8cc6b8d596348b146a157000f75fc659",
+            "_checkSum": "521a8101bb6280e316a67a1019a1cb9a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetCullTransparentMesh.cs",
+            "_guid": "959df255d83b10c41a07733236e2c073",
+            "_checkSum": "c14414736d0e8f8be21b7c1c4a3c4ae3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetHasMoved.cs",
+            "_guid": "612d3637e8b9d6a49867aca842e29c50",
+            "_checkSum": "61f53e7833b8c533f05f773b21f45f0d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetHasPopInstruction.cs",
+            "_guid": "8a54d295517f2934eab7798c9b52c441",
+            "_checkSum": "27323a1f511d4c15197ba88ea9915043"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetHasRectClipping.cs",
+            "_guid": "9e2e6ccd397e5054b91b53aaef391150",
+            "_checkSum": "9e6c818eaf406bbc89e7e739febb91f8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetInheritedAlpha.cs",
+            "_guid": "65c00a8d0cb77914eb4306754b901868",
+            "_checkSum": "b439909257f17aa938871477836324a2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetMaterial.cs",
+            "_guid": "3d9a00fb199f51b42a9abad75ee1c507",
+            "_checkSum": "33bcfaefae14e97353035af736106491"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetMaterialCount.cs",
+            "_guid": "ec633cf9241b82644a90f4491b2d8e29",
+            "_checkSum": "5c05ce16f22fa39e90b96e3c98cf8574"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetMesh.cs",
+            "_guid": "ed5cdbf054f70e84292313c7b76dbdf5",
+            "_checkSum": "e745549adbf5c694bd3ea8c72cb43613"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetPopMaterial.cs",
+            "_guid": "e289d92e93ea15e4a8bd21b0c3ecdfff",
+            "_checkSum": "92a69c40ce2a49d5b77074c90e2c096d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetPopMaterialCount.cs",
+            "_guid": "9e0f3b9620837234aaca243ebc885e82",
+            "_checkSum": "5d4789a4479734232fbe7cfdc2f3c38f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/CanvasRendererGetRelativeDepth.cs",
+            "_guid": "229e014c34aa85c448b15ab2a4a69c6e",
+            "_checkSum": "e0b8e2447cd8cb304812409cfe953ad4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/DropdownGetAlphaFadeSpeed.cs",
+            "_guid": "3d15f5de9369ffc43b45d0e685ad66c2",
+            "_checkSum": "8cfc9bd9c75f4b12ea510dbf65319176"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/DropdownGetCaptionImage.cs",
+            "_guid": "9991f6e4e252a624c9516a0b0f4ef521",
+            "_checkSum": "aaa70632526fc13c2086e58389ba9357"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/DropdownGetCaptionText.cs",
+            "_guid": "2db3127ac149b3b4ebc6c63a988dedf6",
+            "_checkSum": "ff245741f599a4bad615b7332ec06b1e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/DropdownGetItemImage.cs",
+            "_guid": "ed5116a1000cdbc4ea1c322ac51e9154",
+            "_checkSum": "1e498ecb9c2b8889ca8cbe97a04c9d52"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/DropdownGetItemText.cs",
+            "_guid": "d5e5fa6b822ee0a4a8e4a433722815a9",
+            "_checkSum": "a1d3cf83cdf5cecca7650793b18470d5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/DropdownGetOnValueChanged.cs",
+            "_guid": "d1e5f3b4593bb1c4f8671c7bd87d1d15",
+            "_checkSum": "dadf39f1ed184ff070f257e9f5d28ea4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/GraphicGetDefaultGraphicMaterial.cs",
+            "_guid": "b04c8522454ec06469bc1ddc893f0d5b",
+            "_checkSum": "8b14d9212da106bb763716348e7a80e5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/GraphicGetDefaultMaterial.cs",
+            "_guid": "c7c41323682792e47853f75b0ca636e2",
+            "_checkSum": "11085c514979eee0ae88c3f4c9eb40bb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/GraphicGetDepth.cs",
+            "_guid": "ef8ede01b7108e248ac9245df4f8c8c0",
+            "_checkSum": "d00ffcd161df17d345c32283baf051cd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/GraphicGetRaycastPadding.cs",
+            "_guid": "dfcb31b1d78c01d419beda9bf308aacc",
+            "_checkSum": "d43ba2d18491a989745d3ff11d94f05b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/GraphicGetRaycastTarget.cs",
+            "_guid": "56038ff459d644949b80cdfd39c6ebc9",
+            "_checkSum": "743889d0fa67b96bcc17fab5f88053b7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageDisableSpriteOptimizations.cs",
+            "_guid": "aa680e3c8d5438543acd592015557b26",
+            "_checkSum": "e1cf8af652a0c38962a5b1573d33e12d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetAlphaHitTestMinimumThreshold.cs",
+            "_guid": "452c3508d35a4384b8202fed0c5d35fd",
+            "_checkSum": "9aeec131ae20d7bc34544524f99b42fc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetDefaultETC1GraphicMaterial.cs",
+            "_guid": "fddf7d6164b73774b86c9c5750f9ee6c",
+            "_checkSum": "737b5a63c4acaa1f77ce9f552a86136a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetFillAmount.cs",
+            "_guid": "9a85d79a33696b4498fd37020e5f9dc5",
+            "_checkSum": "85445a0e58ab14b8759a74cbd9ebbff7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetFillCenter.cs",
+            "_guid": "87ddc9cd5c4602642b25e17ac2bf67fd",
+            "_checkSum": "519fe20c31a8af1044a2bf77a69ec090"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetFillClockwise.cs",
+            "_guid": "c9019199bf01b7841b1757ec81d173d7",
+            "_checkSum": "452ebc0dd1c08606a57e2875a9bedb72"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetFillMethod.cs",
+            "_guid": "4bc4257269c90fd4a9d46fad01486226",
+            "_checkSum": "fd00d98a9c0473b743193050860703fd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetFillOrigin.cs",
+            "_guid": "19d0bdc60025ff141b70b0ccaeb635f8",
+            "_checkSum": "e8b853ced3baf5883c5c273c0bebc6b2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetHasBorder.cs",
+            "_guid": "85e3a66169576cf4eadbd7a5c55160f8",
+            "_checkSum": "9d67b9d8f1de13ec559a2c7579f918c3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetLayoutPriority.cs",
+            "_guid": "481b449b8ba247044a8d3d8f58fca406",
+            "_checkSum": "1ea6c23e1d1b99987f691e4f6d9d827c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetMainTexture.cs",
+            "_guid": "b9257258de6a8374f9d1273c949fe9d8",
+            "_checkSum": "b1418b406114a3db62f171f4e10972b8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetMaterial.cs",
+            "_guid": "6609dfa1992228448bc03c0eb1d84ca7",
+            "_checkSum": "bab18f1ce6b4af038bde70508c9ffed8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetOverrideSprite.cs",
+            "_guid": "3606a57007675fb4aa730ff7c206a98d",
+            "_checkSum": "5e7aae1492c56ca2b50e042ca7eaa770"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetPixelsPerUnit.cs",
+            "_guid": "7e2a5f5a44e491740bd4e48422ee42e9",
+            "_checkSum": "0ed646eb0382b238e7465bc0544b1daa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetPixelsPerUnitMultiplier.cs",
+            "_guid": "98051215a00df3d478fa6db9f27ef01c",
+            "_checkSum": "f3b0152659aa6dfff620a5c950fac549"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetPreserveAspect.cs",
+            "_guid": "1da300c2ff2e68d4ca07425b70306bfc",
+            "_checkSum": "848295a06ebe100c908fd107a44a9fa7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetType.cs",
+            "_guid": "994798f242aa4fb49a2c30bda1fffa42",
+            "_checkSum": "bceb95b3242406db67613ebf392540dd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ImageGetUseSpriteMesh.cs",
+            "_guid": "9684b37a578782f428af08faa280fa05",
+            "_checkSum": "5715675d7a345d6f66ea4e314bdcce42"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetAsteriskChar.cs",
+            "_guid": "ab6c25a424cddc044a8ee1b3a34ab102",
+            "_checkSum": "124e8336b419e1ba16a3854025c46bed"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetCaretBlinkRate.cs",
+            "_guid": "1acddb5a1ef4ca348a9da2bd22c4c88b",
+            "_checkSum": "ca201538af7b3cb240ce1315347086fc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetCaretColor.cs",
+            "_guid": "a5ca1136be7fa824eae993a39d3c02e2",
+            "_checkSum": "a8857fee1345594a599050c9e16f46c7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetCaretPosition.cs",
+            "_guid": "72a33629c1ea9a7429be306d3521ce47",
+            "_checkSum": "f962fed34ffa1b410e98137c5ec0ef5e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetCaretWidth.cs",
+            "_guid": "799a8ae9b5ef2c64a96df9faaeb2eeb9",
+            "_checkSum": "6512580330c96de97517bbf683a4962c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetCharacterLimit.cs",
+            "_guid": "d5226e6292d1f7849a89bf651a673657",
+            "_checkSum": "6256881f3adf05395de52460f8867a24"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetCharacterValidation.cs",
+            "_guid": "26f8569ac90a0f746b8fe3a6242a20b5",
+            "_checkSum": "9c35ee01f2254bac93854cca9af4e4f9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetContentType.cs",
+            "_guid": "d4f969523c8a93644bb23fb7b919368f",
+            "_checkSum": "df24ef3a35534b3b29208c82db9f70c5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetCustomCaretColor.cs",
+            "_guid": "ec50532fa7ef5c441a37acdfc36b1f1c",
+            "_checkSum": "c38e7eb0029127a9b5e3178893d453ea"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetInputType.cs",
+            "_guid": "cc243f35f961f9d4689ad52d5a0adc91",
+            "_checkSum": "d575204dff1ad38210b30bdfb6ed6c5a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetIsFocused.cs",
+            "_guid": "413d8438050c65544bb0a3cd7d35a1b8",
+            "_checkSum": "759f83bf8bc546d2e0ee7fdcfd317226"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetKeyboardType.cs",
+            "_guid": "2318fe03555f2a74ca799e7f3ebbb3e3",
+            "_checkSum": "87d66a313ff61f807868df2e46128ceb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetLayoutPriority.cs",
+            "_guid": "96d814242f7dd0a42bab89f9c3558c1b",
+            "_checkSum": "65cc1ef7c9f48b5751de4bdceb5b2ccc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetLineType.cs",
+            "_guid": "e429758cb8174834db9c44ea7a76565f",
+            "_checkSum": "facdc1f1e7ff9a5fcd010418ccb25c5d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetMultiLine.cs",
+            "_guid": "384721a77727b0243b466c474428cceb",
+            "_checkSum": "815d89666a2cc263b94407fe1a217c50"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetOnEndEdit.cs",
+            "_guid": "99eef7aeec59976498a71bf4801e675c",
+            "_checkSum": "936ea3e3d5e7909f566e8ae101fdaa86"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetOnSubmit.cs",
+            "_guid": "f9f5c37e506d71849a64ab69136cf259",
+            "_checkSum": "28506a6a742d59fa37b954a853cbc4c9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetOnValueChanged.cs",
+            "_guid": "b952a5e119e85684280afe3f5bf2e0fb",
+            "_checkSum": "c8ddfbd5afc93dd32ca7b7a767125d67"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetPlaceholder.cs",
+            "_guid": "2bf766bd5648826439b467a36a4967be",
+            "_checkSum": "c383a784758522e09afe69ee5a668aef"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetReadOnly.cs",
+            "_guid": "bd5c55c2cb9a88f40ab8bd7dcd133bc0",
+            "_checkSum": "5c65d84bd17b81c746448afbd854cfbd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetSelectionAnchorPosition.cs",
+            "_guid": "24959c07d80dba9419506a91a98e46c0",
+            "_checkSum": "d9c5f0cff260c691082b9dca7ffb0afa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetSelectionColor.cs",
+            "_guid": "2d4b25481579e504e99f685f07c5efeb",
+            "_checkSum": "f4d575c7875b12e0bddd2cc12efade22"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetSelectionFocusPosition.cs",
+            "_guid": "5e9e622b8546f624abc1701306f3d0ad",
+            "_checkSum": "b92c3dd2f7962de6f900327289e4acec"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetShouldActivateOnSelect.cs",
+            "_guid": "ad4f22e67acb7d1459f737801d6e7cac",
+            "_checkSum": "9de18d02ec7c9f1059567b794041b8c8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGetShouldHideMobileInput.cs",
+            "_guid": "ececb8a6cf6e6614482b9117b0521ac8",
+            "_checkSum": "3185f63f6c17cebe76cac72faae1d776"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldGraphicUpdateComplete.cs",
+            "_guid": "ad2296e0e17e4404ea0b25a15920e1fb",
+            "_checkSum": "de8ba44715169a767cc6d628376b3c67"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/InputFieldLayoutComplete.cs",
+            "_guid": "5b78142d97da0f848a9c42ab78848daf",
+            "_checkSum": "547f04ef7d9e1ef1743cbcf44b6e9536"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/LayoutElementGetFlexibleHeight.cs",
+            "_guid": "729374d1325a55d44a6a319e823c5c36",
+            "_checkSum": "1d632407c37fb6f0ce2cd8edf0bfeee6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/LayoutElementGetFlexibleWidth.cs",
+            "_guid": "bfe7cbf3186d56443816a7d5b0bd044c",
+            "_checkSum": "cf71011d8d84a1b75d4aeb7b3970ded7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/LayoutElementGetIgnoreLayout.cs",
+            "_guid": "0d384a71af55aec41b4a87154986092c",
+            "_checkSum": "55c5847ee48abbaf17b54e22ca71f456"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/LayoutElementGetLayoutPriority.cs",
+            "_guid": "7c4977324de12b54a96cc890009b67c8",
+            "_checkSum": "520144ccda63d7eebbb5e34035312e1a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/LayoutElementGetMinHeight.cs",
+            "_guid": "d9938c1079982a64d837c72c9ff92997",
+            "_checkSum": "851d84606dfa89723856837e70f14857"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/LayoutElementGetMinWidth.cs",
+            "_guid": "e35df84afb7f1884782f008e28d14d60",
+            "_checkSum": "e594bda9f80e2fc94427369ffe021bc1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/LayoutElementGetPreferredHeight.cs",
+            "_guid": "06f811f8f543b7140844e46e7360eccf",
+            "_checkSum": "d40a834822e66d8361ac02dcd2181cab"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/LayoutElementGetPreferredWidth.cs",
+            "_guid": "035c1357bbebba0448649f792597b4e1",
+            "_checkSum": "94f2e567e7dc3a99167586029524c182"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/MaskGetModifiedMaterial.cs",
+            "_guid": "3ccff981929f3fa469e6d55e7d418cc4",
+            "_checkSum": "ae070b6986e37f0919b94d0835f9d28a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/MaskGetShowMaskGraphic.cs",
+            "_guid": "0820eaec9dc7de74687b0de0d79bb2d6",
+            "_checkSum": "e245e8068fafc9cd0e19cd6eb1a69609"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/OutlineGetEffectColor.cs",
+            "_guid": "2353bbf635bf4ccf85816850bfcb9c9a",
+            "_checkSum": "029eb17311ef3c06b5e0ae9ab8ed3369"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/OutlineGetEffectDistance.cs",
+            "_guid": "6cbc2fc9e7f44c9a899f78fde124d2bd",
+            "_checkSum": "69de74b6260c5734282b89c3506cff67"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/OutlineGetUseGraphicAlpha.cs",
+            "_guid": "9f09c58430f44993bc2ccaa44f742978",
+            "_checkSum": "14610b8c72a5d1344549947534d804be"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/RawImageGetUvRect.cs",
+            "_guid": "9d6ed1cdbb60bc6459678c76e86a32a1",
+            "_checkSum": "60924fb9fc9185a228bc0b08bade15cb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/RawImageSetNativeSize.cs",
+            "_guid": "0bebd3e35886d7b49949c1a7a19ca89e",
+            "_checkSum": "9e7a9605052ae368842f0ea489722e08"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollbarGetDirection.cs",
+            "_guid": "7bdd989541002334481c86cb0b4760aa",
+            "_checkSum": "cd374f74c624a2f2084dfcfc28c39375"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollbarGetHandleRect.cs",
+            "_guid": "5ccb9bb14f6f8c8409a3129afce9c240",
+            "_checkSum": "22f24ad255737a5464bb220236c9576b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollbarGetNumberOfSteps.cs",
+            "_guid": "19cfe2e4457e1474286d3c5ecad1b0e5",
+            "_checkSum": "5017daa7c1d7c92b28042b0dfe5d5f68"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollbarGetOnValueChanged.cs",
+            "_guid": "dbd7137a361a8724393a68ca57edef3d",
+            "_checkSum": "1828cc6a8225424ed4c5925340369f28"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetDecelerationRate.cs",
+            "_guid": "90fea73a039ab8d4ca9ee5ddf3d404b8",
+            "_checkSum": "f53212c1e2606bdb2b9623a7860b8e6c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetElasticity.cs",
+            "_guid": "c3054c55fd1c539408008a691211993c",
+            "_checkSum": "cd9a554d30ab5e998d883b53854007b0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetHorizontal.cs",
+            "_guid": "d91c6380313c126448398007ea7429f9",
+            "_checkSum": "3bd695fc458dc798ac07ee2b5a55673c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetHorizontalScrollbar.cs",
+            "_guid": "4ba617cbcb97cee42a67ca43bafeeb2e",
+            "_checkSum": "a1f9423286a00f3c183089070512f908"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetHorizontalScrollbarSpacing.cs",
+            "_guid": "8976b9328e035384fb8b5beb5ef09b9b",
+            "_checkSum": "ead7b305b208c7c9afb8ba4ee1d38bd9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetHorizontalScrollbarVisibility.cs",
+            "_guid": "a29d5f8944b79ad48b488523abf49476",
+            "_checkSum": "4fd3cdc59e8cbe6b977821f2a482bfdd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetInertia.cs",
+            "_guid": "3a1436f1aa4a42d4d8f15cb9b3233891",
+            "_checkSum": "6821bbfb90b161dd74a81c56c9a34c5e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetLayoutPriority.cs",
+            "_guid": "0edf6fba58e63b54da8a59768f4eb76d",
+            "_checkSum": "965fccde71d3e172eb317a3adf5b6c36"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetMovementType.cs",
+            "_guid": "2b5fa484793bfa645975b938efddcc74",
+            "_checkSum": "b84f4106cf9634bb7abbc56d92d1c887"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetOnValueChanged.cs",
+            "_guid": "9822ce04d3401444d9ffcc827f6a9212",
+            "_checkSum": "fb19a9e55050f2cb88c2459185bd7b90"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetScrollSensitivity.cs",
+            "_guid": "6e460260dbb81204da9305011cebadaa",
+            "_checkSum": "daf06920f202b15f927b02107a3fc3eb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetVelocity.cs",
+            "_guid": "a591d96d64d9da547a835f942363876c",
+            "_checkSum": "80edc636612e28cf50613bc2e267e113"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetVertical.cs",
+            "_guid": "9204b899f83696447874d8bda174499f",
+            "_checkSum": "b038c30d609ebc0fdfeac31b0e1c7a29"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetVerticalScrollbar.cs",
+            "_guid": "7603397a13e6b6c41b2f4a0e7047efab",
+            "_checkSum": "1c64528725bf5f71ca9a5ab6a842f60e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetVerticalScrollbarSpacing.cs",
+            "_guid": "0c09a58b9d7aa8c4886e2b5de93385bf",
+            "_checkSum": "7d2ec2f069031994b8e91b5bc1610852"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ScrollRectGetVerticalScrollbarVisibility.cs",
+            "_guid": "2eed5101088eb1142a0d5060eed9e5b4",
+            "_checkSum": "0090907359a1afdebc7271c51d268d65"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/SelectableGetInteractable.cs",
+            "_guid": "332fd0e1cec3f0c45956c1a2ff84a52f",
+            "_checkSum": "ada16faa8be1b4a64de72b74b69f6111"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/SelectableGetNavigation.cs",
+            "_guid": "917819730bb4934488c6e1f8a24af8f1",
+            "_checkSum": "84431c585ed7b036562208c4d271c1f8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/SelectableGetSpriteState.cs",
+            "_guid": "34a2ed3a048e70f43b1bb0c1f2f06a18",
+            "_checkSum": "555bff81b7ba02a1a7ae68d3b86dcec0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/SelectableGetTargetGraphic.cs",
+            "_guid": "425478321ed5bee4aa3b78922e53ce11",
+            "_checkSum": "5564584b457e3376867b9870e1fc188b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/SelectableGetTransition.cs",
+            "_guid": "93193ecfd2091324d9f8bc3246244b74",
+            "_checkSum": "15efe183bd651a2181ece83174c1d18a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ShadowGetEffectColor.cs",
+            "_guid": "03c19e4b77f89f54db2553fcb8fa8361",
+            "_checkSum": "6cb93a655194f1088cc421b7b4055669"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ShadowGetEffectDistance.cs",
+            "_guid": "6df42a0b450700649a88160dad221b02",
+            "_checkSum": "aff811831d976e62b0df8014e136fe84"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ShadowGetUseGraphicAlpha.cs",
+            "_guid": "0d2fdd6ce57f95f4db0fad41b34d9e16",
+            "_checkSum": "e3cf416f17ebca1ad1ce5cce374ec91f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/SliderGetDirection.cs",
+            "_guid": "007f6dd4cedfc7542ab784e3bdeb67d1",
+            "_checkSum": "ed44edeced8b9f13fae8fc7b20e72fd3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/SliderGetFillRect.cs",
+            "_guid": "a347ac589b41f1e43b41eb96dc6ecbdf",
+            "_checkSum": "ca0a6e7b1649dbb31c5fb03ca6fb768f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/SliderGetHandleRect.cs",
+            "_guid": "1e9317886745ea2469c065ad6488a458",
+            "_checkSum": "d7ffa2d5dd551c7ca6c882dd5558188e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/SliderGetWholeNumbers.cs",
+            "_guid": "edb61051cfc6f3e4ea928dce66e1d3e7",
+            "_checkSum": "50504813d52d6b03a950e0b3de189ff8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetAlignByGeometry.cs",
+            "_guid": "cbc084261969e9f4b8879c5b6508d69c",
+            "_checkSum": "c95303c0234c16de26c31b85311e44be"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetAlignment.cs",
+            "_guid": "a22c5380e0d98da45be2fcabd340db76",
+            "_checkSum": "4bf893d37fcbd57739ca697aa16f6c52"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetFont.cs",
+            "_guid": "4c8df131c920ada40aaa0e01355bba52",
+            "_checkSum": "a4d74724df36d6cbcffa3d8249d191f9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetFontSize.cs",
+            "_guid": "913f75301ceba8c4ea5afa622e94a0fa",
+            "_checkSum": "580181a1c6a3208beb917145717a7a7a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetFontStyle.cs",
+            "_guid": "26cab37bac460524a9c7598417584fdb",
+            "_checkSum": "c2638891d34ce12db28510918bdb96b5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetHorizontalOverflow.cs",
+            "_guid": "675a61554410d184189ea7f005aa7e9c",
+            "_checkSum": "03f31bd130496c97ccd3c76f43cc08c0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetLayoutPriority.cs",
+            "_guid": "bce84da807937454181d4a1ad74930ac",
+            "_checkSum": "0ba85cb3ca954514603b84d1421c44db"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetLineSpacing.cs",
+            "_guid": "6983187718ddc3f4a8d9e0a302c47887",
+            "_checkSum": "80d4bbc6f34fd606515d6346f7cdd80e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetMainTexture.cs",
+            "_guid": "4c845cc2e118d434c832fda2eeeb189a",
+            "_checkSum": "b4fb45ce4dada11a4a18744240178526"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetPixelsPerUnit.cs",
+            "_guid": "1809d0b7841593e42a76eafcd8f67c08",
+            "_checkSum": "e31f22e1ac2afe80b6b0d815d83d9be3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetResizeTextForBestFit.cs",
+            "_guid": "8d6ff2246ce9b7648936bdd9c3661127",
+            "_checkSum": "76b543f81a16d0b41c6356b46ea5358a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetResizeTextMaxSize.cs",
+            "_guid": "c674213afb55aad43bd423b5f80f09d9",
+            "_checkSum": "b89b16221a29906e68b67494040574ce"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetResizeTextMinSize.cs",
+            "_guid": "77897ec6379894043a5041eadcd5679f",
+            "_checkSum": "fcabfb5228437fcdee7048f7384d172e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetSupportRichText.cs",
+            "_guid": "13fe1039e3f7add4abd1152f740455ba",
+            "_checkSum": "d575fa5e5560ee28082c1a81aa665e7a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetTextAnchorPivot.cs",
+            "_guid": "0b1140996b11bc84a997b163b9801a79",
+            "_checkSum": "e16044d0636d25ae7b4c2f88c62b1e98"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextGetVerticalOverflow.cs",
+            "_guid": "8e68565ffff296541bd277b1e3fc6a96",
+            "_checkSum": "2e813289c8ccaadec0cf199614b4e3eb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/TextSetAlignByGeometry.cs",
+            "_guid": "5ed6fd03a4484b242963bf1ed92e1ab0",
+            "_checkSum": "a510b7394afc65dfda92a7db64b740e5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ToggleGetOnValueChanged.cs",
+            "_guid": "8638ff252d2be5746824770c5554a81d",
+            "_checkSum": "b17d63bc534b770f72f4d981c592d24b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ToggleGetToggleTransition.cs",
+            "_guid": "fd0490ce65974604ba9eec25b4ac5a30",
+            "_checkSum": "8948863f196b99420039615b998b0b9e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ToggleGroupEnsureValidState.cs",
+            "_guid": "8683261f6cc8426439019792ee92d5a4",
+            "_checkSum": "10e8ad41911fb0e873edcc38f1f0eae1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/UI/Actions/Properties/ToggleGroupGetAllowSwitchOff.cs",
+            "_guid": "fb3878f953b7da540aab1e9aaa6e117a",
+            "_checkSum": "c63864dfe36a6ce0e5601f0082d1ee84"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361328622915
+}

@@ -1,0 +1,58 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.developer-console",
+    "_displayName": "Developer Console",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Debug/DeveloperConsole"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Control the runtime Developer Console shown in Development Builds.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/2022.3/Documentation/ScriptReference/Debug.html",
+    "_icon": "Debug/DeveloperConsole",
+    "_tags": [
+        "Actions",
+        "Debug"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Debug/DeveloperConsole/DebugClearDeveloperConsole.cs",
+            "_guid": "712b23fa6f2cea04897f60d377a6d174",
+            "_checkSum": "b34c4943c16607ba00590bb4c3b26fb7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Debug/DeveloperConsole/DebugGetDeveloperConsoleEnabled.cs",
+            "_guid": "163f2a2e05bdccd40a6de6ce1bc0e729",
+            "_checkSum": "501f605fd3ea554b2dd790c5a3bdf2d4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Debug/DeveloperConsole/DebugGetDeveloperConsoleVisible.cs",
+            "_guid": "b7358b219110dc54685ad19d04889f1f",
+            "_checkSum": "156e23d76821fc3ff9d33b3661982cce"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Debug/DeveloperConsole/DebugSetDeveloperConsoleEnabled.cs",
+            "_guid": "26f77a0672db977408d96da349e7089d",
+            "_checkSum": "7de8a93eec6fd2ac5e8c76d69b7762fe"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Debug/DeveloperConsole/DebugSetDeveloperConsoleVisible.cs",
+            "_guid": "c6ee489c0ce8d8e4091130b930d4e60a",
+            "_checkSum": "a62ee563a1d8faf051fd789029580e47"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361632014098
+}

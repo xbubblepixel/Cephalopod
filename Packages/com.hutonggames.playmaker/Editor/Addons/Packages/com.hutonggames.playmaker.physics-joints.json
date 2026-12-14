@@ -1,0 +1,823 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.physics-joints",
+    "_displayName": "Physics Joints",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions for Physics Joints.",
+    "_description": "Normally these are set up in the editor, but you can use these actions to change settings at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/Manual/Joints.html",
+    "_icon": "Physics/Joint",
+    "_tags": [
+        "Actions",
+        "Physics"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointGetAnchor.cs",
+            "_guid": "e3a32a9d9caae9d4cb366b96303a989b",
+            "_checkSum": "7b59e148684d5806c3d38f2eacaf8605"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointGetAutoConfigureConnectedAnchor.cs",
+            "_guid": "50c724fdfc33d7f44ab8eae0adad15d6",
+            "_checkSum": "72bd907ae61435a102a50257d23cd883"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointGetAxis.cs",
+            "_guid": "d68c2b210af604e4ea63d93d017473da",
+            "_checkSum": "ba255221ed895f3f6653b20632edc04f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointGetBreakForce.cs",
+            "_guid": "61d0d948ec9ba6c47acf0cf999873d84",
+            "_checkSum": "cc264ddc956dc06e7e2798b693c0e5eb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointGetBreakTorque.cs",
+            "_guid": "3ec7fc0a1e1a364498a3bb6b44dc18c8",
+            "_checkSum": "d71e6575ccb333878e14571a7c681641"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointGetConnectedAnchor.cs",
+            "_guid": "21e1e35206f34b84db3ce5cda9265034",
+            "_checkSum": "8bd81a6bd676351032674bab8b3afb49"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointGetConnectedArticulationBody.cs",
+            "_guid": "d8bd265beff44f74e809cf3bbb3ffde2",
+            "_checkSum": "10320e042a777363fac3eea1a4226c7f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointGetConnectedBody.cs",
+            "_guid": "83cf8990674279c44b8130d7c99d3e0a",
+            "_checkSum": "3cf2a209bd3e1e8fa43727e6ad40f46a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointGetConnectedMassScale.cs",
+            "_guid": "4f631c321d1b83d42afcd4fe00236850",
+            "_checkSum": "7e0c4896ad6653a3c8e419af09a5930e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointGetCurrentForce.cs",
+            "_guid": "23c496a883cdc894796c5cc9cdb7cc21",
+            "_checkSum": "2814e83a7066dfdd21162cfa8e15afdc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointGetCurrentTorque.cs",
+            "_guid": "010c1b0f48eb03f409fccf3202f9e06d",
+            "_checkSum": "0903c5378f83f05e39999941ec4630fe"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointGetEnableCollision.cs",
+            "_guid": "06aebf1d1da79b94f96b811659a3ca5b",
+            "_checkSum": "bd94c4d71167f6ae4120223990cd2c53"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointGetEnablePreprocessing.cs",
+            "_guid": "eb724b8cde8453b4da3b458474f01c18",
+            "_checkSum": "c2dc806809889f64ffcef4bc8a5b130e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointGetMassScale.cs",
+            "_guid": "7677d683a2e1e2c469f13ada2533bb3e",
+            "_checkSum": "ce39a386b16225c9f2acadcb7b9b5c64"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSetAnchor.cs",
+            "_guid": "07f77c00741b8c54ebfb5e7bb8d06483",
+            "_checkSum": "b1aa475b88624b990f7e4d70aece2d2d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSetAutoConfigureConnectedAnchor.cs",
+            "_guid": "1cbe6c25558e8c94a944b2dc0e328b74",
+            "_checkSum": "8983212e0946a763648a7e298aa860af"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSetAxis.cs",
+            "_guid": "808f0f1d09a2b30498aa8a67d67a4f2c",
+            "_checkSum": "db6e6ba6d2f2877ce55f5bbae38f8137"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSetBreakForce.cs",
+            "_guid": "cf3bb9316dca6bc4cb94b9973412857e",
+            "_checkSum": "55bd3ea98ac49fd383fce062d239fcdf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSetBreakTorque.cs",
+            "_guid": "a1c301bea783aa342b7cd06efe5e3832",
+            "_checkSum": "151e40cf4efc7876bebf69950cdce03f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSetConnectedAnchor.cs",
+            "_guid": "589648baddbb6cc498c9182a621ad6eb",
+            "_checkSum": "2a34501f505e7c1b996a12d4d7c9fd0e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSetConnectedArticulationBody.cs",
+            "_guid": "1090cc1e4904d6a409c81bafc665c57a",
+            "_checkSum": "d20082aa2b38542527071cf04649468c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSetConnectedBody.cs",
+            "_guid": "b69e305a04d72b940b4c9b5b6750817a",
+            "_checkSum": "f54859c91f157aeb2b725e4ec62450ba"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSetConnectedMassScale.cs",
+            "_guid": "cd7a9e922e5bb4a4292dd78bd5564914",
+            "_checkSum": "0be241a2bf5a3dc494786c5b88d9f6a5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSetEnableCollision.cs",
+            "_guid": "670f2c1927b7e2d498007db09e100156",
+            "_checkSum": "c9a3ff26bc775df95a0e8cd72178f88a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSetEnablePreprocessing.cs",
+            "_guid": "394b15f1d1e3c644ea06616fbe7420f4",
+            "_checkSum": "e6882eabc0c03ec35c4683ba747bafae"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSetMassScale.cs",
+            "_guid": "5ff340f4eab721943b07f3ae50723466",
+            "_checkSum": "a052c43ca2c2fb0523bb1b757baf45cc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/CharacterJoint/CharacterJointGetEnableProjection.cs",
+            "_guid": "bad542a88f977b14c846f7dcb3892b6e",
+            "_checkSum": "6ebcd2c5e85a16ee38d87697738e151c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/CharacterJoint/CharacterJointGetProjectionAngle.cs",
+            "_guid": "3faf22de828fd814e86317904c89bcec",
+            "_checkSum": "18c6bf1883a1b5da1e35b5229da59510"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/CharacterJoint/CharacterJointGetProjectionDistance.cs",
+            "_guid": "497084ef70b4ecd4da53ad0c65e7a883",
+            "_checkSum": "5e9c64766bfc6c150156993803a0a057"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/CharacterJoint/CharacterJointGetSwingAxis.cs",
+            "_guid": "1d822f80e3c08964ea5b3a63f7b95137",
+            "_checkSum": "c0263cb1d6493cb37a005e20c85ae3c2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/CharacterJoint/CharacterJointSetEnableProjection.cs",
+            "_guid": "8a1f6e778ac282a41aa2a7d9a80a7005",
+            "_checkSum": "0f56bc5163759ae70b7d2891ed5523fb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/CharacterJoint/CharacterJointSetProjectionAngle.cs",
+            "_guid": "8b07d768999c81c4c83002f845518a39",
+            "_checkSum": "cfbcc90ee954059694fbc210c52ad810"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/CharacterJoint/CharacterJointSetProjectionDistance.cs",
+            "_guid": "53a35ff5e6a444c42bbfadc1acaa3ecf",
+            "_checkSum": "da5fecefd42356581d1c60ab30be617b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/CharacterJoint/CharacterJointSetSwingAxis.cs",
+            "_guid": "affd532b6de061c42b82491e31c0bb21",
+            "_checkSum": "4820ab3f9f2830dc2b58af88653b9b5b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetAngularXDrive.cs",
+            "_guid": "b7fd0d6df8b96b640b2c4cb25ff69eb0",
+            "_checkSum": "a9abcd945751482f06a34f67420a2b4a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetAngularXLimitSpring.cs",
+            "_guid": "8f48ee7e6d75acd448d4ed4cdb32f289",
+            "_checkSum": "d2b01193019a1759652036f32859846c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetAngularXMotion.cs",
+            "_guid": "2f00527a25303454baf2e4de5c9b2e86",
+            "_checkSum": "d564f23df4a27ef636e905caa99d71ec"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetAngularYLimit.cs",
+            "_guid": "fb7fdd723db76f84cac7a145ebdf15ff",
+            "_checkSum": "4ae66780aea6a257dc8f0565882337da"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetAngularYMotion.cs",
+            "_guid": "62abf20ecdc93564d935fc532823ab76",
+            "_checkSum": "e286692e59cb512cb4a6553cec15ada4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetAngularYZDrive.cs",
+            "_guid": "8d3dbe1d4cc531444818e69fa15a83ae",
+            "_checkSum": "bd317abe01436158166cf0b4bd408e90"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetAngularYZLimitSpring.cs",
+            "_guid": "0b01a435a125dc44eaec3610603427e1",
+            "_checkSum": "04f5cfe0e7cbead97367dd33bdac6a80"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetAngularZLimit.cs",
+            "_guid": "23b95cf8ea1e435448c8e9ae8b3b0b51",
+            "_checkSum": "af18dbdb83e47ebcf0ca7b7912587c4a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetAngularZMotion.cs",
+            "_guid": "677fc61771c55624fa5557854d43358f",
+            "_checkSum": "7cd86af915cab2f0e8356b8197b95cd4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetConfiguredInWorldSpace.cs",
+            "_guid": "5d550fdcec077c44a87863fd9485369b",
+            "_checkSum": "79c56280903018bbe41ad8012ba2096c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetHighAngularXLimit.cs",
+            "_guid": "05c7fd6bf5edb9d4695511d8ccc5e03e",
+            "_checkSum": "2d4bea7acceca01972490d7e34739d6a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetLinearLimit.cs",
+            "_guid": "f1b3ea3c24c6559478206f6e8c7e0c55",
+            "_checkSum": "6c1555ecb1684f900f46cfafec789394"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetLinearLimitSpring.cs",
+            "_guid": "9538e57bf726d2d4291fbb175a557c80",
+            "_checkSum": "6415f3a3431383b4ae3955b4d82d9c4a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetLowAngularXLimit.cs",
+            "_guid": "222f4b48909bb914ab84cc557377dec4",
+            "_checkSum": "868eb503ce9ae8c896a8f037130cf20b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetProjectionAngle.cs",
+            "_guid": "e0898771d20000c49954f594079076f8",
+            "_checkSum": "a5808b1dc5f5e15499b198b98834b6d4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetProjectionDistance.cs",
+            "_guid": "682ae81149c477c4887111fb4fc7233b",
+            "_checkSum": "30ee84c3cd4fc157b04b01a7aa59e2aa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetProjectionMode.cs",
+            "_guid": "9fd84b1282ee9f94caceab0aedf278c9",
+            "_checkSum": "5c1d607adac4b3c563bb96149d1e533b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetRotationDriveMode.cs",
+            "_guid": "964edfbaf24525e429fe75b5ddf0540c",
+            "_checkSum": "49c3e813a58d6ea6ad46ea4dabdca424"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetSecondaryAxis.cs",
+            "_guid": "199509889c22c3a44b8aeaa8572372bf",
+            "_checkSum": "1493894e74ea4385da17ca41543ea879"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetSlerpDrive.cs",
+            "_guid": "d12d8454e5cf8e74cb727bbb971f3d79",
+            "_checkSum": "d1a3873aa5d0c75c0ff91d46d18c1656"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetSwapBodies.cs",
+            "_guid": "80260a4555eeb224b836b0cb5a7f8abb",
+            "_checkSum": "88256951202ad067b8261ac42ea2ea28"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetTargetAngularVelocity.cs",
+            "_guid": "1a3c413b11e5b48428d100dc687058b5",
+            "_checkSum": "266ee17247b9e436b05f7945b4c0fe5b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetTargetPosition.cs",
+            "_guid": "e60360933a66c3148ba4d44170ea4cd1",
+            "_checkSum": "6578f54f156fdfc92d226ade2290a63a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetTargetRotation.cs",
+            "_guid": "78fdfef0d2dc33c4b8c815a1ba6ca01f",
+            "_checkSum": "4c0e85db8e3116916c04359ecbcb8914"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetTargetVelocity.cs",
+            "_guid": "7044ab596a963fe44a36915804da6432",
+            "_checkSum": "c1208e56dedaf16024002320b9d50b11"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetXDrive.cs",
+            "_guid": "e6522d7494a99334190df95c0ba7de47",
+            "_checkSum": "1e9059b820362fa7a475c471d9096fa4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetXMotion.cs",
+            "_guid": "4bd706b271ec47b45b48f5ad6d22dab1",
+            "_checkSum": "2b3b64f88b94661bea47e74b3785cc55"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetYDrive.cs",
+            "_guid": "cfa25e7307d4cc14bbaee8df4aa18eb7",
+            "_checkSum": "66982378414b74740962dab68abf7e53"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetYMotion.cs",
+            "_guid": "b9d7738d443ec8c4489c8cbf204002a5",
+            "_checkSum": "bbfa438d725380af9d0cbf881cacec16"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetZDrive.cs",
+            "_guid": "f6414e49143eec74ba5183d540babd20",
+            "_checkSum": "ecb27eb94fcb468fa4ccaded4331b777"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointGetZMotion.cs",
+            "_guid": "b421b101308367f4c8991389ae1b80b5",
+            "_checkSum": "729d4ea9f7514eb9a95194a4485bcfb8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetAngularXDrive.cs",
+            "_guid": "d01ec7e00054f064a9f9d1eedbd70d81",
+            "_checkSum": "e54b376dc53136fae4edd449531ab1c4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetAngularXLimitSpring.cs",
+            "_guid": "b3f13427c9dfa314d9e1e1e2c090d1ab",
+            "_checkSum": "eed2cbee0fbd863d7d38de1a7d1f2569"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetAngularXMotion.cs",
+            "_guid": "44e6d28319af7b5469c7863cc908c617",
+            "_checkSum": "ca4e9862541416c372bbd1a830e4571a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetAngularYLimit.cs",
+            "_guid": "5499886e817657b4d865935d708f0e5c",
+            "_checkSum": "6f75982b5a5b92cb1fff7c6f38c9453b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetAngularYMotion.cs",
+            "_guid": "b9c1e87537e08ef4084c32b9aa3ca1f1",
+            "_checkSum": "9d985dd23140442fcd5e5e8000b7cb54"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetAngularYZDrive.cs",
+            "_guid": "1d94e264829866a428080804fc8e90a8",
+            "_checkSum": "70f44a448047a470bf4372a66fedb0bf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetAngularYZLimitSpring.cs",
+            "_guid": "d59a93435db172544ad4e8c1c7aae7a4",
+            "_checkSum": "6daaa6e9733399cadbfbd951494c0fc8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetAngularZLimit.cs",
+            "_guid": "6f313c01e08f32a4c90c1b9efc461367",
+            "_checkSum": "4ae2394f119dd2893cc4436688f017fc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetAngularZMotion.cs",
+            "_guid": "ca46b6bb0cc4e084a97e84f9914a7e59",
+            "_checkSum": "c95b6e02dbc5ed1492975f23256be143"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetConfiguredInWorldSpace.cs",
+            "_guid": "0314ae09c9d10da4b8f5bdd23fd8237a",
+            "_checkSum": "e21cb9693d245222baaff741aeb96185"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetHighAngularXLimit.cs",
+            "_guid": "e7084d20d58be604bb54e0c13f5fcda9",
+            "_checkSum": "ad7e8fe93c0df0345b3071c5a13579c0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetLinearLimit.cs",
+            "_guid": "045b1b26bd17b9f48ae5d822232df36c",
+            "_checkSum": "f5117c2256b22a9bef94b7212ea53f64"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetLinearLimitSpring.cs",
+            "_guid": "3e13849bc11fb0e41a870f4fe8a6ed11",
+            "_checkSum": "d925f59abb38eb716349b69000ecd5e0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetLowAngularXLimit.cs",
+            "_guid": "b2c0f716752f2fc4c829c39a8f8822d0",
+            "_checkSum": "94d47529a210b055fb57c74c49af178a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetProjectionAngle.cs",
+            "_guid": "64db9525e1ae865488732444b0c320b7",
+            "_checkSum": "e62a02c1f21f8179311651f1fdc1339b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetProjectionDistance.cs",
+            "_guid": "364336b9d8b79d340b3c04eb724d3285",
+            "_checkSum": "0a5b20b1f8df33d5e668dfdf3d779be5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetProjectionMode.cs",
+            "_guid": "3170de2a36fcf7042a3bcf7bce124554",
+            "_checkSum": "6122262013ea2559011b4c0349d65a7a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetRotationDriveMode.cs",
+            "_guid": "9fbea36a810fe1d40aa515900daf6ea8",
+            "_checkSum": "eb8ab02df2743298ea42a56cd5f023e3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetSecondaryAxis.cs",
+            "_guid": "ada42c1fff4b14448af08decb85aa108",
+            "_checkSum": "c9a2bbae471bffff3609dffbbaa4b411"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetSlerpDrive.cs",
+            "_guid": "244a4b4f15725574daffbffa2ba187ec",
+            "_checkSum": "0e2b60be85db36eb4b8db7081d8ea6f8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetSwapBodies.cs",
+            "_guid": "468f9832094c5aa4fb2513c839e346b8",
+            "_checkSum": "7eeef653491f7bd6f9f75977863bf389"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetTargetAngularVelocity.cs",
+            "_guid": "5e7b76d87dbb12d4f91595febbd18c37",
+            "_checkSum": "d8b98cd57604ef37713086ab2aa3becb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetTargetPosition.cs",
+            "_guid": "232a8528bc6681345b3328ef1ac3be33",
+            "_checkSum": "6e7fd7623855d91a360dd7b38a0f9ae4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetTargetRotation.cs",
+            "_guid": "8a463ac55f804024c88cd85c2243ab0a",
+            "_checkSum": "8467d47a79baca0025114cbe77c9f857"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetTargetVelocity.cs",
+            "_guid": "d9083b4b95a15b149b075f3910d66787",
+            "_checkSum": "5bb044da71647b90b3e76629206abd20"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetXDrive.cs",
+            "_guid": "1b00204aaa3641349a433ac84e3b5c55",
+            "_checkSum": "50dce46ca641898dca833af608b18613"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetXMotion.cs",
+            "_guid": "e35c6c7423bac8946805b349fcb42a6a",
+            "_checkSum": "3ad9b8a1c7903efb340294a2d26ee933"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetYDrive.cs",
+            "_guid": "7f767ed61299e3b43adea026266b5eaa",
+            "_checkSum": "604f3ae10480ffd6f87138417bf68d06"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetYMotion.cs",
+            "_guid": "30fd488ff36796e4b93e4b124a208b67",
+            "_checkSum": "2d7fef7914d885310fba0aedfa849912"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetZDrive.cs",
+            "_guid": "8fa3a6323a1f6a84d9dcda3e49476cbf",
+            "_checkSum": "41f7a3b210658f68a04510768f312c70"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/ConfigurableJoint/ConfigurableJointSetZMotion.cs",
+            "_guid": "8faae94c67096004ba929b52a7d2a343",
+            "_checkSum": "1f0406483fa76e071bf2bfe3fc2def5b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/HingeJoint/HingeJointGetAngle.cs",
+            "_guid": "c2dc15ac14d22264890a27948fd9cde6",
+            "_checkSum": "83274c484be18b54383d52e0eb7b71ae"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/HingeJoint/HingeJointGetExtendedLimits.cs",
+            "_guid": "e6d5adf39cd8c0647b0faea527a29c16",
+            "_checkSum": "13b246abe260d340f20e6d90f4245175"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/HingeJoint/HingeJointGetUseAcceleration.cs",
+            "_guid": "4bcef6a0d80bbd240b9d337c01428184",
+            "_checkSum": "f27aca00b97bc28cbf1c69a9d1022c92"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/HingeJoint/HingeJointGetUseLimits.cs",
+            "_guid": "2d2cd5eee28b3f141b5cb952face2d07",
+            "_checkSum": "f9e377d24248b1573e1f1994df10cc46"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/HingeJoint/HingeJointGetUseMotor.cs",
+            "_guid": "0518213ee77429445b3cb08e449b2fa2",
+            "_checkSum": "a10e921f00b50da379f7e19b7607e756"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/HingeJoint/HingeJointGetUseSpring.cs",
+            "_guid": "409b9ed37107d1e49b4cd6bbef9a1a84",
+            "_checkSum": "b8cab7f47bbff18b3181a45bc7da1fe5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/HingeJoint/HingeJointGetVelocity.cs",
+            "_guid": "b52da5f993334f24c92e98d83f8fff8c",
+            "_checkSum": "099babc672a21329efc293d60b8240ac"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/HingeJoint/HingeJointSetExtendedLimits.cs",
+            "_guid": "28f68f23c45e70c489f856d85462ef20",
+            "_checkSum": "a2ad539a967c316b8b6c5425bcabb009"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/HingeJoint/HingeJointSetUseAcceleration.cs",
+            "_guid": "8f40d18a21c7591459191ea010993c0a",
+            "_checkSum": "bc71845c657d79ff534b9a8e0d26ce7a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/HingeJoint/HingeJointSetUseLimits.cs",
+            "_guid": "8d83b35aa1dc80d4fb54ed64a7577d24",
+            "_checkSum": "8019f1414c686f2255555f3390b35c2a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/HingeJoint/HingeJointSetUseMotor.cs",
+            "_guid": "10620291eb3673947acf3051fd8117f1",
+            "_checkSum": "349ffb0dcfaa97016ac3bcafc6f4271b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/HingeJoint/HingeJointSetUseSpring.cs",
+            "_guid": "cb30ea4065b806e499f7c2ef1b6886c8",
+            "_checkSum": "87de8272358b6508a90304e8432f2d60"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointDrive/JointDriveGetMaximumForce.cs",
+            "_guid": "a6dacbd53fbc92e4696aefee2f0fe0bd",
+            "_checkSum": "1061f0f89c7df421fd5c7e098330d777"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointDrive/JointDriveGetPositionDamper.cs",
+            "_guid": "ba355b99ecb5b4544a6a709688f92bbd",
+            "_checkSum": "60238966ac94628c329b99424ce12bbb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointDrive/JointDriveGetPositionSpring.cs",
+            "_guid": "713a04f896c086941a5e7102db46f574",
+            "_checkSum": "90da8845392fc18074b571ad6c35be32"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointDrive/JointDriveGetUseAcceleration.cs",
+            "_guid": "36ce17470a7651e438cf848d70f39555",
+            "_checkSum": "d86531679e9142e7bc8ae950ff54ffd8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointDrive/JointDriveSetMaximumForce.cs",
+            "_guid": "ff622dd5db1582a49871d724374cfa2a",
+            "_checkSum": "52f94be1359196a99d17b4ef68b3270c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointDrive/JointDriveSetPositionDamper.cs",
+            "_guid": "a70a20bb2649f1b4887e22377d2b7b50",
+            "_checkSum": "b5f39b28e24516d9d7108c4e69292496"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointDrive/JointDriveSetPositionSpring.cs",
+            "_guid": "78ec8cf4cdc3d5e46ac1eedad2010733",
+            "_checkSum": "5b705e25df72fb3b4288b1b2b6307690"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointDrive/JointDriveSetUseAcceleration.cs",
+            "_guid": "c0fb89a7e265c4749811cdfcd63de645",
+            "_checkSum": "f39f06570f26f3dddd024b54b7a19cf7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointLimits/JointLimitsGetBounceMinVelocity.cs",
+            "_guid": "91049dba8308e464891f785a49292e39",
+            "_checkSum": "2ba73b3ed3d0280f0f73bbaa961bac1c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointLimits/JointLimitsGetBounciness.cs",
+            "_guid": "0448873c4ee78154b89cb6a3073166da",
+            "_checkSum": "0df3cf91ab4f2962a59bef6ea52f1cfc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointLimits/JointLimitsGetContactDistance.cs",
+            "_guid": "5978d083ed5b51c40b9f46111ffc2e72",
+            "_checkSum": "62a9dca0c63f83a85392500cafcb6629"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointLimits/JointLimitsGetMax.cs",
+            "_guid": "0de6bd13fa91b7d43add8940dca8d07e",
+            "_checkSum": "5d273047b2e6512493fcc8851ce619aa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointLimits/JointLimitsGetMin.cs",
+            "_guid": "90438f37d6c4eae4b958a69ee36cc3fe",
+            "_checkSum": "a15e7a2cc7728aaa16f651e8696d1756"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointLimits/JointLimitsSetBounceMinVelocity.cs",
+            "_guid": "b9622e1926452304f9f00a80fd381129",
+            "_checkSum": "df233a41d2470afd5bc19e17fb65329a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointLimits/JointLimitsSetBounciness.cs",
+            "_guid": "6a850dbdd69a7ac48a2822f743caa323",
+            "_checkSum": "4428272d165469eb489f8d054e588de5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointLimits/JointLimitsSetContactDistance.cs",
+            "_guid": "a4e4ff91f296d484ea52493cd2481c11",
+            "_checkSum": "252b49f4fa698e634993f30ae6636028"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointLimits/JointLimitsSetMax.cs",
+            "_guid": "763faf5a48fc4a347b3e84aadd495dca",
+            "_checkSum": "dd4debac5788979b766debda4c8274e8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointLimits/JointLimitsSetMin.cs",
+            "_guid": "5a160256b9116a5458bdc2fcb68c451d",
+            "_checkSum": "5d6fe474679393a5623ddbc00faadf31"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointMotor/JointMotorGetForce.cs",
+            "_guid": "e99049f1a6814d448bd14370a07c07b9",
+            "_checkSum": "64df21e8e5b1aeb41c0d0a5ff56cdad3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointMotor/JointMotorGetFreeSpin.cs",
+            "_guid": "85586f52182943a4a9ba2bb05637702f",
+            "_checkSum": "1145d7bbfd973cfe3b932f83901249ce"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointMotor/JointMotorGetTargetVelocity.cs",
+            "_guid": "e3a52e0c34763374f8e0f744569484d1",
+            "_checkSum": "202a83b8d95d4540fb7feb2cf0730bdc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointMotor/JointMotorSetForce.cs",
+            "_guid": "c08eaa3f18d134749baad3b08e57f73b",
+            "_checkSum": "254e9a8a2193a42bb8c4566e5580e13b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointMotor/JointMotorSetFreeSpin.cs",
+            "_guid": "d4e89a9b695158144a14f86804d9176d",
+            "_checkSum": "63ee616ce0173f85a867c74d4586056d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointMotor/JointMotorSetTargetVelocity.cs",
+            "_guid": "2916fb31a10707941ae3ce2e233b2fab",
+            "_checkSum": "9b1256a7d8f32a94fe6a26c454b1a359"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSpring/JointSpringGetDamper.cs",
+            "_guid": "223418379a62a2d45920cd033fd3577c",
+            "_checkSum": "11d988bb82cc4fab71c58a117d6da27f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSpring/JointSpringGetSpring.cs",
+            "_guid": "557d9c8690864574885792f2dfc7ea78",
+            "_checkSum": "5b8b81feb1d86079a92c1aa075739d39"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSpring/JointSpringGetTargetPosition.cs",
+            "_guid": "7baa39bf3eac1774cb7d8d5501fb0748",
+            "_checkSum": "63375e73550756f69796e95f66fcedef"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSpring/JointSpringSetDamper.cs",
+            "_guid": "b30dbe732dc03124ebddc78451c0b479",
+            "_checkSum": "ed342f60113a546ae04a15c1e44db49c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSpring/JointSpringSetSpring.cs",
+            "_guid": "474178d8e1a72ce488dc96f3ee5dfa08",
+            "_checkSum": "25eb628925bb27b41cb24e822ddb76a2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/JointSpring/JointSpringSetTargetPosition.cs",
+            "_guid": "c26609a125e67c942b8ed917d58ba6de",
+            "_checkSum": "c8ad7382ba740bb265e69ef7169f585a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SoftJointLimit/SoftJointLimitGetBounciness.cs",
+            "_guid": "40d231f27da5a7943b6038e88c708cfc",
+            "_checkSum": "c3945f107ca1084a146d18f7ec69269e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SoftJointLimit/SoftJointLimitGetContactDistance.cs",
+            "_guid": "143a00d8b5b1c8a4eb4f22da49a8c119",
+            "_checkSum": "4bed2b43148fb1af2792d71b6923b723"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SoftJointLimit/SoftJointLimitGetLimit.cs",
+            "_guid": "0edffb85a88043745bd0b392ac9c7bb7",
+            "_checkSum": "153008e05a22e3a99b3254c9e4d20ee4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SoftJointLimit/SoftJointLimitSetBounciness.cs",
+            "_guid": "1bc1bf7b81d64b549a0f2ec0ffe40415",
+            "_checkSum": "4bac1599ac6455e84bf4aaa64a254ed9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SoftJointLimit/SoftJointLimitSetContactDistance.cs",
+            "_guid": "8bfdca54221a6a34c8d4f54696f557ca",
+            "_checkSum": "d1dece4dc1862901f948b5d467fbcb78"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SoftJointLimit/SoftJointLimitSetLimit.cs",
+            "_guid": "9bbe377c518c86542bb421db3a17f40a",
+            "_checkSum": "b1b4a5dc37afa50586876254b25090ec"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SoftJointLimitSpring/SoftJointLimitSpringGetDamper.cs",
+            "_guid": "e7514dff955c91549a17e8cc61fac3d7",
+            "_checkSum": "5a4463c906a7c0f4881c3aa1a6f28681"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SoftJointLimitSpring/SoftJointLimitSpringGetSpring.cs",
+            "_guid": "32fd32434e2ab9447984f029383840a5",
+            "_checkSum": "6b2f24ee114a163a5468ffec671b797a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SoftJointLimitSpring/SoftJointLimitSpringSetDamper.cs",
+            "_guid": "60ba72a357c6fe2439c75eb5540f4093",
+            "_checkSum": "b4660c2b062f9f171aa2886905a12d48"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SoftJointLimitSpring/SoftJointLimitSpringSetSpring.cs",
+            "_guid": "76cb3ecf909699b4881797b7df44411e",
+            "_checkSum": "aed003db0626e746268d7705c7bdeb00"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SpringJoint/SpringJointGetDamper.cs",
+            "_guid": "7ab5dac106488724c9c9b9e1492de35a",
+            "_checkSum": "410784059284f12ad387cd95121bf608"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SpringJoint/SpringJointGetMaxDistance.cs",
+            "_guid": "f4fd669bd729d0f4d8b5b9dd635d663c",
+            "_checkSum": "6bd208964121d82c9809b21f5d40ca4e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SpringJoint/SpringJointGetMinDistance.cs",
+            "_guid": "569379b1f1e6b9345b5d1a74217fe5e1",
+            "_checkSum": "be7713f4d2edb9981f48754920569492"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SpringJoint/SpringJointGetSpring.cs",
+            "_guid": "ca012780c84e4154caa2dd92d084e681",
+            "_checkSum": "4c47b398cf490ed0cd7146cec91d1a08"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SpringJoint/SpringJointGetTolerance.cs",
+            "_guid": "3cf65421fdfc9714d9c64360305740f1",
+            "_checkSum": "13a74bb77f18267705d49a1b92b07e9f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SpringJoint/SpringJointSetDamper.cs",
+            "_guid": "4666769dec915e84ca0c6845d293de19",
+            "_checkSum": "0885537f0ac96111460bbadceabf838f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SpringJoint/SpringJointSetMaxDistance.cs",
+            "_guid": "fe92178ff9c1c554bbd748230fb57020",
+            "_checkSum": "36aa94067c1b62840235bca360fecbc9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SpringJoint/SpringJointSetMinDistance.cs",
+            "_guid": "f164bb96a5420e44a825404eb8a64a6a",
+            "_checkSum": "4243d55da868776db9034b85c3691264"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SpringJoint/SpringJointSetSpring.cs",
+            "_guid": "5274dd43089fbfe428c703070ebcd7cb",
+            "_checkSum": "efb14616d94b103e636481b24fae6690"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Joint/SpringJoint/SpringJointSetTolerance.cs",
+            "_guid": "d0156a6360fa97d4b876b11cad5a5012",
+            "_checkSum": "a1948240ea03d6cdb5df1451184f4037"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361367002243
+}

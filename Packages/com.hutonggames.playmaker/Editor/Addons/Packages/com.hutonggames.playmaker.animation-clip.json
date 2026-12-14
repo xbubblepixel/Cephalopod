@@ -1,0 +1,143 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.animation-clip",
+    "_displayName": "Animation Clip",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to change animation clip settings at runtime.",
+    "_description": "In most cases animation clips are setup at edit time. These actions allow you to get or set animation clip properties at runtime. For example, you can change the frame rate of an animation, or the wrap mode.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AnimationClip.html",
+    "_icon": "Animation/AnimationClip",
+    "_tags": [
+        "Actions",
+        "Animation"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipAddEvent.cs",
+            "_guid": "fb91ae25495431142b65e5cf36f50137",
+            "_checkSum": "8359b1db8f390074bb928691638292f1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipClearCurves.cs",
+            "_guid": "ce3f10c8e3d191545bb5bb1f87bb69eb",
+            "_checkSum": "5668fc56b8539660205ac82c47f1dbbf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipEnsureQuaternionContinuity.cs",
+            "_guid": "6f89f7144d3f65e43be617eadac00000",
+            "_checkSum": "03b44aaa6c57d121453d0ea1324c64bb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipGetEmpty.cs",
+            "_guid": "d1ef391bac45a5146a49097f859305ae",
+            "_checkSum": "b908f51cc279a108b2c9619db8174f8f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipGetEvents.cs",
+            "_guid": "cf75ee5f405cadb479e54b1f95b45ce9",
+            "_checkSum": "a1c12cbc96af33992a5e3070c909777d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipGetFrameRate.cs",
+            "_guid": "557475a3d626f844d855bf8b71dd53ba",
+            "_checkSum": "25f233fd0f738aa75a5f4fdce8a292c9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipGetHasGenericRootTransform.cs",
+            "_guid": "c67ecc368f6da7544bb98d4f52ef216e",
+            "_checkSum": "e190554f5f05c91ce0f9cf2d56ad6274"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipGetHasMotionCurves.cs",
+            "_guid": "0d2f7b2b24983014aa746dbc26ecc554",
+            "_checkSum": "66034a82d858d54c288db2f9ea9eebd0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipGetHasMotionFloatCurves.cs",
+            "_guid": "924a935fd32b4c24faa7658e07c2962d",
+            "_checkSum": "d2d1d3ba3d449ad31f484c777cfa2172"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipGetHasRootCurves.cs",
+            "_guid": "04545505f2c873a41b287e9342b96a50",
+            "_checkSum": "eea0360acad3ef5c3daeab8d404b7a64"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipGetHumanMotion.cs",
+            "_guid": "da73462ddf8df1a4fbfe59b070124c5c",
+            "_checkSum": "2b8abe6b9fbf1c9ba0aeaac790cc304a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipGetLegacy.cs",
+            "_guid": "ed4bca5be712fdc4ba2f5d41655037b4",
+            "_checkSum": "05a2fded3c2ed8f3d8bd821b922a3c80"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipGetLength.cs",
+            "_guid": "597a5b3502c21194eb64c9bfbf7c9fb8",
+            "_checkSum": "c71e58ea3ab70c1338da6348f0a98ad6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipGetLocalBounds.cs",
+            "_guid": "66c10ba5b52f2034fb19a202e36fcec2",
+            "_checkSum": "db0e3c8eb33ccc51c1978cfa1d73ded8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipGetWrapMode.cs",
+            "_guid": "ddf45a5bcf9861e45ae1b7907323bac4",
+            "_checkSum": "9daf96365716a424184a265dd5aaf227"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipSampleAnimation.cs",
+            "_guid": "3a615728a1a4632449d869fbf05c2c48",
+            "_checkSum": "9637ce954bf5a3a9de1aeba737b827e9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipSetEvents.cs",
+            "_guid": "d3c7949f95364c1408caddf56819ec69",
+            "_checkSum": "695cac4a86dd4b9f8985badaa4a10687"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipSetFrameRate.cs",
+            "_guid": "17a46b6362173764d8376618b4aaa0ce",
+            "_checkSum": "8650dceb2436bd8f45349dbad8a4ba2f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipSetLegacy.cs",
+            "_guid": "4107353cc53557a49b285104e6d6b5fa",
+            "_checkSum": "55dccfb0d8e20742275c4aede29c65fd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipSetLocalBounds.cs",
+            "_guid": "f16d1a6aa9fce7c4b9eef7f4f1424977",
+            "_checkSum": "d679fb1687266518e5324800b6c0a8a9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/AnimationClipSetWrapMode.cs",
+            "_guid": "c49df76446dd65e48baf9bcbd8380184",
+            "_checkSum": "92645af0be5829975d2611e6bb1951ee"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationClip/CapturePoseAsAnimationClip.cs",
+            "_guid": "f461e06ed3da474d9e5a9d86f9e10ea9",
+            "_checkSum": "6c9559e23b73fce34d40fe0cb57837d4"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361631035760
+}

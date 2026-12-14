@@ -1,0 +1,195 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.web-cam",
+    "_displayName": "WebCam",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam",
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Variables/WebCamDevice.cs",
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Variables/WebCamKind.cs",
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Variables/WebCamTexture.cs"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "WebCam actions.",
+    "_description": "WebCam actions require camera permission on supported platforms. Add the permission text in Edit > Project Settings > Player > Other Settings > Configuration > Camera Usage Description.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/WebCamTexture.html",
+    "_icon": "WebCam",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamDevice/WebCamDeviceGetAvailableResolutions.cs",
+            "_guid": "838622885409aef4ea0046b4b15a0840",
+            "_checkSum": "cc0996e011f6ce765cf270d672af933d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamDevice/WebCamDeviceGetDepthCameraName.cs",
+            "_guid": "70fb361b25224a34db104da0341929e8",
+            "_checkSum": "7b7cc29ecc4fea7a3b8823ab4082a146"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamDevice/WebCamDeviceGetIsAutoFocusPointSupported.cs",
+            "_guid": "2af698d1766361449896f77d6c26135f",
+            "_checkSum": "dac531c46063683360f56dabae1dc782"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamDevice/WebCamDeviceGetIsFrontFacing.cs",
+            "_guid": "557939409b614474f990354f40dc04ee",
+            "_checkSum": "b1ec566d7734c85153efe24ade27eeb3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamDevice/WebCamDeviceGetKind.cs",
+            "_guid": "c18b049bc9c9a294cb76c01941361ee1",
+            "_checkSum": "1d5a46ca485c7fe1ac6539213af45965"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamDevice/WebCamDeviceGetName.cs",
+            "_guid": "d901bad472e46bd449e29194b88ac362",
+            "_checkSum": "e523575458173a50d38c2d024794a28f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetAutoFocusPoint.cs",
+            "_guid": "dc3d9c51973f2e54e9e4121e8761054c",
+            "_checkSum": "600892f9c21d04a79fda4686a6593e8a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetDeviceName.cs",
+            "_guid": "17a9b8788ddbd2a4eb64b73e162bb7fc",
+            "_checkSum": "8b9e06211ce0ecc6ac2fbd2a873d230b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetDevices.cs",
+            "_guid": "83b45aab523620240b52663834fe511b",
+            "_checkSum": "b57d6b64ef884ceb3f1f3eca1d96307d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetDidUpdateThisFrame.cs",
+            "_guid": "3e0193a54e524b145bb734bd861305f7",
+            "_checkSum": "2077f0a29f8b2fdd4aaaa4c83af536c7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetIsDepth.cs",
+            "_guid": "679f89e576fd6c04392b6f2708ca11e9",
+            "_checkSum": "2d2be2bdf066f65e7e1d130ac25709b2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetIsPlaying.cs",
+            "_guid": "7ab4a98681bdef0468dd068609f93874",
+            "_checkSum": "dd2164c2806203a68798f46cc06f29e7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetPixel.cs",
+            "_guid": "5bd775e9278193d44a3fe5cb21efb1c2",
+            "_checkSum": "8330fded61efcc0eab65e48441280e81"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetPixels.cs",
+            "_guid": "63e59b377584b7944abb3b3668b4fa9a",
+            "_checkSum": "251cde9861cd69b29dec0f5084d9dff2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetPixels32.cs",
+            "_guid": "1c706a5f28596ea42aa5c3433c454caf",
+            "_checkSum": "de56f46e12e39ad673a801ab45749879"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetPixels321.cs",
+            "_guid": "907138306ced25b479799dc91e54cdb0",
+            "_checkSum": "cbc860f1ccb5e02cdb62b356df31f2aa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetRequestedFPS.cs",
+            "_guid": "a2452f1a7a1f25e4789875ff368bd536",
+            "_checkSum": "f9b7bd5692690d59ced5a60f52cf015c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetRequestedHeight.cs",
+            "_guid": "a4dec0a030ddb2248907a3cd0c82f0e2",
+            "_checkSum": "b9df3d45f80384f559f6b27f028a6603"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetRequestedWidth.cs",
+            "_guid": "bae84b07a7bd28142a246c04600418e3",
+            "_checkSum": "9fa8f8d91d142d9dc0470cfc91591b85"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetVideoRotationAngle.cs",
+            "_guid": "beb51efffe985254085886a574151a0f",
+            "_checkSum": "7173bfd3cde8d5ee9fc246b526aaada3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureGetVideoVerticallyMirrored.cs",
+            "_guid": "ed717fc3fbd69124c9c5fb86201d7164",
+            "_checkSum": "8003466eaee0f8b5a73089aa336b4751"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTexturePause.cs",
+            "_guid": "ca28d7693c2d8bf49a5f190c2f968071",
+            "_checkSum": "4892a58358e96989c937a23409a2a941"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTexturePlay.cs",
+            "_guid": "c413dab856b3ca84db08927073c30d61",
+            "_checkSum": "c615872b79f378911129e58a320eaa58"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureSetAutoFocusPoint.cs",
+            "_guid": "4403c070fe058654fb66492a9fcb7f73",
+            "_checkSum": "58fd81149e9f3a0c68acf27aae20bcff"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureSetDeviceName.cs",
+            "_guid": "04da12a7b22406044adf303575c4ce08",
+            "_checkSum": "3b96573e2a5aa0cb3f73171ab4ad259e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureSetRequestedFPS.cs",
+            "_guid": "6da3d37bba58c98458d96c9e3a6b5f56",
+            "_checkSum": "f8cbdd3cabf0b8a597df927b1b2e97b3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureSetRequestedHeight.cs",
+            "_guid": "be2b6895fe04a01448c039950aeac283",
+            "_checkSum": "79e3b34f6d8d9a138fb7cd61dc96de8f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureSetRequestedWidth.cs",
+            "_guid": "c6521cdb760e50b428e4a6b816e8982f",
+            "_checkSum": "33de460368be8f9ebac04bbf4a95a27a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Actions/WebCam/WebCamTexture/WebCamTextureStop.cs",
+            "_guid": "5545817561197d343836987e96b2e4d4",
+            "_checkSum": "31f510af0592b4b1820df6c3dbbdbd3a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Variables/WebCamDevice.cs",
+            "_guid": "919599d93925b4b43ad45bc86e1c71f5",
+            "_checkSum": "c7474dd06a8c806e53829408fa109429"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Variables/WebCamKind.cs",
+            "_guid": "0dd5066d7a8150f48bba70c47ae93ee1",
+            "_checkSum": "30f9ee92fc37c65b830800e5a101f77a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Audio/Variables/WebCamTexture.cs",
+            "_guid": "3b67c9b900688a540a8acc5aea39907e",
+            "_checkSum": "01aa1dbdb6ed7482981665918a7d09c4"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361310501106
+}

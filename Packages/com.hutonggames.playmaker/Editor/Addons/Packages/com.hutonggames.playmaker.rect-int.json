@@ -1,0 +1,188 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.rect-int",
+    "_displayName": "RectInt",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Action to work with RectInt variables.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/RectInt.html",
+    "_icon": "Math/RectInt",
+    "_tags": [
+        "Actions",
+        "Math"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntClampToBounds.cs",
+            "_guid": "f79aad4f73111314e922dfe28ebafea3",
+            "_checkSum": "d164328d332326927e085ae48e6465dd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntContains.cs",
+            "_guid": "d375803b2a67d9a4f89f3f3921eca798",
+            "_checkSum": "5568360c097c8b0959d23cd146d41be7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntEquals.cs",
+            "_guid": "51f10f216e3b52e42a23fc1c50419382",
+            "_checkSum": "2ace940fe29dc9df96e86b93395b3162"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntGetCenter.cs",
+            "_guid": "16bfd5fdbc8ee0148b44edd8bfe27a24",
+            "_checkSum": "fce7f4c7798662ee1aa38fc32fe09f8d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntGetHeight.cs",
+            "_guid": "aeceabacae08e754fb9ef25c89843c40",
+            "_checkSum": "286c3c0e216542f36914ed70ace2659c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntGetMax.cs",
+            "_guid": "4e6138e07026746488a696170f35bf31",
+            "_checkSum": "b7c9b930592230b783ef9b11a73b514b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntGetMin.cs",
+            "_guid": "f0a5642eb80ea1543a32dc78cfd599a7",
+            "_checkSum": "09bab4e3e26410d309c3c424a35ae36e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntGetPosition.cs",
+            "_guid": "9407416c19454ad4482e82f78961bc3d",
+            "_checkSum": "0f98e54a6c6c32f876011b64a6d1160f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntGetSize.cs",
+            "_guid": "596200199c07d114c93265948912558e",
+            "_checkSum": "39c3c39e2abc121c19807c3d1c583b31"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntGetWidth.cs",
+            "_guid": "429ef4d30f6972749ba2e3464ad5de63",
+            "_checkSum": "84c0366b754220d30c7b65ec0e473e84"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntGetX.cs",
+            "_guid": "2e1073cfa65d1f54790d98260710b56b",
+            "_checkSum": "147e729089eb2e99f4a1361a0331c53c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntGetXMax.cs",
+            "_guid": "d3f8e288390b2334a99bb85c898b0981",
+            "_checkSum": "a2d63a25783b571b6818e191a782085d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntGetXMin.cs",
+            "_guid": "c3cd84b6653edaa4895af9d2c86a65c8",
+            "_checkSum": "b481d81191de098f2b7a423f5613870c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntGetY.cs",
+            "_guid": "e62db6c0915ca58459b1152907adb9d2",
+            "_checkSum": "a42927c8b0eff4ea7c19e677fef74191"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntGetYMax.cs",
+            "_guid": "fa704e9b074699045a91c6a4cf4db4a8",
+            "_checkSum": "09adf9ee672ad3eabd34bd860e50f124"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntGetYMin.cs",
+            "_guid": "3fa46e86cbdfc3249a9fa37cd47a6dbf",
+            "_checkSum": "1105170f9f5a35221dfc3128ef8ca84a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntOverlaps.cs",
+            "_guid": "c5f565ed6316db940a43db770ef3705d",
+            "_checkSum": "6e9a9dde7566c5fe833b351bb3bef9e2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntSetHeight.cs",
+            "_guid": "52b2f6b9d9920ee4d950a3e09d1c3b69",
+            "_checkSum": "a4c732b8eb71b87a3ad596beb5f765b0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntSetMax.cs",
+            "_guid": "2f67dc8962e9c7e46bb101c6cd713781",
+            "_checkSum": "0cf4a602e6272722d18f8a9fa3d008dc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntSetMin.cs",
+            "_guid": "da136c3c92345e94eb4296c55eff9a16",
+            "_checkSum": "704ae6dbf3731e1cf20e763143455007"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntSetMinMax.cs",
+            "_guid": "12848e11ae7dfc04aadaf360e9a13ff4",
+            "_checkSum": "f8880f33e239281a44d7105c426d4ebb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntSetPosition.cs",
+            "_guid": "144e6a2685cd42143956c0f78e9a2999",
+            "_checkSum": "bb471e29b51370ecaf8603fc2384f7bf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntSetSize.cs",
+            "_guid": "831f6634f8b144b4baacb9c5904314b4",
+            "_checkSum": "412ef347b7ba190341d9198c44b3556c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntSetWidth.cs",
+            "_guid": "7df99c9534fa4184686a6ce0d4526f13",
+            "_checkSum": "3fd44e8c2b679c068923fbd22b400821"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntSetX.cs",
+            "_guid": "571922c134cce5d4998e734dc4aa6d43",
+            "_checkSum": "08ce9d58e0a94848bdaddcc78a67b640"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntSetXMax.cs",
+            "_guid": "91cc58fb3d7d12b478deab50bbb3ae89",
+            "_checkSum": "1713bdd958b01e5f7c4ee14b8d49e501"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntSetXMin.cs",
+            "_guid": "3dcd9d469560f06488cc640c141eaadf",
+            "_checkSum": "62f5b523b2113bf8132ea35529054ef8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntSetY.cs",
+            "_guid": "bdb06eaf6e075ee4ca4ac7abf38534a1",
+            "_checkSum": "42cbba0ad1933230bdcc4f496f44d70d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntSetYMax.cs",
+            "_guid": "4f465b1b0ec2d174d98b0a03e9a9ecc0",
+            "_checkSum": "564f0dc9ff2e5f0bada83b60fb1ce63b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntSetYMin.cs",
+            "_guid": "074a50dc566d4594fabbc79f64ef7282",
+            "_checkSum": "cc666e02647c856284cf3ac6e01c63ca"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/RectInt/RectIntToString__Format.cs",
+            "_guid": "590e71cea51474944b1a9c1ca7059ff0",
+            "_checkSum": "cdd0956b753a0166b9f64760a3b65805"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361371469630
+}

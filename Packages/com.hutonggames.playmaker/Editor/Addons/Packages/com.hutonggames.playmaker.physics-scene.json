@@ -1,0 +1,68 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.physics-scene",
+    "_displayName": "Physics Scene",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/PhysicsScene"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to control a separate Physics Scene.",
+    "_description": "These actions are for advanced scenarios where you need multiple Physics Scenes.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/PhysicsScene.html",
+    "_icon": "Physics/Internal/PhysicsScene",
+    "_tags": [
+        "Actions",
+        "Physics"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/PhysicsScene/PhysicsSceneInterpolateBodies.cs",
+            "_guid": "64605b14c035efa428e8d39ab12c0934",
+            "_checkSum": "ec735f6c9a01eb5765a7b97d6722e5d6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/PhysicsScene/PhysicsSceneIsEmpty.cs",
+            "_guid": "5484575ddc693584ca7d7de11c325b61",
+            "_checkSum": "bf479d720fd6231692a1f394c1627ce6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/PhysicsScene/PhysicsSceneIsValid.cs",
+            "_guid": "7bd2e8c0b5566c04799de07753c8b94c",
+            "_checkSum": "8bbfec9345d8a306a2a0dab9c1b6f40b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/PhysicsScene/PhysicsSceneOverlapBox.cs",
+            "_guid": "e8df3d07ad9b88a49af862b67e543f97",
+            "_checkSum": "25f0ae06ff070ce8c433b61c66d0afe6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/PhysicsScene/PhysicsSceneResetInterpolationPoses.cs",
+            "_guid": "06ff0079c6b1508499eea9a64f0832cf",
+            "_checkSum": "7cc5349eb6bcf20a70833d6271ab8916"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/PhysicsScene/PhysicsSceneSimulate.cs",
+            "_guid": "ce620ffabd2b97142be4ca63f591d62c",
+            "_checkSum": "cb97e8467953e5cfe6855f3775d65236"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/PhysicsScene/PhysicsSceneToString.cs",
+            "_guid": "d845d779626a2eb48b94a83e95da17b7",
+            "_checkSum": "86ec640c25f03ffefd48aaf6ff3af665"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361437913760
+}

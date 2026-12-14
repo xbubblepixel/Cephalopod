@@ -1,0 +1,58 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.physics-internal",
+    "_displayName": "Physics Internal",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Internal"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions for specialized Physics methods.",
+    "_description": "Normally these are used in the editor, but you can use these actions to change them at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Physics.html",
+    "_icon": "Physics/Internal",
+    "_tags": [
+        "Actions",
+        "Physics"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Internal/PhysicsBakeMesh.cs",
+            "_guid": "0b37dd66e038ffc4ca3658ab14960aaf",
+            "_checkSum": "cc6f3c6921f3e5265eac0150c6e6a492"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Internal/PhysicsBakeMesh__Options.cs",
+            "_guid": "d986be81b709bc74b823adba03e9900d",
+            "_checkSum": "5c51771be810daa8d72397329a344a23"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Internal/PhysicsRebuildBroadphaseRegions.cs",
+            "_guid": "681965760ce056045b45ed74ffacd64d",
+            "_checkSum": "9a0c47bf420c8c3083575d5b09114e86"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Internal/PhysicsSimulate.cs",
+            "_guid": "18a9a2da7a15c3c40b065dd5243885fd",
+            "_checkSum": "4e857468c4be3e9b36cfcc03b446352d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Physics/Actions/Internal/PhysicsSyncTransforms.cs",
+            "_guid": "fedfba05ecf1bed458b59d8d109a91a5",
+            "_checkSum": "f22194065285927fb366d953331709e5"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361545479848
+}

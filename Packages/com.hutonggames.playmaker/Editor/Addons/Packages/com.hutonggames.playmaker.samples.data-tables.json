@@ -1,0 +1,685 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.samples.data-tables",
+    "_displayName": "Data Tables",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Assets/Samples/PlayMaker/DataTables",
+        "Assets/Samples/PlayMaker/Shared"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Shows how to use DataTables.",
+    "_description": "# DataTables\n\n[Data Tables](https://hutonggames.com/playmaker/docs/components/data-table/) are a powerful new feature in PlayMaker 2.\n\nThese samples show some of the ways you can use DataTables.\n\n{height=300}![screenshot](Packages/com.hutonggames.playmaker/Editor/Addons/Packages/com.hutonggames.playmaker.samples.data-tables.jpg)\n\n## Features\n\n- Define custom data types using [Data Definitions](https://hutonggames.com/playmaker/docs/components/data-definition/)\n- Make [DataTable](https://hutonggames.com/playmaker/docs/components/data-table/) assets or components.\n- Use [Data Table Widgets](https://hutonggames.com/playmaker/docs/guides/ui-widgets/data/data-table-widget/) to draw tables in your game.\n- Use supporting components for [paging](https://hutonggames.com/playmaker/docs/guides/ui-widgets/data/data-paging/), [dragging](https://hutonggames.com/playmaker/docs/guides/ui-widgets/data/data-reorder-dragger/), [clicking](https://hutonggames.com/playmaker/docs/guides/ui-widgets/data/data-item-click-action/), etc.\n- Use DataTable actions to [add rows](action:DataTableAddRow), [sort](action:DataTableSort), [load](action:DataTableLoad), [save](action:DataTableSave), etc.\n",
+    "_helpUrl": "",
+    "_icon": "LearnIcon",
+    "_tags": [
+        "Samples",
+        "UI"
+    ],
+    "_requiresTmpEssentials": true,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/DataTables.asset",
+            "_guid": "90d808c2bd8b0a142b59f5c2da9b064a",
+            "_checkSum": "187714c9f1045294855d12adca4f875c"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/Documentation.asset",
+            "_guid": "0f4cde2148fe66a4e9e758fb4196e05d",
+            "_checkSum": "121b23636fd9149848a7f1698271ac7b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/EnemyWaves.unity",
+            "_guid": "ba7c27c1d15c92943802f409d92c0e62",
+            "_checkSum": "d16ce7521726d0becf693795558e3c40"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Wave.asset",
+            "_guid": "971d123c456da6d48b7363c636d77df7",
+            "_checkSum": "c75999ef04790756bbd778fc5ba715d6"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Waves.asset",
+            "_guid": "f6635ece36eca4b48b9803d9318bf50f",
+            "_checkSum": "584b1e409dc2a9e7a2d1cec04a0a4aa5"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/HighScores/HighScore.asset",
+            "_guid": "f8764c93a0c41aa43820a5c3f8a23118",
+            "_checkSum": "42e99ee4dc06ae24be7f73aa411be49f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/HighScores/HighScores.asset",
+            "_guid": "af9d52decd646a84daa528624e6e175d",
+            "_checkSum": "bb6236a4338c30e19b659c765de06ad8"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/HighScores/HighScores.unity",
+            "_guid": "0c8031c883b6c064aa5251f4c0053596",
+            "_checkSum": "554c646031acffa6c5c23df042e410e2"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/HighScores/HighScoreUI.prefab",
+            "_guid": "08360ca2f1dcb3d438affbd3ff0c9de7",
+            "_checkSum": "aa49ee56be3a4e7558420ee44429ce04"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/LeaderBoard/LeaderBoard.unity",
+            "_guid": "82a248d345ae7db43b5a43c38baa3407",
+            "_checkSum": "a5b848a67087c31c50003dba9a93f4f3"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/LeaderBoard/Racer.asset",
+            "_guid": "c85b86a29f9ae7544882474d17051f39",
+            "_checkSum": "f08616eccc7762d05db11394490796c3"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/TableEditor/Item.asset",
+            "_guid": "7a071f14c30f4d84d919c4dfbfd79a44",
+            "_checkSum": "ce22c01e034f1986128a1d6639da05af"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/TableEditor/Items.asset",
+            "_guid": "4eee6e316fdf71843bd0c2f0b4966182",
+            "_checkSum": "29d19480972d285f81d46f82e28a234f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/TableEditor/ItemUI.prefab",
+            "_guid": "06bb30513b8b4c24fbc26cf2392010b4",
+            "_checkSum": "ad5ea4211afc93ce32ecd9101b1ee1a1"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/TableEditor/TableEditor.unity",
+            "_guid": "00444fd91731b6742a1f37956ef0739a",
+            "_checkSum": "76a737733aa20fd43023f8cfe6934702"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/bat.prefab",
+            "_guid": "8ed39181104930a4bb51e7ebf9edd7d9",
+            "_checkSum": "00453929aaeb36cd384ef398ef9ba215"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/dragon-big.prefab",
+            "_guid": "5e6f64883b46c8f41bb27da876a30973",
+            "_checkSum": "675285f7de317b962c4a86ce8fa31820"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/dragon.prefab",
+            "_guid": "030e7e3f787ffad449bc9518da1cd878",
+            "_checkSum": "a81deea8c87cf6a23a191846b70dbc77"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/eyeball.prefab",
+            "_guid": "1152862a5dd0ce84f871d8e7e2b98c6a",
+            "_checkSum": "8f024f05614707c6fc7b6e9fb7428b72"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/gargoyle.prefab",
+            "_guid": "f7fb1be69c45f4548bea78a70dc4d6d0",
+            "_checkSum": "9aafa6ba1b663e8e0779c797f6399929"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/ghost.prefab",
+            "_guid": "64351617305056d4fb94284408c86207",
+            "_checkSum": "2dbf13bc36c4f10b8f79684c2656314e"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/ghoul.prefab",
+            "_guid": "7299fe599ffbd9c4ba08c17e53b74101",
+            "_checkSum": "274cad1e954265f966a31de7859e1129"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/goblin.prefab",
+            "_guid": "d437221e05c301a4290e13981ead0d39",
+            "_checkSum": "65e6be3f73bc4725be27fd5ee91df40a"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/hydra.prefab",
+            "_guid": "8a7c43b670d4c3e4e969d9939762cc76",
+            "_checkSum": "abf48fd6fa0c5c35bf06eb9b3d9357b3"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/knight.prefab",
+            "_guid": "84248be0515d6644b86ffa8acc069eda",
+            "_checkSum": "ee922b1a24bb154807a30ac0276b0654"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/orbs.prefab",
+            "_guid": "b6c4d6d9150d75f428c90644bb76f142",
+            "_checkSum": "9991b6d1c86743a68bc99410a3348fd7"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/ork.prefab",
+            "_guid": "ea96c5b91c09bed4eb8425345f91e12b",
+            "_checkSum": "2f9324e29eca3f0a6904c421bac67cdf"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/rat.prefab",
+            "_guid": "879b24f41b66d7a428ad08ed84cafa92",
+            "_checkSum": "9c355930b574bfe812dca31727a52cb7"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/skeleton.prefab",
+            "_guid": "ed0b8c395a6a49d4a96e19a106846f98",
+            "_checkSum": "f12a3ea1acd922420c0768647364e856"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/slime.prefab",
+            "_guid": "75f65f8ea8bcfdb4b9413aac2e56097c",
+            "_checkSum": "0109aa045537b25c91972a31527e4cfb"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Prefabs/trap.prefab",
+            "_guid": "ccbed1c954c7da64aacba0b4cf9adf45",
+            "_checkSum": "ee2259a47a9dce6cfe367f3963487089"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Sprites/dragon-boss.png",
+            "_guid": "0274e37f454abad4b8950c3df7c5c031",
+            "_checkSum": "9d9c1f77c7c89dbab31883c5c16764a8"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Sprites/enemies.png",
+            "_guid": "50caffea09c77a1468ca3882e20967c9",
+            "_checkSum": "7361830a980c7d83de83365249e638e0"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/EnemyWaves/Sprites/hydra-boss.png",
+            "_guid": "3c978d7cd148fe6468f9ea72bfe79225",
+            "_checkSum": "7363362227d4df8ecfcfc979927c6e03"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/LeaderBoard/Prefabs/Racer.prefab",
+            "_guid": "c993af4d9ac3ad941b071107374180b9",
+            "_checkSum": "43d09d32e0bd6b01a5c542783c35587e"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/LeaderBoard/Prefabs/RacerUI.prefab",
+            "_guid": "932dd648c9b46fe438714216394988f8",
+            "_checkSum": "564be9b306b33dd4850b5aff909f3a56"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/LeaderBoard/Sprites/bronze-medal.png",
+            "_guid": "a161f098199d2cb4889334d55e0096ac",
+            "_checkSum": "be0ac223d627190ccfbc38f225e95c69"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/LeaderBoard/Sprites/chicken.png",
+            "_guid": "33684e0ccdf59f1478bab8a41470eea8",
+            "_checkSum": "6392a315987dd933ce579f4beab9d727"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/LeaderBoard/Sprites/frog.png",
+            "_guid": "4c9cd8d1f61c4d7489c0c4c1f7ad5cdd",
+            "_checkSum": "e40db46fee463ae21db90ef125a0a580"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/LeaderBoard/Sprites/gold-medal.png",
+            "_guid": "637b88902be8bbb40aeb5d0262c34a3e",
+            "_checkSum": "ead9618e987ae816523ddc8dacbdf700"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/LeaderBoard/Sprites/hippo.png",
+            "_guid": "06545f9731ef9364098bb4c2f6546d44",
+            "_checkSum": "11f359d7182330f9761e9fa86324e1b8"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/LeaderBoard/Sprites/no-medal.png",
+            "_guid": "68247d30cff59c240a82f50b924f354f",
+            "_checkSum": "9aa1e73bca7f77f188480f0bc96dad9c"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/LeaderBoard/Sprites/pig.png",
+            "_guid": "3dc64f06a8cfb1c41b9f7a813e147e54",
+            "_checkSum": "448beed4a3dfb6ae713d31c83adbe7b7"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/LeaderBoard/Sprites/silver-medal.png",
+            "_guid": "fe7f8ed6dda321e469ff832ede062e93",
+            "_checkSum": "8054b5b74be2f51fd86ca8b5578640c9"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/DataTables/TableEditor/Sprites/DragHandle.png",
+            "_guid": "78e2b3543661e5d4fa6c7a8edf605f36",
+            "_checkSum": "854a36fd11ce47bf1ed11459c393d75c"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Readme.txt",
+            "_guid": "1e791f30eb3e9d84e84f065801a5e960",
+            "_checkSum": "f82b5a4cbaa2c47f63b84edbe3d5bf5d"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Samples.asset",
+            "_guid": "ee5f617a22ae3614793f6ae5d52cc6ba",
+            "_checkSum": "1bb046eb4d51a8288557c70a5f61af07"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/beep.mp3",
+            "_guid": "f2e8a6a4e637a3e47a3825fc1cbdd7f0",
+            "_checkSum": "17ce0037a19ac7ca0f66bf80cb3eddaa"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/dataChirp.mp3",
+            "_guid": "d356acd0857defe44993ff1b59654fe3",
+            "_checkSum": "a11207e31c18ccc68569e8446ffa7d64"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/doorServos.mp3",
+            "_guid": "fe51bc757964761458c6d5b6fc899d7e",
+            "_checkSum": "fbfb470edcc97c9bf61d6cd46e770a86"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/pressurePlate.mp3",
+            "_guid": "7d5d54edd899d644e8995de4d63baea2",
+            "_checkSum": "9895286c39e7440dcc3b921879ca45a0"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/SampleAudioMixer.mixer",
+            "_guid": "1665e9ccdc7e04d4c91405e69a0198ab",
+            "_checkSum": "74a74291a9bbbd00ec32aebe4cb06271"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/shortAlarm.mp3",
+            "_guid": "46c2c82b71852604f90f60d57bc9e4d1",
+            "_checkSum": "27115bdaedc138bbf215d834a8bbfdaa"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/shortBeep.mp3",
+            "_guid": "f8b7b72fcd4468b4288f6f86b3064f50",
+            "_checkSum": "a752a3ab3b115549133bf60e1597b455"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/success.wav",
+            "_guid": "3992fab729161bd4c80bb597a0dcdd42",
+            "_checkSum": "bd5aa70b8142da7a08f9b4c4b2a9d818"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Audio/synthBeep.mp3",
+            "_guid": "3c689c46bcf2d8b4fae30f3169e72aa8",
+            "_checkSum": "36a5fc181a8bcfe1ac698770c6f82a1e"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/Lato-Black.ttf",
+            "_guid": "76348cbe618aaf24685419c3d653a07b",
+            "_checkSum": "e631d2735799aa943d93d301abf423d2"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/Lato-Bold.ttf",
+            "_guid": "42efd3313ae7c0448a792a49e622525e",
+            "_checkSum": "85d339d916479f729938d2911b85bf1f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/Lato-Light.ttf",
+            "_guid": "54ee4b17b85421342a80262adfa1c9f1",
+            "_checkSum": "2fe27d9d10cdfccb1baef28a45d5ba90"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/Lato-Regular.ttf",
+            "_guid": "84a15c2272c6de849816aa30935f3896",
+            "_checkSum": "2d36b1a925432bae7f3c53a340868c6e"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/Lato-Thin.ttf",
+            "_guid": "94af4a26a50b2a4439d9a26e1141c1f9",
+            "_checkSum": "9a77fbaa85fa42b73e3b96399daf49c5"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/OFL.txt",
+            "_guid": "f022cc97c71d75940a9f2ca64f4418d8",
+            "_checkSum": "39591640d6982378c43eba1db4b68e12"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/PM - LiberationSans SDF - Fallback.asset",
+            "_guid": "528c8856f21cc8b42bf5158fcb8dedb3",
+            "_checkSum": "569a29093b0a8f4eff204f8f60053ccd"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/PM - LiberationSans SDF.asset",
+            "_guid": "3b973c8e584b61e4784fbee61a60a21a",
+            "_checkSum": "1cba380f9f93e0f6bf756ed162c18a9e"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Fonts/Roboto-Bold.ttf",
+            "_guid": "144b338c0044550479b6d8ac7872fe73",
+            "_checkSum": "ee7b96fa85d8fdb8c126409326ac2d2b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Checker.mat",
+            "_guid": "fddf13eac51d6c04da368778921c9bae",
+            "_checkSum": "9cf2cfdfd2564166590696788c03ec97"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Default.mat",
+            "_guid": "f7bbdc9c6dbee914d811845bdd27fec0",
+            "_checkSum": "deec2a996e1c3b362c97eeec79e61567"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Grid.mat",
+            "_guid": "45d6431d5737c9942aab2ea5f40f4fa8",
+            "_checkSum": "1eed8c1fc0b5d52845007fdb5a2460bc"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Ground.mat",
+            "_guid": "78d9bf08434302945a528d19f61d0c68",
+            "_checkSum": "22ead9ec257a2e036cc39d4e67c76829"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Laser.mat",
+            "_guid": "74e31ab6eaff9604086b8bfb2f5ac9e6",
+            "_checkSum": "351dc65df041b594d17421e07e26dab9"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Player.mat",
+            "_guid": "660ac48001db659448315c97245df61a",
+            "_checkSum": "d7af685fc822061e8d5e85ab8a13050f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Red.mat",
+            "_guid": "0958838b7ccb9b846bf5bf4f107530ba",
+            "_checkSum": "6d1684c571298d52f0ba8cc5dab9a317"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/Skybox.mat",
+            "_guid": "e9b1a22031bea8e4785888857a897c00",
+            "_checkSum": "5fefc95ed4d7e1b20bdd04eff875292b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/SkyboxDawn.mat",
+            "_guid": "342cf32b16983a94faf9f63c0535b269",
+            "_checkSum": "b9e8c6756cd989fcfc51e8efb1baafd2"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Models/Floor32x01x32.fbx",
+            "_guid": "de0de8b009a1acd42846fe9db10fe150",
+            "_checkSum": "c09fa117a2e78f146bb8134508d61cb5"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Models/Hill32x07x32.fbx",
+            "_guid": "5cacea182896d0d45a3e56e31cb505e2",
+            "_checkSum": "d06500a0273195b0d981cf0df174792f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Physics/NoFriction.physicMaterial",
+            "_guid": "23e5aa8fa6a583949802532a1b73fee2",
+            "_checkSum": "cded2b73c0531b2d9e594ec010f8da5f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Physics/NoFriction.physicsMaterial2D",
+            "_guid": "db0bdc520e4f01a41bfa0d2954842661",
+            "_checkSum": "c4475fa5a0bc8b4d117ca1232ff0b01f"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/AutoUpdate.prefab",
+            "_guid": "23da1eef7a529f446b1d8373caa22239",
+            "_checkSum": "1cacfc82c029079a194ebacc1a794f0c"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/Cube.prefab",
+            "_guid": "583d6eb741ffa524395dc0e13b74c1a2",
+            "_checkSum": "36a5bbef629da48ba2a5ea78895852b2"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/EventSystem.prefab",
+            "_guid": "2e16bc28d47957841b658e2b5e980dae",
+            "_checkSum": "006f76dd746ad740bf89cd640b911d6e"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/Floor32x01x32.prefab",
+            "_guid": "e8abf9f0f83d0a244ba8d3e71b5334b9",
+            "_checkSum": "a6cb37ee0e57a870910c5c07fe780969"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/Hill32x07x32.prefab",
+            "_guid": "295074861b42b3043bc8cbc09e918e56",
+            "_checkSum": "4a94a4c09bd234703f58becf1cf2ac3d"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/RadarBlip.prefab",
+            "_guid": "b0178bbc0dda35d4787bc07426038800",
+            "_checkSum": "7f368a7d266174583eaf84510223e885"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/Stage32x32.prefab",
+            "_guid": "64354fef861314c4c9e8e470494fa5f3",
+            "_checkSum": "cb65539a0dc9f9853d0b751f33b2e695"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Scripts/AxisBillboardRibbon.cs",
+            "_guid": "55ce84e98fff3f1468a589458f2545b7",
+            "_checkSum": "5334a19e7eeffa4623c907b7cbd0b958"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Scripts/PlayModePhysics2DSetup.cs",
+            "_guid": "5f2fa1a23f5d49a3a6659a4d3ff95e2f",
+            "_checkSum": "81f7c7517bf1847df90e591df5b72c6b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Scripts/SimpleFaceCameraBillboard.cs",
+            "_guid": "8194cd5718cc4629a0670c4b14d364c1",
+            "_checkSum": "cf3073eaf84f5a3e3ac75905f66f2cf7"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Scripts/SpriteNearFade.cs",
+            "_guid": "3a0c97bf5bdd480790fea80ef055b59b",
+            "_checkSum": "b4ff67032827d43ea8a3e9230305ccc1"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Shaders/DistanceFadeParticle.shader",
+            "_guid": "5911c31b8fe44662b71a5ca0e4401c8c",
+            "_checkSum": "045c2b021f1a83ccdafc441f6e349c34"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Shaders/DistanceFadeStandardDither.shader",
+            "_guid": "e32711c84d9641afb5d59a5fb19de20c",
+            "_checkSum": "be44f58c313661d52a34b8029fcd7a1b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Shaders/Skybox Gradient.shader",
+            "_guid": "8b20b5c1b1c710d4da9e67331b096e31",
+            "_checkSum": "4566804149b4495a5e1d5b6026f77909"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/ChopCircle.png",
+            "_guid": "39220fd80b39dd44a96de8693c4eee7c",
+            "_checkSum": "6ca29670ba230e243bc8e5a5d8d2f7e7"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/ChopSquare.png",
+            "_guid": "409e07c936448a541b7fe5e19136841a",
+            "_checkSum": "ab8176ea0e80508377687e2d39a1bd93"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/FilledCircle.png",
+            "_guid": "beb01e11cc8b2784c9dc20f845348db1",
+            "_checkSum": "df951fae597e49963f5ed99a75ad1c02"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/FilledSquare.png",
+            "_guid": "604db4374a8a1a14e86d4b59df5ff081",
+            "_checkSum": "3a467d61bd583a03ce4950bbf3b83b2b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Textures/checker.png",
+            "_guid": "01d8784180eb8ea4dbe826f07e471b18",
+            "_checkSum": "76f41ee6a3f97b92890886951cac774c"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Textures/Grid.png",
+            "_guid": "dda43d596acd98a4b940ebcec5c510b9",
+            "_checkSum": "7c18af9b79ce4a58ca2db56123b186e2"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Textures/GridBright.png",
+            "_guid": "83e8d34777238f1439158c659ed2d4cb",
+            "_checkSum": "d571d666138fa79484fb9794c8c57cdf"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Textures/SolidWhite.png",
+            "_guid": "5921146df0c6d27448c69ea18ea1ed84",
+            "_checkSum": "0c987eb8aa29df0620678b1c6ed23ee4"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Textures/Transparent.png",
+            "_guid": "dc52f68efbe025248b5bdcfcb7150e2a",
+            "_checkSum": "265145c064b8d066d4fcbf72a04f7165"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/URP/Checker.mat",
+            "_guid": "a6dfc9b8b030f444f9bf9a8bb95e4ec4",
+            "_checkSum": "e0277095193c86e0211c1fc00e9a72e1"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/URP/Default.mat",
+            "_guid": "66083b4abef770341991fcbb6828db55",
+            "_checkSum": "e5972691dc8c3091d45dc1f18380f6f4"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Material/URP/Grid.mat",
+            "_guid": "75a649f7bc2340247b338440bdb19ebe",
+            "_checkSum": "65881387487da380b25f09bf3075ff5b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/UI/Info.prefab",
+            "_guid": "212b8995053a83e4aa6208246bbaad84",
+            "_checkSum": "f019b61740735448be27f97aed2b2059"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Prefabs/UI/Title.prefab",
+            "_guid": "13c039b2b9edf494382d0277d57dd8d7",
+            "_checkSum": "0fb70f92746896f5cf4fead311e204a2"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Scripts/Editor/PlayModePhysics2DSetupEditor.cs",
+            "_guid": "4dd52637d24f40ee819dcf69d6886d73",
+            "_checkSum": "e162694ac92bc28a8830145f933e1b42"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Shaders/URP/DistanceFade_URP_LitDither.shader",
+            "_guid": "13297d6c083dc034e826a46df4044c30",
+            "_checkSum": "73f8fed39ea9e12dd7f8ab52bee6881e"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/Characters/ShapeCharacters.png",
+            "_guid": "7492883ae6b6e634c9a445a2e76ca5c6",
+            "_checkSum": "1b0ce3c2a6083e8d6797c7aaa0766f1c"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/ArrowUp.png",
+            "_guid": "74e39b9f04820d84394b7e28e196e851",
+            "_checkSum": "374dcdf7451b807584c0c58b8c2cfc0b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/Card.png",
+            "_guid": "dce7c6101a8a886468de51df84bf41ad",
+            "_checkSum": "a12a6e132dbe9d7cccccd47dff93d0bf"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/CardHighlight.png",
+            "_guid": "0107dbaaaf5b26d44a1c354e06e5b679",
+            "_checkSum": "4f9194cb712cb306d581b92a9a460744"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/info-background.png",
+            "_guid": "6b370e82d0721824d995bdc03451f29b",
+            "_checkSum": "4f420e4b3256fee9c0e61db8e6f8a555"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/Reticle-Simple.png",
+            "_guid": "52973ca95abd7c04896c7920ecb65c6d",
+            "_checkSum": "2daee1f9612ad4863e9ede01c362c15d"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/SprintIcon.png",
+            "_guid": "f08e787a07b26c64d983e842e6d0bb2d",
+            "_checkSum": "d8846aeb3a9198d91ddd3da49250b46a"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/sword_silver.png",
+            "_guid": "84f2f87b85b9f454d963aa0d561f15e0",
+            "_checkSum": "1ad92a48bbc7af56b4897e3242f6f7cd"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/UI-Arrow.png",
+            "_guid": "4871407a71980914ca6f287aadab65ef",
+            "_checkSum": "c36b935e2c77818ee6d9323a7f53a021"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/Kenney/BlueUI.png",
+            "_guid": "c2e093b169260c341ba07dfb96995e7e",
+            "_checkSum": "d791ab7a5a8f5de97d7bd94e02093c8b"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/Kenney/ExtraUI.png",
+            "_guid": "f03e9fe579d803544b04726a47d42d48",
+            "_checkSum": "db8bf41719f1eb7f2fa0a2baa7c074ec"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/Kenney/GreyUI.png",
+            "_guid": "fbfe51f381ccd6341a42a1ccb8806ed6",
+            "_checkSum": "f0b1fd3e6d68c0816b2886599d7eb0df"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/Kenney/License.txt",
+            "_guid": "82baf4ad16dac7c4eb10fd0f5b833726",
+            "_checkSum": "7834f429eccd41168be8186cd1460d94"
+        },
+        {
+            "_path": "Assets/Samples/PlayMaker/Shared/Sprites/UI/Kenney/panel_border_grey.png",
+            "_guid": "e07b108c722d76041b936aa79ff394d3",
+            "_checkSum": "aea30485c7c4f1cda49de7f8ced82e27"
+        }
+    ],
+    "_usages": {
+        "_actions": [
+            "HutongGames.PlayMaker.Actions.CameraSetTransparencySortAxis",
+            "HutongGames.PlayMaker.Actions.CameraSetTransparencySortMode",
+            "HutongGames.PlayMaker.Actions.CheckFloatGreaterThan",
+            "HutongGames.PlayMaker.Actions.CheckIntEquals",
+            "HutongGames.PlayMaker.Actions.Collider2DGetGameObject",
+            "HutongGames.PlayMaker.Actions.ComponentDisable",
+            "HutongGames.PlayMaker.Actions.ConvertStringToInteger",
+            "HutongGames.PlayMaker.Actions.DataRecordGetValues",
+            "HutongGames.PlayMaker.Actions.DataTableAddRow",
+            "HutongGames.PlayMaker.Actions.DataTableAssetGetDataTable",
+            "HutongGames.PlayMaker.Actions.DataTableComponentGetDataTable",
+            "HutongGames.PlayMaker.Actions.DataTableGetCount",
+            "HutongGames.PlayMaker.Actions.DataTableGetRecord",
+            "HutongGames.PlayMaker.Actions.DataTableLoad",
+            "HutongGames.PlayMaker.Actions.DataTableSave",
+            "HutongGames.PlayMaker.Actions.DataTableSetCellValue",
+            "HutongGames.PlayMaker.Actions.DataTableSort",
+            "HutongGames.PlayMaker.Actions.DataTableTrim",
+            "HutongGames.PlayMaker.Actions.DataTableWidgetRefresh",
+            "HutongGames.PlayMaker.Actions.DebugLog",
+            "HutongGames.PlayMaker.Actions.GameObjectGetName",
+            "HutongGames.PlayMaker.Actions.GameObjectInstantiateAtPosition",
+            "HutongGames.PlayMaker.Actions.IntegerAdd",
+            "HutongGames.PlayMaker.Actions.ListGetItem",
+            "HutongGames.PlayMaker.Actions.LoopState",
+            "HutongGames.PlayMaker.Actions.ObjectDestroy",
+            "HutongGames.PlayMaker.Actions.OnTriggerEnter2D",
+            "HutongGames.PlayMaker.Actions.RandomGetPointInRect",
+            "HutongGames.PlayMaker.Actions.SceneManagement.SceneManagerReloadActiveScene",
+            "HutongGames.PlayMaker.Actions.SendEvent",
+            "HutongGames.PlayMaker.Actions.SendRandomEvent",
+            "HutongGames.PlayMaker.Actions.SpriteRendererGetSprite",
+            "HutongGames.PlayMaker.Actions.TMP_InputFieldGetText",
+            "HutongGames.PlayMaker.Actions.TransformGetLocalPosition__XYZ",
+            "HutongGames.PlayMaker.Actions.TransformTranslate__XYZ",
+            "HutongGames.PlayMaker.Actions.TweenScale",
+            "HutongGames.PlayMaker.Actions.TweenTransformLocalPosition",
+            "HutongGames.PlayMaker.Actions.UI.ButtonOnClick",
+            "HutongGames.PlayMaker.Actions.WaitForIntervalFromRate",
+            "HutongGames.PlayMaker.Actions.WaitForSeconds"
+        ]
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361710011031
+}

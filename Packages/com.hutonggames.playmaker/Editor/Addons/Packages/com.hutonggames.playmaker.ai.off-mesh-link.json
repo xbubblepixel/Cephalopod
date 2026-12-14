@@ -1,0 +1,169 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.ai.off-mesh-link",
+    "_displayName": "OffMeshLink",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink",
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLinkData"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to work with OffMeshLinks at runtime. Obsolete in Unity 6+",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AI.OffMeshLink.html",
+    "_icon": "AI/OffMeshLink",
+    "_tags": [
+        "Actions",
+        "AI"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/NavMeshAgentGetCurrentOffMeshLinkData.cs",
+            "_guid": "bef46c392e370c44a97502b3d6708f7a",
+            "_checkSum": "68e8bd45a244bae857fd6b75f3f69c58"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/NavMeshAgentGetNextOffMeshLinkData.cs",
+            "_guid": "8b4510c1e87e8e34b9af9260569048da",
+            "_checkSum": "2482b7013e1aca1782523e63c9185c8b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkGetActivated.cs",
+            "_guid": "8b504ffafcef12b4da2a0f8732f9d2e8",
+            "_checkSum": "61ce0914dac73e4c066182c02a048a2a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkGetArea.cs",
+            "_guid": "02559b5d48eb4ba438cbab5ecc1b3e54",
+            "_checkSum": "3f250e9c7d77b9264dd1e105d1b7e17d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkGetAutoUpdatePositions.cs",
+            "_guid": "bf755b0dd5946a542adabe000d0a22aa",
+            "_checkSum": "34ad47f8244824165fbce3dedf0e8703"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkGetBiDirectional.cs",
+            "_guid": "a81651b6d7b38404492d422d89bd331c",
+            "_checkSum": "65ee6d013e5e9613c502a88284829ab9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkGetCostOverride.cs",
+            "_guid": "4da5c91e4d847c4429845dc44a848cf3",
+            "_checkSum": "0f2d3cbd6258c93cf0788513bd6aad75"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkGetEndTransform.cs",
+            "_guid": "dd442d99e15ef924ca1598143fd1e0bb",
+            "_checkSum": "362a104a86d2932cee38e16a3546799b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkGetOccupied.cs",
+            "_guid": "f7d1c384d5c447443b9053a24f6964eb",
+            "_checkSum": "de7e7e687d8e178e59b589e3d14d93c5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkGetStartTransform.cs",
+            "_guid": "66ab990000405764a943eb76d827a1cc",
+            "_checkSum": "a8b031a0939d5a190f3a56a61fe4ebd6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkSetActivated.cs",
+            "_guid": "eeffe3dcc44fbcd4a967ca1e1ace8839",
+            "_checkSum": "3d3d24c48be186fda4d773705e6b1382"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkSetArea.cs",
+            "_guid": "d55d3288f6f26fd4ca3d0480329cb3c9",
+            "_checkSum": "34d8e91ed89c03c9323fe3bf714013b1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkSetAutoUpdatePositions.cs",
+            "_guid": "b6989e9c43009ad4295d974f8a062e05",
+            "_checkSum": "a345850c19f532ddac47e875fcefc81b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkSetBiDirectional.cs",
+            "_guid": "6b7bb893b5c14eb408ab381ef72f2c93",
+            "_checkSum": "92d17ed726330871b73f68ea23f585bc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkSetCostOverride.cs",
+            "_guid": "593d82476148f864fb6dbf013f69c54b",
+            "_checkSum": "7ea25b306097a38a55cf3c66c7a9f70d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkSetEndTransform.cs",
+            "_guid": "4f1ef8f4318e85e4eb1dfe6920482b07",
+            "_checkSum": "1a24cd2919c6f3653b0fb046d6f87913"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkSetStartTransform.cs",
+            "_guid": "fa5e8e904fb5bad48b0a600332d531b2",
+            "_checkSum": "c7cc1ad0c24130f2453987f5f13888db"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/OffMeshLinkUpdatePositions.cs",
+            "_guid": "e82b99545d183a64d8dc4baf7f671f3d",
+            "_checkSum": "2c077d684a2ddb405fce0c8a8e319213"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/Variables/OffMeshLink.cs",
+            "_guid": "5c47b0bac5fdd254db13ab059ae7e844",
+            "_checkSum": "8d67a087bdbffb392028e0fd3e72b673"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/Variables/OffMeshLinkData.cs",
+            "_guid": "62e5a4326de20b24aa6662b853ebfa44",
+            "_checkSum": "aa8a421447dc18ce21b4636db2996f5f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLink/Variables/OffMeshLinkType.cs",
+            "_guid": "dd2267b16565c0743a09a7aa7a26ed6b",
+            "_checkSum": "a322461cc5c974bd03454f02970d7b04"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLinkData/OffMeshLinkDataGetActivated.cs",
+            "_guid": "c29335ca9b46f1b42a0bd53021c8b258",
+            "_checkSum": "843999d8b54843de517777d937bddb57"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLinkData/OffMeshLinkDataGetEndPos.cs",
+            "_guid": "a7d74a23e0bf99e43bebf7f1d0e1d30f",
+            "_checkSum": "9c46b25bd01b157d30094831c0702997"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLinkData/OffMeshLinkDataGetLinkType.cs",
+            "_guid": "deff8c157f1d09840a351ac4a73522f0",
+            "_checkSum": "fd6ff6b27b054ae686f19c4fc263958f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLinkData/OffMeshLinkDataGetOffMeshLink.cs",
+            "_guid": "24820458b1cd4cd41ac4153d3ee3efad",
+            "_checkSum": "0976999d110da71c4ddec6af0cb9e8f9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLinkData/OffMeshLinkDataGetStartPos.cs",
+            "_guid": "1e35e6b7178ae7a4f8eb5922fdfe4d0e",
+            "_checkSum": "8e366f4f4278e3697cd6cd3677c840cd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/AI/Actions/OffMeshLinkData/OffMeshLinkDataGetValid.cs",
+            "_guid": "5a92106921dbbe245993cacc353e5fdd",
+            "_checkSum": "15a4db4b48d47ab0c7777e98d25fdea8"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361645575717
+}

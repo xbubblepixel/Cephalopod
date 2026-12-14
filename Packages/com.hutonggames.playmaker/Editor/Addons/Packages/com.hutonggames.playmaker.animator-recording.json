@@ -1,0 +1,88 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.animator-recording",
+    "_displayName": "Animator Recording Actions",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Recording"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to control recording Animators.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Animator.StartRecording.html",
+    "_icon": "Animation/Animator",
+    "_tags": [
+        "Actions",
+        "Animation"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Recording/AnimatorGetPlaybackTime.cs",
+            "_guid": "adae7b4d0020b544bbe3f8d3f56005c5",
+            "_checkSum": "3964bea15d6cca8343636b9a3cc17110"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Recording/AnimatorGetRecorderMode.cs",
+            "_guid": "4d189d9a67b802342a816251ba340b39",
+            "_checkSum": "a5f9ac615d17607b2f4f8e56f1abcf7e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Recording/AnimatorGetRecorderStartTime.cs",
+            "_guid": "217c0af9572f45e41aed4a1cd5fbfd12",
+            "_checkSum": "1488e38724a4f1749d11b33f1913ae13"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Recording/AnimatorGetRecorderStopTime.cs",
+            "_guid": "4e13b9cbcadcdac4aa60295fee91dc99",
+            "_checkSum": "fb0ba03fce4bbfd33cd2a361b463bf4d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Recording/AnimatorSetPlaybackTime.cs",
+            "_guid": "2813aa997f0c55540bc48830fbbd39d2",
+            "_checkSum": "185f11a6cbf4679dbdcf908e9439b74a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Recording/AnimatorSetRecorderStartTime.cs",
+            "_guid": "a9e3afb6b5a2311458041a87f63d9ed3",
+            "_checkSum": "525f61bc9820b04d35731204b500b190"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Recording/AnimatorSetRecorderStopTime.cs",
+            "_guid": "6c718d1c9dd1ec946b2d41c7fb3c6d96",
+            "_checkSum": "18a1bb108dfd3fa97fe9eeb53cc94ef8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Recording/AnimatorStartPlayback.cs",
+            "_guid": "03eabd8494573aa44957838eff1a829b",
+            "_checkSum": "ba2e5a4ff42fe24422901d0364cef50f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Recording/AnimatorStartRecording.cs",
+            "_guid": "b92521195da409f4a87d0db9f4a248e0",
+            "_checkSum": "f16c45a26660e25b146d9d4db87315cd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Recording/AnimatorStopPlayback.cs",
+            "_guid": "c14e4247158d5ed4b9bf8b3c55c7da50",
+            "_checkSum": "dca5ca0d89b103a318467006684324c6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Recording/AnimatorStopRecording.cs",
+            "_guid": "19863978906e5234ab57ded2d35b7041",
+            "_checkSum": "e054bda655da87c2c48a2eaad2b57b67"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361436172030
+}

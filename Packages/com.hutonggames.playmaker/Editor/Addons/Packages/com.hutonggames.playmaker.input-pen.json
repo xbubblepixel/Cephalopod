@@ -1,0 +1,124 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-pen",
+    "_displayName": "Input Pen",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to get pen input.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Input.html",
+    "_icon": "Input/Pen",
+    "_tags": [
+        "Actions",
+        "Mobile",
+        "Input"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/InputClearLastPenContactEvent.cs",
+            "_guid": "10b0c546254e2e24ca1c457d318a1182",
+            "_checkSum": "a9b95904faa5f73cc557664dc68a98a9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/InputGetPenEvent.cs",
+            "_guid": "2cbc520be75a4f628b2a6dc7cc7a2ea2",
+            "_checkSum": "e808193a23bf071fe6fcde81ace28610"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/InputGetPenEventCount.cs",
+            "_guid": "efd8938f9c77b49459d1b8ae3d03933d",
+            "_checkSum": "1b71bb054e08eef9d60e3309299aaa10"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/InputResetPenEvents.cs",
+            "_guid": "fef0e0d4d098c2d4dbd8998fec8539cb",
+            "_checkSum": "8deb263d9e8f9a84eafd9d18fb4b78a4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/PenData/PenDataGetContactType.cs",
+            "_guid": "bc000a8cb74ff5340aecac7b91d730dc",
+            "_checkSum": "a1a0d305cc77418cdcd703b036e38697"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/PenData/PenDataGetDeltaPos.cs",
+            "_guid": "bcccd71267af73f43965df628105a7d7",
+            "_checkSum": "85e71308affa22546d1fc99bc905f842"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/PenData/PenDataGetPenStatus.cs",
+            "_guid": "45e58ebb617846c42bc434c2a7c93803",
+            "_checkSum": "0bf24dc16ce4f20c888930913dcf3218"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/PenData/PenDataGetPosition.cs",
+            "_guid": "8b82a0e4c706a3d419706796514634a4",
+            "_checkSum": "59a4409b965dbbfd9aaf928a8b44edb5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/PenData/PenDataGetPressure.cs",
+            "_guid": "907213ba668e6a644b37dc2f5042f653",
+            "_checkSum": "592d81d0cb53fd7a06fa99c7b47705f4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/PenData/PenDataGetTilt.cs",
+            "_guid": "e4308bfb74dadaa44835c57f4df12aee",
+            "_checkSum": "34ea214076a9645925c5425c12b21b10"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/PenData/PenDataGetTwist.cs",
+            "_guid": "cfa8195b25a06bd45a13498cb7f73a5d",
+            "_checkSum": "71362a1dbea2046cfb4a4309ebc1eea8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/PenData/PenDataSetContactType.cs",
+            "_guid": "cd4b437e1243cdd45833b4a4c0181ab4",
+            "_checkSum": "df83a400ff67631992a55b8ca0f042e6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/PenData/PenDataSetDeltaPos.cs",
+            "_guid": "32441c3b426dd0d4587b5f5672c82c45",
+            "_checkSum": "b8bb310c48c52cc52848ad6cbecd114e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/PenData/PenDataSetPenStatus.cs",
+            "_guid": "e7b5ae0c6ee202742b82f3a76067443d",
+            "_checkSum": "1ccdc5788ad7931db6ba5cf66d69f1e6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/PenData/PenDataSetPosition.cs",
+            "_guid": "8b70ec5e1a3709240a10f44d225e8bfc",
+            "_checkSum": "ffacc03a40fc710a5422f132429f076c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/PenData/PenDataSetPressure.cs",
+            "_guid": "bd297b9a5e01919458c94b47439c0781",
+            "_checkSum": "d4ef5764d57c7096610db9631fb43e81"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/PenData/PenDataSetTilt.cs",
+            "_guid": "603d1812525596f4481fb975d227c533",
+            "_checkSum": "4c11f2d61d5c10852ebbae784e2d8010"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputLegacy/Actions/Pen/PenData/PenDataSetTwist.cs",
+            "_guid": "14c1c9216a807f749b740c43ac44a68e",
+            "_checkSum": "bb21eadde9c4249139cd8c5cdf09f4ec"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361394071354
+}

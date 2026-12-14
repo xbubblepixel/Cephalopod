@@ -1,0 +1,270 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.nav-grid",
+    "_displayName": "NavGrid",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid",
+        "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent",
+        "Packages/com.hutonggames.playmaker/Editor/Actions/Editors/NavGrid"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Movement and pathfinding on a 2D grid.",
+    "_description": "",
+    "_helpUrl": "",
+    "_icon": "AI/NavGrid",
+    "_tags": [
+        "Actions",
+        "2D"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/NavGridApplyTileCostProfile.cs",
+            "_guid": "e9e34239ed05481f97619b759b3d3575",
+            "_checkSum": "f54546c0b2462ee06ba9643fce71e379"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/NavGridApplyTileCosts.cs",
+            "_guid": "53e223b695434548b5bf20fe5126a42c",
+            "_checkSum": "2342c173b4155f0e7cd8d51128d19141"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/NavGridBuildFromTilemaps.cs",
+            "_guid": "0f6f0e7dae22416b8ac1d1ee3590a857",
+            "_checkSum": "465bb7ba93c5cb013ff9b3a8b0750d9e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/NavGridFindPath.cs",
+            "_guid": "3921e2dab76f407da4b12f1c6f18d7a4",
+            "_checkSum": "98366d197bdcf8564b02a168b32aebae"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/NavGridFollowPath.cs",
+            "_guid": "8b065aba81df49b5aa43a569bb76b1b8",
+            "_checkSum": "994091f4d89f71629123fb6798d6c54d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/NavGridFollowTarget.cs",
+            "_guid": "c8428a4c3a4d4251a581fde937f4b7db",
+            "_checkSum": "d60ae8a4c284c38ff351bed820e8c81d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/NavGridGetCellAtTransformPosition.cs",
+            "_guid": "cd1aca3ac9ce4e61aa6d89fb64e5a73c",
+            "_checkSum": "310973ef620edbbc9382f88d0ef9c9c8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/NavGridGetCellAtWorldPosition.cs",
+            "_guid": "997d6a7759b64ae7a29d5c3449d10610",
+            "_checkSum": "8a23979ae2968234b51f265b19512125"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/NavGridMove.cs",
+            "_guid": "dd677ae43b404f07aaef3328bbe49d60",
+            "_checkSum": "359a8e2daeb06e42bae5f7d862760f1a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/NavGridPruneUnreachable.cs",
+            "_guid": "20dab8d3645948368512c6d576f9de3a",
+            "_checkSum": "e54879b00a8f7f90bb3b4af9d1e0e21f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/NavGridSmoothPath.cs",
+            "_guid": "e536cc97716149bda143e2c1463c27db",
+            "_checkSum": "7c56974ecfc564c9eb790acef397a559"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/Components/NavGridBaker.cs",
+            "_guid": "e7cc1390a66a4899879789ea2ef9e486",
+            "_checkSum": "82819ae170aa13e255ebed449c4d3497"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/Components/NavGridVariable.cs",
+            "_guid": "cde39bd01d39459785f227e080279805",
+            "_checkSum": "7186fa5e6a22ff0f3ecd087692fbf04c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/Debug/NavGridDebugCosts.cs",
+            "_guid": "55babbfd1a523dd45a3e0c8dc577f557",
+            "_checkSum": "abf03f2af952311c7d44033872e18e83"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/Debug/NavGridDebugPath.cs",
+            "_guid": "165b33790e104606b21f499c1b91c3d7",
+            "_checkSum": "55476abbf7c14b346599dfaaebee64cd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/Utility/GridFrame.cs",
+            "_guid": "c496e77a37294bbc94976e6e9b0454d5",
+            "_checkSum": "954c019d889015385000c905f891ae39"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/Utility/NavGrid.cs",
+            "_guid": "99a6785935dc4849b2626d693b62b0c5",
+            "_checkSum": "1bc2c8e65b97e59f469037fc3c7743c9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/Utility/NavGridAStar.cs",
+            "_guid": "dd13787a042148639267d668d2c5ff5d",
+            "_checkSum": "b32a97002e6eaf6487ca81e7c1bb9ca1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/Utility/NavGridReachability.cs",
+            "_guid": "314b9a2fa76c46338057c86bca5d72e3",
+            "_checkSum": "c081c6ba9023ddab48078a0982465428"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/Utility/NavGridTileCostProfile.cs",
+            "_guid": "b2eed590b5ae462f91cac2788053dcd3",
+            "_checkSum": "abe073c73ee24f45fda5b25addad8506"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/Utility/NavGridTileCostProfileVariable.cs",
+            "_guid": "f9e08b412c3e44318759cb789126c50a",
+            "_checkSum": "d13708419ddbad3d21d913e264289ed3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGrid/Utility/NavGridUtility.cs",
+            "_guid": "f5bccdff272946968709898d9e2a1af6",
+            "_checkSum": "6abbfe35630259acd377f1e7521d5ae9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentGetDirection.cs",
+            "_guid": "97104c45eb134b3c9ccbc6b3d1f73f9c",
+            "_checkSum": "183bef8e6881831728970e7a14eaac12"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentGetSpeed.cs",
+            "_guid": "3a28fa55462e4674bd29e7aa2bdec80a",
+            "_checkSum": "b2dd86fa2fd8fd06a84687e1a02f0eb5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentMoveToPosition.cs",
+            "_guid": "8553c1a864ab4972bae1341796f14f95",
+            "_checkSum": "2da9636fb3564f05480eae085feca952"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentMoveToTarget.cs",
+            "_guid": "8657310be88a40c5b99dcdf783bdd734",
+            "_checkSum": "54104327b34cf8a00b9e663d1b6ada9a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentOnArrived.cs",
+            "_guid": "61b668afaf914871812ba093397a70ad",
+            "_checkSum": "4aa10c93feb1a733324f7503d824b599"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentSetDirection.cs",
+            "_guid": "83facf266eb54da090a7c94ce7363ef2",
+            "_checkSum": "ebdacbf6aeaf13040b6687fce29e6a5b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentSetNavGrid.cs",
+            "_guid": "5603e422c9b943c0a164e1583020a5f6",
+            "_checkSum": "8dbbca33643e60095cd889de007a41dd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentSetSettings.cs",
+            "_guid": "821fda805fb742d8b54137acabdb432e",
+            "_checkSum": "55d7eb4f8b53ecff4721dd36a6e5bcb6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentSetSpeed.cs",
+            "_guid": "9c867044f39142d087dadbf29da659c5",
+            "_checkSum": "0f93cf53798323bcf5f40b9849d9e098"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentSetTarget.cs",
+            "_guid": "e7b08b3e446844f2a47da9ea01907b7c",
+            "_checkSum": "93bbd5e7246300466587dea5da167ab7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentSteerAwayFromPosition.cs",
+            "_guid": "c369df2fc4dd43d18f6c5bdf0a5ea3ac",
+            "_checkSum": "ab604cc5a15d121cb0203227b1dff7c4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentSteerAwayFromTarget.cs",
+            "_guid": "0fbe9943d6a544ef8ed5fd582dee24f6",
+            "_checkSum": "778dabb12770369f0b44159a850da41c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentSteerHelper.cs",
+            "_guid": "206a410e37b14fe099516c927867dd5e",
+            "_checkSum": "77e655db18253d0fb0f79cdd8688bf72"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentSteerTowardsPosition.cs",
+            "_guid": "cf13ceae8e1c481cae85f15079a09d8e",
+            "_checkSum": "a51621c36abbfcad60cecbb729c50ab8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentSteerTowardsTarget.cs",
+            "_guid": "68b6937f728240dbb1a1dfdb98e4b7d2",
+            "_checkSum": "f8a8583e259d2db1d9ee965592838c3c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentStop.cs",
+            "_guid": "e5890146183f438aa2ece62f5983dc87",
+            "_checkSum": "6365c71878fee1a8f13764151a989ff9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/NavGridAgentTeleport.cs",
+            "_guid": "6bf1bdbf81cb47098a37f4ef2d18fa2d",
+            "_checkSum": "48c0873a0a15d95acaba7efc245eb976"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/Components/NavGridAgent.cs",
+            "_guid": "7283d74171ad4ef09b6ad3bc72346b1e",
+            "_checkSum": "d1cde9a0cd5c99d2bc1b01109be384ad"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Actions/Pathfinding/NavGridAgent/Components/NavGridAgentVariable.cs",
+            "_guid": "2222350be6a34f6ca71953e3f4762d44",
+            "_checkSum": "abc184e1961016f6e19814ab899bb7ec"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Editor/Actions/Editors/NavGrid/NavGridAgentEditor.cs",
+            "_guid": "a6f74999de7e4d719bd5cdf29214d055",
+            "_checkSum": "58d1ce0b921133a2c7f6cca71b2c0c4d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Editor/Actions/Editors/NavGrid/NavGridBakerEditor.cs",
+            "_guid": "88d97d7344304a54bd5a4139ab03b472",
+            "_checkSum": "360e5936764947842f2aa69126e8e67c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Editor/Actions/Editors/NavGrid/NavGridBakerEditor.uss",
+            "_guid": "a8d1fda0fc15dbf42beee64cf11df7f6",
+            "_checkSum": "80f8afe66d89c13e4d1e897315f2b63e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Editor/Actions/Editors/NavGrid/NavGridEditor.cs",
+            "_guid": "ea64d3fbf345407bbeb0768e0d59b50a",
+            "_checkSum": "dfe28670fcc8493bb4312490874635a4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Editor/Actions/Editors/NavGrid/NavGridEditor.uss",
+            "_guid": "5b33141567f84e4aa7192df10854d196",
+            "_checkSum": "2479c987d017eec6adc6e6e207a7e5d6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Editor/Actions/Editors/NavGrid/NavGridPreview.cs",
+            "_guid": "3e2f321746844666904783479c126e50",
+            "_checkSum": "dd22ffe05b348da288fb07d1615c6415"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361350548175
+}

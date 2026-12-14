@@ -1,0 +1,49 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.ambient-temperature-sensor",
+    "_displayName": "AmbientTemperatureSensor",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/AmbientTemperatureSensor"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Input System AmbientTemperatureSensor actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.AmbientTemperatureSensor.html",
+    "_icon": "InputSystem/AmbientTemperatureSensor",
+    "_tags": [
+        "Actions",
+        "InputSystem",
+        "Mobile"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/AmbientTemperatureSensor/Actions/AmbientTemperatureSensorGetAmbientTemperature.cs",
+            "_guid": "1f422b9cfd274d20ab8e09d9998beaea",
+            "_checkSum": "8d5c35311fe56e8a8a997417a26e66cc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/AmbientTemperatureSensor/Constants/AmbientTemperatureSensorCurrentValue.cs",
+            "_guid": "83c0b78d9410459bbb3c5a222b1a9e31",
+            "_checkSum": "b8b2786064fc68c86b9792937b260f9e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/AmbientTemperatureSensor/Variables/AmbientTemperatureSensor.cs",
+            "_guid": "d6d1c5b2dbe3405d847d06d555b08685",
+            "_checkSum": "8ff70391efec0ff26c5fe2a963f25577"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361464214750
+}

@@ -1,0 +1,128 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.line-renderer",
+    "_displayName": "Line Renderer",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions for the Line Renderer component.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/2022.3/Documentation/ScriptReference/LineRenderer.html",
+    "_icon": "Rendering/LineRenderer",
+    "_tags": [
+        "Actions",
+        "Render"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererBakeMesh.cs",
+            "_guid": "7241a4c08f02bfa41b46385bf3fd7a37",
+            "_checkSum": "d4693da19a1d30991403cb713641a6aa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererBakeMesh__Camera.cs",
+            "_guid": "d1cabf1c948d4c6469f82b4cf1021d57",
+            "_checkSum": "7c94dcb5fd65801a26882067cb4ebf25"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererGetPosition.cs",
+            "_guid": "2b749114f8caf1a4191d07a892eb0cd7",
+            "_checkSum": "04e1bf3b54e93182aed15d2b73070abc"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererGetPositionCount.cs",
+            "_guid": "182b489ea87cecd4e93aa37b64f8f805",
+            "_checkSum": "eeb30ba694559d25fa1a3b0864a52230"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererGetPositions.cs",
+            "_guid": "a6db0b5630b27d5409621cc04b1ef46e",
+            "_checkSum": "896492cbeba10196e024f6fc48802df3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererSetColorGradient.cs",
+            "_guid": "5d65c2fd66c823a488343595d7ce05af",
+            "_checkSum": "83634d09ea7d49bb25443f0ad6b55a34"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererSetEndColor.cs",
+            "_guid": "74e61bb982c417a48b7719f72879778e",
+            "_checkSum": "079f92d567d691a42d48752b72ff6e31"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererSetEndWidth.cs",
+            "_guid": "bb31568c0eb5a574cb6e6f71ff878f24",
+            "_checkSum": "23cd2174c6dadf7c7bc1af8c007eb893"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererSetLoop.cs",
+            "_guid": "9b9a86eb5ea405741ae72752e11f7ecb",
+            "_checkSum": "3360b3a1a7c75f730028587cf6ab519f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererSetPosition.cs",
+            "_guid": "3939b7e817ab555428a5ec3726b997b4",
+            "_checkSum": "8157e135dea0b9f7bb74819cab019b2f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererSetPositionCount.cs",
+            "_guid": "de3d0dd4e47217c4f94b335909a863ec",
+            "_checkSum": "24faf07c6732c39602eccc9e6c8b6c45"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererSetPositions.cs",
+            "_guid": "8a8504994e776e24c9d6a3002db2a431",
+            "_checkSum": "c3ebb3b5f1aff48f8d62b5f3c23a0a28"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererSetStartColor.cs",
+            "_guid": "7538e3459d4d1be469942432530f49cd",
+            "_checkSum": "96ea8a7a1f0a047f2e2798a0f9ed0ea5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererSetStartWidth.cs",
+            "_guid": "d69ad4313cc66404aa9bbaf659bf40eb",
+            "_checkSum": "18e5436dd7df572776fe44538ae48de1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererSetTextureScale.cs",
+            "_guid": "672491aedd74c6449b3a5dcff34c05f7",
+            "_checkSum": "457ee79ad38020c0e099bdd5370cefc2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererSetUseWorldSpace.cs",
+            "_guid": "7e286025dd94c7745b3c202b992753b3",
+            "_checkSum": "ec2bf73288426e6dd0da690bfcf7099d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererSetWidthCurve.cs",
+            "_guid": "ff0f8bd295498c648ad8e6edda385a12",
+            "_checkSum": "698ce4d52b0cd7aa1deb83271cc49664"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererSetWidthMultiplier.cs",
+            "_guid": "0858fdce1546e684c8389086aa05414b",
+            "_checkSum": "0aa694475aee2a56a08e01bc30d8ee00"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/LineRenderer/LineRendererSimplify.cs",
+            "_guid": "28fb79f87d9ecb045978fc5e550e927a",
+            "_checkSum": "d27a428f9c5bf90fa0836c786b2609cf"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361389542474
+}

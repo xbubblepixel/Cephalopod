@@ -1,0 +1,9 @@
+{
+    "name": "HutongGames.PlayMaker.HierarchyColumns.Editor",
+    "includePlatforms": [
+        "Editor"
+    ],
+    "defineConstraints": [
+        "UNITY_6000_6_OR_NEWER"
+    ]
+}

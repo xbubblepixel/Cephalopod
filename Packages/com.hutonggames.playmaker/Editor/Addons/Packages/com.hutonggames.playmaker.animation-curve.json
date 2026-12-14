@@ -1,0 +1,98 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.animation-curve",
+    "_displayName": "Animation Curve",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/AnimationCurve/Advanced"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to change animation curve settings at runtime.",
+    "_description": "In most cases animation curves setup at edit time. These actions allow you to get or set animation curve properties at runtime.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AnimationCurve.html",
+    "_icon": "Animation/AnimationCurve",
+    "_tags": [
+        "Actions",
+        "Animation"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/AnimationCurve/Advanced/AnimationCurveAddKey.cs",
+            "_guid": "54c32f886c1ceb649b2b5ec4321079e4",
+            "_checkSum": "3acf8ed12247fdf2f12f6017dc73f5b8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/AnimationCurve/Advanced/AnimationCurveClearKeys.cs",
+            "_guid": "9c82674fbf6e0384a8fadedafa18e3f3",
+            "_checkSum": "f1e0f91b3907e49859f2f98565eab53d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/AnimationCurve/Advanced/AnimationCurveConstant.cs",
+            "_guid": "49d3743ab71dbed4d9f43bdb39cebd43",
+            "_checkSum": "79f046231ce770338f6b720fc7f2499f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/AnimationCurve/Advanced/AnimationCurveCopyFrom.cs",
+            "_guid": "cde9120a07c6aba4192905e2c36a1ec0",
+            "_checkSum": "e9e910a428c184c98e5ca046f50e8894"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/AnimationCurve/Advanced/AnimationCurveGetKeys.cs",
+            "_guid": "ea5641337629ec9429b4edeb741218f0",
+            "_checkSum": "17e67323e0b25f434893a0d01b162438"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/AnimationCurve/Advanced/AnimationCurveGetLength.cs",
+            "_guid": "410dc37ebe9ddb2459f14725ecfb522c",
+            "_checkSum": "0798eb6b6af60b7b9cd2a3c631c84091"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/AnimationCurve/Advanced/AnimationCurveGetPostWrapMode.cs",
+            "_guid": "22e54355233b26d42b7969eb26dd1ad3",
+            "_checkSum": "f3ec731a1c5c75de743f61db398fe3e6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/AnimationCurve/Advanced/AnimationCurveGetPreWrapMode.cs",
+            "_guid": "96a3724bc2c0bb54ead3f5f925d05986",
+            "_checkSum": "f5926eb9023045029bfdf6f01dc33704"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/AnimationCurve/Advanced/AnimationCurveRemoveKey.cs",
+            "_guid": "6332b1801921076459ce433077d42e4a",
+            "_checkSum": "6418dc7cd08b66efa20310093396a2d9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/AnimationCurve/Advanced/AnimationCurveSetKeys.cs",
+            "_guid": "1e457aeee3e31444996771a819b70a0b",
+            "_checkSum": "90274c70397d902acf5b27bb8ac3cca4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/AnimationCurve/Advanced/AnimationCurveSetPostWrapMode.cs",
+            "_guid": "84e7553b4adddb44f8e1b21e7ca9aa2c",
+            "_checkSum": "147068582ea1968067167f59175336ae"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/AnimationCurve/Advanced/AnimationCurveSetPreWrapMode.cs",
+            "_guid": "cb9478c65d7179840b8b0020346c2b46",
+            "_checkSum": "95d794c54f8aaedb89ccca15b93edd80"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/AnimationCurve/Advanced/AnimationCurveSmoothTangents.cs",
+            "_guid": "5dca7be89ffb422448388e46af221532",
+            "_checkSum": "12c2429ff49a1119549e6e9bede220c7"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361477073242
+}

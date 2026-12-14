@@ -1,0 +1,492 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.video-player",
+    "_displayName": "Video Player",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions to control a Video Player component.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Video.VideoPlayer.html",
+    "_icon": "Video/VideoPlayer",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerClockResyncOccurred.cs",
+            "_guid": "6a3ae5c41524a4c48be04b75959a114e",
+            "_checkSum": "c7622aa48254aaea94c46961f36db6e2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerEnableAudioTrack.cs",
+            "_guid": "87620ca0cec3b154986d018c5629032c",
+            "_checkSum": "4d34070b0758e824a05699d4a98ee1f4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerErrorReceived.cs",
+            "_guid": "150f254f720804f42bdc2a2670710d9b",
+            "_checkSum": "2615226645950ce6ce6cff03477c4980"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerFrameDropped.cs",
+            "_guid": "15b74fdeb83ef7e4e8557a77d5c74400",
+            "_checkSum": "06d30684764aa9d1b4170c378db1d86e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerFrameReady.cs",
+            "_guid": "8b92793637d003d4c8cd398a7b984965",
+            "_checkSum": "3f88d17d0ab99197a3429ce757b4d8f5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetAspectRatio.cs",
+            "_guid": "c48760673649fa4489c3c7fe36517147",
+            "_checkSum": "a0c7e4600d97d2f16a7aa7adff78b783"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetAudioChannelCount.cs",
+            "_guid": "f8ce936f083c1fc4d8cd8f0ae782cc1e",
+            "_checkSum": "767022a9c0189550e5209f8738507980"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetAudioLanguageCode.cs",
+            "_guid": "1fd72626a7999db428602ba0ca17ada8",
+            "_checkSum": "ec9788ef970f228639a2a3117b2d0fa6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetAudioOutputMode.cs",
+            "_guid": "e405d26e450c29b4e86c8767df60e339",
+            "_checkSum": "893562193acb1ca35e5e840b9c11a62f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetAudioSampleRate.cs",
+            "_guid": "9e74d5b3f234be747a9e46e50c57f622",
+            "_checkSum": "9cb8c76ade980f6f183b912b3f6f080e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetAudioTrackCount.cs",
+            "_guid": "71f2d096d29bd6247b44e5c352937ead",
+            "_checkSum": "1a220f3cd945d96a3bfd726e9db088a5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetCanSetDirectAudioVolume.cs",
+            "_guid": "9a090a48ceb435f459b8c65b5af6061a",
+            "_checkSum": "91536e49b65bb54eeb6f8f348372961a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetCanSetPlaybackSpeed.cs",
+            "_guid": "df5e506ae11267c469111502524e8a5a",
+            "_checkSum": "f559ba056cb7605f90397b2996297928"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetCanSetSkipOnDrop.cs",
+            "_guid": "3f3302859c41ace4cb8e6b50ea93cd8e",
+            "_checkSum": "502da139b7c0c601ef53288ddb1f9eaf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetCanSetTime.cs",
+            "_guid": "ca89aec0dfef9df4b8b3a5612800d728",
+            "_checkSum": "8f85de4658fbc525bff9ab56836d8635"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetCanSetTimeUpdateMode.cs",
+            "_guid": "c3b09c415368efb4f8cdfd7ec78402ca",
+            "_checkSum": "7257ae7c61119c33c4f1c1d7011f197c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetCanStep.cs",
+            "_guid": "dcd248af14c12234fb12c2651e1391e1",
+            "_checkSum": "ab50c9330ba41d905a98a4b982b9dee6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetClip.cs",
+            "_guid": "de0f86d57d50db14d921a06f57bbb5c0",
+            "_checkSum": "a3c4aa6b1b9aeaa86ee0d946e263b6e8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetClockTime.cs",
+            "_guid": "7d7f4f63ef22c7343a78060004935b07",
+            "_checkSum": "5c554fc1728ca13e97a60b4479da9e26"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetControlledAudioTrackCount.cs",
+            "_guid": "5dfb1bd35b9ea08428514c85c41330f1",
+            "_checkSum": "f6702f79766ca8f746621cfd54aa8050"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetControlledAudioTrackMaxCount.cs",
+            "_guid": "c0ae3d99724558148b1c9d3554b735cd",
+            "_checkSum": "585c8ca9a003f7d3798c8eb55f4e7af7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetDirectAudioMute.cs",
+            "_guid": "69a65323475798c41a074a919e0fc8b3",
+            "_checkSum": "367bf1e1961e14da1b18283e39d981fb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetDirectAudioVolume.cs",
+            "_guid": "bba908838d8d2e248b125ee5bbf103d6",
+            "_checkSum": "401576debd5beb8a810a0dedd7b11a4a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetExternalReferenceTime.cs",
+            "_guid": "5053f147dd84c064493180c7d0cec0d1",
+            "_checkSum": "cd5de21038a7292c581b11f8d0597ead"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetFrame.cs",
+            "_guid": "fc2a8ac529df53a4fa17397dde5264ae",
+            "_checkSum": "07b41704a83d1242814341c976376565"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetFrameCount.cs",
+            "_guid": "56650db414920c747b63d5308da0cafe",
+            "_checkSum": "b2e0ff13e823de7fb4d1c79e2bdee776"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetFrameRate.cs",
+            "_guid": "95493e8ce6e3c8447a5121aa18e7c71b",
+            "_checkSum": "749e7c8106fd869de067490f36b3e2c1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetHeight.cs",
+            "_guid": "81a94ed3166406d47b9fb8d8c06b9dd9",
+            "_checkSum": "eecfc5c6cecaad930b66e352224eec2e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetIsLooping.cs",
+            "_guid": "026865e9c25730746807502ab1d90484",
+            "_checkSum": "b1c2cb595f7819dcc4af1c28d0fa1992"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetIsPaused.cs",
+            "_guid": "2b8f6d15ac1bc2f4f9750e0a971341d7",
+            "_checkSum": "a0bdc036de153ece2283efdfe3c3570c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetIsPlaying.cs",
+            "_guid": "51f749cf7bbd5d0478d3dc4f4c992cc6",
+            "_checkSum": "58c532b67d7068dce94d54e4939ac42d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetIsPrepared.cs",
+            "_guid": "160ce3f8fb103be4aa36fa8ba363b4d4",
+            "_checkSum": "c89fe64ce0e441a432b133abcbe1d288"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetLength.cs",
+            "_guid": "f2b294782fc553644b0d2802cd3cff5f",
+            "_checkSum": "8bac8b6ef8bf12fc2df99a8ff4580901"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetPixelAspectRatioDenominator.cs",
+            "_guid": "754d88a26a558a14f8887c13a9f738df",
+            "_checkSum": "274421a9387eb559e5fc2c82ef85985e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetPixelAspectRatioNumerator.cs",
+            "_guid": "0857d3b6104ecc142b45c86c32d82aa7",
+            "_checkSum": "417545c19460908c4b577b96f323ad9a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetPlaybackSpeed.cs",
+            "_guid": "59b891214266ea4479bad23f93600fc4",
+            "_checkSum": "b3a76156b5bc17978d695621c4499cfa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetPlayOnAwake.cs",
+            "_guid": "66812f07be58b08458585dd652072a33",
+            "_checkSum": "43a65bf362612c66410c3d11ae23c293"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetRenderMode.cs",
+            "_guid": "a0e4ac19e8024f0458adb6e4321474ac",
+            "_checkSum": "ebbcb1d5f5eac2c9b83cc7794966900a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetSendFrameReadyEvents.cs",
+            "_guid": "5f8b9e205dba96349a9c63fd26cfbb07",
+            "_checkSum": "86ab6e072d22b55e943b214acfc14ec1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetSkipOnDrop.cs",
+            "_guid": "46ecc6ffbe44a2f4c95bcaef89fc6733",
+            "_checkSum": "243b8a79f7c83732114f5966bcfc765a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetSource.cs",
+            "_guid": "eb543c48725a16d45a461cb6b7205bed",
+            "_checkSum": "f8b2568667fa61d579e9328768643015"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetTargetAudioSource.cs",
+            "_guid": "c185a1d0e8a0ad049a54b678ce4c8532",
+            "_checkSum": "20d3dbbaab4b36b84300ac4903e73d27"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetTargetCamera.cs",
+            "_guid": "02223cd7fff39be4b88f9a3600cd6b40",
+            "_checkSum": "a91eadf4c31342d1f5d88b6f9c1ebbf8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetTargetCamera3DLayout.cs",
+            "_guid": "e9486fda5ab19914cb46bbfd6ad29a72",
+            "_checkSum": "5cbf31dcee65bc74b42881b1a7e16f3f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetTargetCameraAlpha.cs",
+            "_guid": "ae21785fbc5af2e4f89342b383ddea60",
+            "_checkSum": "42b98fc7313806465c6f4dc543137399"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetTargetMaterialProperty.cs",
+            "_guid": "476569a15842cc7449154d270b5a6969",
+            "_checkSum": "990562e9181f35c115e84503e0672745"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetTargetMaterialRenderer.cs",
+            "_guid": "b3883e348e2c6d242b2b24aff7d9505f",
+            "_checkSum": "1386781ec98f6f5a478f6cad0b448e78"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetTargetTexture.cs",
+            "_guid": "7145d27965ecc124fbbef749ab805e78",
+            "_checkSum": "6ee2c6bb6804cf35014cae7142285e3e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetTexture.cs",
+            "_guid": "a1c7954e75b70064fb16cad0faa6fd28",
+            "_checkSum": "8ade03dd865ce09b30230d04f34663f3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetTime.cs",
+            "_guid": "2c8edfaf41b17ed4ea02474813b07f43",
+            "_checkSum": "7814ad663df265ae8a8f672c40b5b897"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetTimeReference.cs",
+            "_guid": "e33ffb65dfae05f4a802cffcb6706f25",
+            "_checkSum": "f33584201e3bf9d6a1fb1f1cb20e658b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetTimeUpdateMode.cs",
+            "_guid": "dfd49969fc3a78242854c1d3e0615ae8",
+            "_checkSum": "34e1a3b05ce29094555109c5f465d1e8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetUrl.cs",
+            "_guid": "f034add08366efb418a0b998eb60c070",
+            "_checkSum": "ea94ca938fb7836131359cf0b27febc9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetWaitForFirstFrame.cs",
+            "_guid": "3b1e977c2cffde84e910cd09344890fd",
+            "_checkSum": "d17f322c076468cefddb7df8107a5bc6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerGetWidth.cs",
+            "_guid": "b20f41bf6ae350140b9df2d8f7498284",
+            "_checkSum": "055f61f9e6ae820464a66060d109862b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerIsAudioTrackEnabled.cs",
+            "_guid": "d34e8195fd3db5e4cb51c97e634582d5",
+            "_checkSum": "3b2bd3875823f4a9e3480a632ff25e81"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerLoopPointReached.cs",
+            "_guid": "ff8b0a03c77a1b84b81bc5348b86abb6",
+            "_checkSum": "cb21b7d832c7b45ec245826c97722db1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerPause.cs",
+            "_guid": "a1338d573b088714ba26c6f43bf35df4",
+            "_checkSum": "c32f2f07b9cd3df98d6731d9560efad9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerPlay.cs",
+            "_guid": "4f90d07bcc2a91e4996a9fe83d4475d7",
+            "_checkSum": "623a9cecbc9ae3665e2298a2a443f1a4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerPrepare.cs",
+            "_guid": "815237ebd7ef0c64c8a389ef7a5a869e",
+            "_checkSum": "b3de4c95ae296ad16093a89d41c1d7a3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerPrepareCompleted.cs",
+            "_guid": "48021bf075ffe3a4c876ef23ba8ecb28",
+            "_checkSum": "476918f78d1f229de01b167954975d5b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSeekCompleted.cs",
+            "_guid": "db4f20b58d7ab194a82f9ef82e2f2b48",
+            "_checkSum": "ffa76b918a8d92ecdb82abf2000a0451"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetAspectRatio.cs",
+            "_guid": "486f23b5c5b7afe44808f4e053ed4ca2",
+            "_checkSum": "0a536c3d5c705733e9653bbbc753dece"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetAudioOutputMode.cs",
+            "_guid": "1813e79e9721b044ab589bc374329981",
+            "_checkSum": "610c2e8e6c004e957d2ece98fd5e8f4b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetClip.cs",
+            "_guid": "9a2fa579c16aa2d4db059dc88fecff43",
+            "_checkSum": "58618755959ac822e9dfda34fe7c3e44"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetControlledAudioTrackCount.cs",
+            "_guid": "f5719d24e91fe824c9027c4f5b0ddcb1",
+            "_checkSum": "1a39e4336f71434993cf83b94ca46db1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetDirectAudioMute.cs",
+            "_guid": "8c491f698ea430b4599ba0eaa53588f3",
+            "_checkSum": "e150f46f545742942d4d4d7c9321044c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetDirectAudioVolume.cs",
+            "_guid": "3763fcd1692e07d46a5f0a854bc83b50",
+            "_checkSum": "93b978e9a563c832e2d627ce85bdb7a8"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetExternalReferenceTime.cs",
+            "_guid": "217826c59e614874a80035ac2b57b254",
+            "_checkSum": "82864a64e463c446200c6770c87fabda"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetFrame.cs",
+            "_guid": "395193427b50bfc4fa9e99382a7183df",
+            "_checkSum": "a01073de608ad87be89c9857fc18251e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetIsLooping.cs",
+            "_guid": "f831ca3a90fc07a4593891c01edcfc98",
+            "_checkSum": "d2a128536a1267ec57640aa6e660f1db"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetPlaybackSpeed.cs",
+            "_guid": "77847c6e0df472f4cb9c4ef290b82d7c",
+            "_checkSum": "72f15a2ee695c9284a686a1528d58514"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetPlayOnAwake.cs",
+            "_guid": "459a254f9a4ea94419bd06b7dda515d0",
+            "_checkSum": "bed632bfdbd1cef78cb0a9a6328c87bd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetRenderMode.cs",
+            "_guid": "b4b72465a7a9acb4f9b24e0f8250fdad",
+            "_checkSum": "55b2353fd0e4a6ce9eb8864fd6070e55"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetSendFrameReadyEvents.cs",
+            "_guid": "ddf0addf6638f9a459501331cef1e34b",
+            "_checkSum": "129f5e8b108db3f5965be071ebcf39d0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetSkipOnDrop.cs",
+            "_guid": "faa23b6610026a44fbadb8523f591810",
+            "_checkSum": "ba42c6b67884f8d16454f21853fe2348"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetSource.cs",
+            "_guid": "c8302cd73ff854c47a272feadc0ae366",
+            "_checkSum": "6f0d02aefc829143d4a0b4ff2f59e659"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetTargetAudioSource.cs",
+            "_guid": "1d96e86957820f6418cc9b5bda9bcc74",
+            "_checkSum": "e3e404be0c79d3f44948a4e73cacfc3a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetTargetCamera.cs",
+            "_guid": "e54ae655ad3671f4da86b9e8206cb0f0",
+            "_checkSum": "ba8ae20f8ec7fdf96d1619a20cfe3549"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetTargetCamera3DLayout.cs",
+            "_guid": "39bd4d3a04f2bdf408dd47a5d01eb49e",
+            "_checkSum": "6d7bd6c086ab4add1c6fc20c721d6b17"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetTargetCameraAlpha.cs",
+            "_guid": "f6987a591ae3ea947a3527175c969693",
+            "_checkSum": "03aa90d1f5cac6d0812397f750c6a0a1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetTargetMaterialProperty.cs",
+            "_guid": "9ef40347fc075734db6350f18bcf2058",
+            "_checkSum": "acdbd754a24a35abf3316330361429c4"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetTargetMaterialRenderer.cs",
+            "_guid": "92d8cf887e6fa8747bcbfe79bdb543ec",
+            "_checkSum": "3e34b72a180fba3fa2de912ef6726bd5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetTargetTexture.cs",
+            "_guid": "b00b07c862f3674489499dfe3a81fd7c",
+            "_checkSum": "e15c7832b39069d3c395393f0317c465"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetTime.cs",
+            "_guid": "9e0ec987c09a8124d87d056452a96a93",
+            "_checkSum": "bfbb9ed2893e0cafcfa28c58c1757b89"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetTimeReference.cs",
+            "_guid": "6ab1b560907fc4c4fb3505029efa7ba6",
+            "_checkSum": "2cf90e365de24dcbd11b8b693efd45d0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetTimeUpdateMode.cs",
+            "_guid": "8d4271f3e877f124b9c9d81d470634e3",
+            "_checkSum": "d0da6b6f468a413c499bb71912d00156"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetUrl.cs",
+            "_guid": "aae91e776437d6841a101ad06d603b70",
+            "_checkSum": "4d19a0072caefe40b177ec407811d99d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerSetWaitForFirstFrame.cs",
+            "_guid": "a2f9f5ab7880f5441bb2c81e675b7441",
+            "_checkSum": "e59c250c2da60e2529c0c6bd5979052b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerStarted.cs",
+            "_guid": "46c2be5221fb5434a8d38e0faef014c7",
+            "_checkSum": "a52c12811589ab41cb6bb906cfc6c3ac"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerStepForward.cs",
+            "_guid": "d9cfe05199710854ab36fe610824a1e8",
+            "_checkSum": "8277a632b5b874e6abc8a3e651017f49"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Video/VideoPlayer/VideoPlayerStop.cs",
+            "_guid": "57fd9b8e930353540900ec079f3f08b6",
+            "_checkSum": "45c57084eb211e8b25fb6b3505ad5d4d"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361596708123
+}

@@ -1,0 +1,258 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.animator-advanced",
+    "_displayName": "Animator Advanced Actions",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Less used animator actions.",
+    "_description": "These include actions used to get properties normally set at edit time.\n\nNote: This package includes Id/Hash variants of actions that are more performant, but the built-in actions include optimizations to cache Id/Hash values, so the performance difference is probably not critical.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/Animator.html",
+    "_icon": "Animation/Animator",
+    "_tags": [
+        "Actions",
+        "Animation"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorApplyBuiltinRootMotion.cs",
+            "_guid": "d0044118b4efad5489f380c0259b78e5",
+            "_checkSum": "81374e27c6975b593fa511a5f71b5528"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorCrossFadeInFixedTime__Hash.cs",
+            "_guid": "cd12174796f97f847b328ff282d64df9",
+            "_checkSum": "3de2d05356c45b46d56a450fa12e9dd3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorCrossFade__Hash.cs",
+            "_guid": "6eec89fdf01f528448a7a19a365ef8db",
+            "_checkSum": "87848f0bf7aa26fc92d8dcfa73daa222"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetApplyRootMotion.cs",
+            "_guid": "b270316c1ad42344da7fbad70a994288",
+            "_checkSum": "f361fd608ac1875018f13c85ea8b8eab"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetBool__Id.cs",
+            "_guid": "4552c76b1e3c97c4084df52db1457204",
+            "_checkSum": "aaf065972e8017d1951eee2531f5a381"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetCullingMode.cs",
+            "_guid": "ccaa7111a27c8074a9a3842fe44357a5",
+            "_checkSum": "450331ecc4eab5b0c4d8415430ee455d"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetFireEvents.cs",
+            "_guid": "70a310408f2e9b14cb5f494df9f4ebe8",
+            "_checkSum": "8a522d03ed093be9c8bc593d1a3113e1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetFloat__Id.cs",
+            "_guid": "841e79ce76313ad4f8bb7347b4d599fb",
+            "_checkSum": "eafdd2c42811886de3cadafb816c710f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetGravityWeight.cs",
+            "_guid": "c33c999c8ebaf1449bf3a94112ff411d",
+            "_checkSum": "3de8e7d9d2405764a5005dd93da79f4b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetHasBoundPlayables.cs",
+            "_guid": "38799aa849ba12f4cb3c271e5f3772de",
+            "_checkSum": "1583ba3f1fb0b0e083bebfee15be7cd1"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetHasRootMotion.cs",
+            "_guid": "cd7dae96ef94d2945bd04ae6cc313ad7",
+            "_checkSum": "50035c59776d5acfeb4c2058854e8847"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetHasTransformHierarchy.cs",
+            "_guid": "b4267b108c7cdff4b98d77571955594c",
+            "_checkSum": "f7263e1c8d9d9b9573b941240fb655cf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetInteger__Id.cs",
+            "_guid": "afb43ec7526492a4ba45b5ebe7ac6ffd",
+            "_checkSum": "ce2140c68f274084e03d9b9b907cadfe"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetIsHuman.cs",
+            "_guid": "dcce31cac7d52514a92deab344c53066",
+            "_checkSum": "8850f3e3453c6c892e6eafc6bdc3744e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetIsInitialized.cs",
+            "_guid": "7f61fcb5b30b1ea4194e9e1b3822b205",
+            "_checkSum": "3630ae64db11912a6b4ef44d3054a187"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetIsOptimizable.cs",
+            "_guid": "bec5bd9b5636e2349957d90ebca0fa88",
+            "_checkSum": "4128b51cfcbb03d6858635b7a507fde5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetKeepAnimatorStateOnDisable.cs",
+            "_guid": "b3b65ad42ee72ab468093ab0f9a0c68d",
+            "_checkSum": "970364a0948f09544ad29ec1a7faaec6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetLayerCount.cs",
+            "_guid": "33033b42eb62bdf41bfb57f67cedc9d3",
+            "_checkSum": "b7e855b8c127e761d3d580089105b865"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetLayerIndex.cs",
+            "_guid": "debf88a18520fcc46bda46f530e757ab",
+            "_checkSum": "be420eaa195bfdedf3293b92323a284e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetLayerName.cs",
+            "_guid": "cf12d1de31984fc449d477b203999584",
+            "_checkSum": "719678706ae6b7615653004ff2d4a31f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetLayersAffectMassCenter.cs",
+            "_guid": "176a2840615445f469785597168b61f6",
+            "_checkSum": "d9ed510b65be9795a10a12cfc91d54d0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetLayerWeight.cs",
+            "_guid": "37a430cf496a604438e3e8c789a28eab",
+            "_checkSum": "3f2f99f4e3a2b0747f682d64a1299084"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetLogWarnings.cs",
+            "_guid": "127a14c79b8273c41883ae1f4c292a3b",
+            "_checkSum": "846aa00015ab31593a3c02d1a572f741"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetParameterCount.cs",
+            "_guid": "90860d0b92917794e96c487bc2e735a6",
+            "_checkSum": "df249247af6bd2663471ae307a1b28f2"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetParameters.cs",
+            "_guid": "2285df5f5271fb74b8d0d3e50b09e257",
+            "_checkSum": "4152958cb6d5d8c3de276edd39012766"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetRuntimeAnimatorController.cs",
+            "_guid": "f9c6e5ac34e913642b789e0d48f49759",
+            "_checkSum": "c9ef4bc9ff5f375144ff0c3b39e96060"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetStabilizeFeet.cs",
+            "_guid": "d1110ec95fa051241b61b88aaa7d1ce1",
+            "_checkSum": "516071235f27f2eb54b111c15ae6d02f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetUpdateMode.cs",
+            "_guid": "496900f7e47df4a4491bd6eaf816b6ed",
+            "_checkSum": "fdc70067cfbe1e34264878dbdb9e6b10"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorGetWriteDefaultValuesOnDisable.cs",
+            "_guid": "913edfdc852105c4fb4d2c4fd4b456fd",
+            "_checkSum": "53127a00e7a64b0760ac475a008928de"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorIsParameterControlledByCurve.cs",
+            "_guid": "9afaeb078d8e8df4c90245c1aa7606a1",
+            "_checkSum": "12cfc4a35e5b33f0e33b9456d176329e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorIsParameterControlledByCurve__Id.cs",
+            "_guid": "0ce38f27f4ba00c4180de97ad1079ab3",
+            "_checkSum": "4edbad6a8d6c3604c3453d72ed84412a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorPlayInFixedTime__Hash.cs",
+            "_guid": "496442a2c6b43ae41a6c86af4b0d56b1",
+            "_checkSum": "ad06726a39f4d0f42a3f33e0f60e11b7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorPlay__Hash.cs",
+            "_guid": "d03fd9405f1b85c45b585022a480f7a9",
+            "_checkSum": "51f3241a14f0ef67b1d43f6bf33fc32a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorResetTrigger__Id.cs",
+            "_guid": "c21d8e5e99ad7ce47b6e1219708d0420",
+            "_checkSum": "c5cb83f019cdb3577d829467e854cef3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorSetApplyRootMotion.cs",
+            "_guid": "efb95263ed24cb644b7f6f6901d36826",
+            "_checkSum": "4bbe62ccf80407eed13ae2214eb27f2e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorSetBool__Id.cs",
+            "_guid": "e36321bc3f19f064cb1544c9e0f0a3b3",
+            "_checkSum": "c261aa24f5dc10aef8072be608dcc90c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorSetCullingMode.cs",
+            "_guid": "85df545d75f3bfe4ea409a9023832c66",
+            "_checkSum": "8c96231ee5c45de2ea82d7ccdb82f5eb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorSetFloatWithDamping__Id.cs",
+            "_guid": "bca1a34672d65eb49b361d955d0b1b5b",
+            "_checkSum": "1b6bb903a7377ddf3c948020d6def8fe"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorSetFloat__Id.cs",
+            "_guid": "9f3fb2d113844db4abf48f49557b64e1",
+            "_checkSum": "a4b41174c06b87bd3597024256f636e3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorSetInteger__Id.cs",
+            "_guid": "c44ef44605bd25544ad2df701dfe3d04",
+            "_checkSum": "257c588f8e948b5dc824b9e09ef7b2f0"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorSetLogWarnings.cs",
+            "_guid": "2ed6b3777a8b10148bc5c79ed3d0a060",
+            "_checkSum": "fdf18f1f3aed4e3b52e84df2b43cdd56"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorSetRuntimeAnimatorController.cs",
+            "_guid": "bab132dfb9f186846978afb357dc2c15",
+            "_checkSum": "10b57362fe2373e59a2eaf0ab34b7128"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorSetTrigger__Id.cs",
+            "_guid": "4905e835cc4aeb44daa441342144d259",
+            "_checkSum": "e9c74786cad57ba7c8b9f5683b691fbf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorStringToHash.cs",
+            "_guid": "39ac6f0f3adb9e44bb57f75b1e43267d",
+            "_checkSum": "6f7a759eca634a9475fce539ebd22147"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animator/Advanced/AnimatorUpdate.cs",
+            "_guid": "5c74ccf9d80169c4c85f77216098a71b",
+            "_checkSum": "2cc5a1978b0783ccee5dc07521cc8410"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361267698391
+}

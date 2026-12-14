@@ -1,0 +1,82 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.texture-streaming",
+    "_displayName": "Texture Streaming",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Streaming"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Access Texture streaming information.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/2022.3/Documentation/ScriptReference/Texture.html",
+    "_icon": "Rendering/Texture",
+    "_tags": [
+        "Actions"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Streaming/TextureGetStreamingMipmapUploadCount.cs",
+            "_guid": "1d576f5783b62c5438c6ea9bf49da9d5",
+            "_checkSum": "c7f068197e9e0c6151ded2034ffd1c31"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Streaming/TextureGetStreamingRendererCount.cs",
+            "_guid": "3e6cdde780dff684c86158b1f77f29ac",
+            "_checkSum": "10a5af7307a63e087d4ebca793c3f048"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Streaming/TextureGetStreamingTextureCount.cs",
+            "_guid": "c504d3b7f3dc6554a9cc6c7a4de8b533",
+            "_checkSum": "e6fc2a92e4ae842593cb90358bc787aa"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Streaming/TextureGetStreamingTextureDiscardUnusedMips.cs",
+            "_guid": "c068f1b1a5f93354585c21b438231025",
+            "_checkSum": "eb601485aa9386689a6f4c5f3472668e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Streaming/TextureGetStreamingTextureForceLoadAll.cs",
+            "_guid": "644bfb8fa1dd422408480768f8ea343d",
+            "_checkSum": "c071b431afb2ca35728aa893f9619f4a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Streaming/TextureGetStreamingTextureLoadingCount.cs",
+            "_guid": "76855035cfc346949aa60d6f8ab137bc",
+            "_checkSum": "a3aaf4d1011c821200e2061cd24ab47b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Streaming/TextureGetStreamingTexturePendingLoadCount.cs",
+            "_guid": "707119616a55bf7488e0663f45a4c3d7",
+            "_checkSum": "275bda52683f924ed97c943e8affe154"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Streaming/TextureSetStreamingTextureDiscardUnusedMips.cs",
+            "_guid": "3b0ef1b5b7e79cd479acdaa74df6159b",
+            "_checkSum": "5bdacd1480ac9600f8ec50a756931cc3"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Streaming/TextureSetStreamingTextureForceLoadAll.cs",
+            "_guid": "b0e1bbc713cd364488445eb2cef30fcb",
+            "_checkSum": "708326c857bc18010d1adf8faef97d8f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Texture/Streaming/TextureSetStreamingTextureMaterialDebugProperties.cs",
+            "_guid": "3335f7b3cf3c23a459b388be25c518eb",
+            "_checkSum": "3ab8ccb5f5fc74bb04c5b036230769da"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361675470909
+}

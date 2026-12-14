@@ -1,0 +1,88 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.mesh-basic",
+    "_displayName": "Mesh (Basic)",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Actions for working with Meshes.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Documentation/ScriptReference/Mesh.html",
+    "_icon": "Rendering/Mesh",
+    "_tags": [
+        "Actions",
+        "Render"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/MeshClear.cs",
+            "_guid": "b71c2de200591e94aa07fabfedca90bb",
+            "_checkSum": "4061fa85e885047a97296b153cf37e86"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/MeshFilterGetMesh.cs",
+            "_guid": "1cb864adb8b9459ab205f885484b73e6",
+            "_checkSum": "3a5c3dc2e7f24c2d8f91bdbb31a2e972"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/MeshFilterGetSharedMesh.cs",
+            "_guid": "9d64c27ff8b744e4e86763967541ca58",
+            "_checkSum": "028304cd6ee938401e5aab57be12f515"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/MeshGetBounds.cs",
+            "_guid": "15b863bc8a415b9478207fdc3612c65b",
+            "_checkSum": "153f37c2e93245f6eb27e6e3d15b53e7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/MeshGetColors.cs",
+            "_guid": "7d73e4ebea350db46ad8f47ee065bdbd",
+            "_checkSum": "c08cdb1b8d49a0588c1f5bf2755c5c8f"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/MeshGetColors32.cs",
+            "_guid": "e559375434d20c94e926ee477f5dd393",
+            "_checkSum": "d6d108ae1f20d1dc4ba47b6bc8e97a9e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/MeshGetNormals.cs",
+            "_guid": "398e6bebbdc5f71429ce147ebe17a3d2",
+            "_checkSum": "fa4c8d50578491a2e751d2f49610adca"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/MeshGetSubMeshCount.cs",
+            "_guid": "8045df08c80e2ff4096f301d969c1da2",
+            "_checkSum": "0236d5a1bc9e235d65d6ee3d92f7789c"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/MeshGetTangents.cs",
+            "_guid": "be4ce977cb0563441aa0f96c4d084b01",
+            "_checkSum": "8fd73bbafcda95147514fc92b7d221ce"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/MeshGetTriangles.cs",
+            "_guid": "db6b82cc08312194e80ede30d4f84e1f",
+            "_checkSum": "b3b04b403546bc6bcaa1b99f1dbe1876"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Core/Actions/Mesh/MeshGetVertices.cs",
+            "_guid": "461761ff3885eec40ab7d67e9bc4f7b7",
+            "_checkSum": "323f4e932703d0245dcdc89e7b7c6188"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361309112437
+}

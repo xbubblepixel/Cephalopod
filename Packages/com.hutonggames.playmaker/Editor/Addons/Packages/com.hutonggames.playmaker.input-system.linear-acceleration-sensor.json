@@ -1,0 +1,49 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.input-system.linear-acceleration-sensor",
+    "_displayName": "LinearAccelerationSensor",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/LinearAccelerationSensor"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "Input System LinearAccelerationSensor actions.",
+    "_description": "",
+    "_helpUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.12/api/UnityEngine.InputSystem.LinearAccelerationSensor.html",
+    "_icon": "InputSystem/LinearAccelerationSensor",
+    "_tags": [
+        "Actions",
+        "InputSystem",
+        "Mobile"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/LinearAccelerationSensor/Actions/LinearAccelerationSensorGetAcceleration.cs",
+            "_guid": "35d9288969f9402ebb0a857ce47e4431",
+            "_checkSum": "6b4c0119c42ab6c0b4f8c24bcf145502"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/LinearAccelerationSensor/Constants/LinearAccelerationSensorCurrentValue.cs",
+            "_guid": "7143d7bbb1854459af9e3b50ecd018d7",
+            "_checkSum": "5efb832e9b212f59b495e8f6b223fae7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/InputSystem/LinearAccelerationSensor/Variables/LinearAccelerationSensor.cs",
+            "_guid": "9c7f5a22294743b3b8b01564468a417c",
+            "_checkSum": "88c0bdd162f928c93ff6b2266af8b2b1"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361348518304
+}

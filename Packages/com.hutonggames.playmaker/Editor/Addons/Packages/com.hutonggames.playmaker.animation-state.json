@@ -1,0 +1,158 @@
+{
+    "_version": 6,
+    "_name": "com.hutonggames.playmaker.animation-state",
+    "_displayName": "Animation State",
+    "_packageVersion": "1.0.0",
+    "_releaseNotes": "",
+    "_sourcePaths": [
+        "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState"
+    ],
+    "_dependencies": [],
+    "_upmDependencies": [],
+    "_upmPackageRequirements": [],
+    "_minimumUnityVersion": "",
+    "_summary": "The AnimationState gives full control over animation blending.",
+    "_description": "In most cases the Animation interface is sufficient and easier to use. Use the AnimationState if you need full control over the animation blending any playback process.",
+    "_helpUrl": "https://docs.unity3d.com/ScriptReference/AnimationState.html",
+    "_icon": "Animation/AnimationState",
+    "_tags": [
+        "Actions",
+        "Animation"
+    ],
+    "_requiresTmpEssentials": false,
+    "_order": 0,
+    "_unityVersion": "6000.0.58f2",
+    "_files": [
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateAddMixingTransform.cs",
+            "_guid": "43357a836e379f749b4d26c3fd10aa8f",
+            "_checkSum": "62ef6ea57f7c8cb4b5b66cdbb2bf4d84"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateAddMixingTransform__Recursive.cs",
+            "_guid": "99b6266f0b77dfa4a87a6a618c317baa",
+            "_checkSum": "ccc282a59125d554dc9506e3ae2d0336"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateGetBlendMode.cs",
+            "_guid": "388b084f8cb405046b12ab6294bb432a",
+            "_checkSum": "fbfe52c6ae95a105301e799a800a50b5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateGetClip.cs",
+            "_guid": "b009863d061e54b4e95c29cfa1e062d8",
+            "_checkSum": "10cf3442247a2065e4af2deadea7f4c5"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateGetEnabled.cs",
+            "_guid": "0c4cc93994b4098438e69dc327f65116",
+            "_checkSum": "fb05e3af971089d9201fba4440d02075"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateGetLayer.cs",
+            "_guid": "f14075f96c962da4b97af23d78c2c63c",
+            "_checkSum": "5beb8b750847748cdb205e486f5c0e30"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateGetLength.cs",
+            "_guid": "669c5b63ce667d342b877bd5650cb610",
+            "_checkSum": "f419fd98ddcb6f2e2e082f08a3fb699a"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateGetName.cs",
+            "_guid": "daa68395fa54f4c458218bb26be1343e",
+            "_checkSum": "439d6a1234e87a75afcb34324ea9ea24"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateGetNormalizedSpeed.cs",
+            "_guid": "115d6feb39f534b499ffb8405662992c",
+            "_checkSum": "889320c2527f62d4cf39eb9bdc0cbda7"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateGetNormalizedTime.cs",
+            "_guid": "1a04a7137451d8d4585b5e9d149cb7cf",
+            "_checkSum": "0d54461e42ee4b6b4ed1bdcd6ed6ef84"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateGetSpeed.cs",
+            "_guid": "1dcffcde3ffeffd4c850a16498a10420",
+            "_checkSum": "0cb0451bd3dcca0ded5b32114ac6ba29"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateGetTime.cs",
+            "_guid": "f3bba8e5cff93c842a74989ae2867f99",
+            "_checkSum": "30060b1e2574152f4a5e3861211a1203"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateGetWeight.cs",
+            "_guid": "9c5174215c9393c4b8598568713763e0",
+            "_checkSum": "a44575044b90319dd43df2aa831e0227"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateGetWrapMode.cs",
+            "_guid": "635311fd93200514f971a216df77a422",
+            "_checkSum": "208cacec907eba7176c581aa405ad5f6"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateRemoveMixingTransform.cs",
+            "_guid": "3b19d5288143e134e95f52274e0e1bb3",
+            "_checkSum": "b97f02f42bd0b5f6cf1e56b05dd3e3b9"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateSetBlendMode.cs",
+            "_guid": "a98c3c16d6f5d3b4a8da27a2967e1496",
+            "_checkSum": "de3d7272182450cbb41fd2e3bfd1950e"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateSetEnabled.cs",
+            "_guid": "ef08d7e607b835b4a8dc1ef75d1dcfc4",
+            "_checkSum": "cffbef835e458f6a5ebc68ea15c5dd5b"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateSetLayer.cs",
+            "_guid": "e5970e9b23a7e2f40a3bb9a1d8d3366a",
+            "_checkSum": "a5871dd47f2d9f9a98a58899dd809ffb"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateSetName.cs",
+            "_guid": "3a88cbe40fdf2ac45944e24eeb354ed8",
+            "_checkSum": "0279024d23bbd9ce67c55c6506a92837"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateSetNormalizedSpeed.cs",
+            "_guid": "c19a5e13a4ed7be45b0d4a7589d14429",
+            "_checkSum": "bab9413c4c887860a94f6528653134cd"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateSetNormalizedTime.cs",
+            "_guid": "1141aa7135ab72f469eacfe8e6fcb966",
+            "_checkSum": "1577f001602bc6f4041d62fb71ec4b86"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateSetSpeed.cs",
+            "_guid": "4a232bb4946f6ba419bc070247082477",
+            "_checkSum": "fc988d13bf2709b47ec2ef676c808caf"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateSetTime.cs",
+            "_guid": "a58ea877c0d0f9145a6665e699372f85",
+            "_checkSum": "7fc7b078f190f642e9a8220c700b3983"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateSetWeight.cs",
+            "_guid": "bc554bcfdfc60f14797104cd803fb742",
+            "_checkSum": "1f4af35b599cb5207580759359ab6c10"
+        },
+        {
+            "_path": "Packages/com.hutonggames.playmaker/Runtime/Modules/Animation/Actions/Animation/AnimationState/AnimationStateSetWrapMode.cs",
+            "_guid": "7408e92a0a3cd56499f879fd0f17cd75",
+            "_checkSum": "382b379f340a09af3e15e8dd3d808407"
+        }
+    ],
+    "_usages": {
+        "_actions": []
+    },
+    "_playMakerVersion": "2.0.2f1",
+    "_datePublished": "2026-11-23",
+    "_timeCode": 134399361264330489
+}
