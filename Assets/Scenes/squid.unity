@@ -1800,7 +1800,7 @@ MonoBehaviour:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: {x: -10, y: 0}
+          _value: {x: -20, y: 0}
           _isConstant: 1
     - rid: 3584454422554476876
       type: {class: VariableOverrideItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
