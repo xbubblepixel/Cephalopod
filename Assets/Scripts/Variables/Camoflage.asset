@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1579423007, guid: af56af93b18e8464f9915f7a446a8088, type: 3}
+  m_Name: Camoflage
+  m_EditorClassIdentifier: PlayMaker.Runtime.dll::HutongGames.PlayMaker.GlobalVariableAsset
+  _group: {fileID: 0}
+  _variable:
+    rid: 5689093400710086837
+  _changedEvent: {fileID: 0}
+  _savedDataType:
+    _typeName: System.Int32, mscorlib
+  _savedVariableGuid:
+    _value0: 1320378115186717145
+    _value1: 1266701411739463673
+  _runtimeVariable:
+    rid: -2
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 5689093400710086837
+      type: {class: IntegerVariable, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _guid:
+          _value0: 1320378115186717145
+          _value1: 1266701411739463673
+        _debug: 0
+        _saveMode: 0
+        _description: 
+        _name: GlobalVariable
+        _value: 0
