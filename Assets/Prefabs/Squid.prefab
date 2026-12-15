@@ -197,7 +197,7 @@ Transform:
   m_GameObject: {fileID: 4528016491512841990}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.47, y: 0, z: 0}
+  m_LocalPosition: {x: -0.5, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -286,7 +286,7 @@ ParticleSystem:
     startLifetime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1.5
+      scalar: 0.5
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -1478,7 +1478,7 @@ ParticleSystem:
       maxColor: {r: 1, g: 1, b: 1, a: 1}
       maxGradient:
         serializedVersion: 2
-        key0: {r: 0.10568708, g: 0.12144953, b: 0.1792453, a: 1}
+        key0: {r: 0.10568708, g: 0.12144953, b: 0.1792453, a: 0.984375}
         key1: {r: 0.9150943, g: 0.9150943, b: 0.9150943, a: 0}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
@@ -1486,7 +1486,7 @@ ParticleSystem:
         key5: {r: 0, g: 0, b: 0, a: 0}
         key6: {r: 0, g: 0, b: 0, a: 0}
         key7: {r: 0, g: 0, b: 0, a: 0}
-        ctime0: 4819
+        ctime0: 0
         ctime1: 65535
         ctime2: 0
         ctime3: 0
@@ -1494,9 +1494,9 @@ ParticleSystem:
         ctime5: 0
         ctime6: 0
         ctime7: 0
-        atime0: 3855
+        atime0: 0
         atime1: 65535
-        atime2: 0
+        atime2: 65535
         atime3: 0
         atime4: 0
         atime5: 0
@@ -6208,7 +6208,7 @@ GameObject:
   - component: {fileID: 3785734834633684542}
   - component: {fileID: 773877440387510317}
   m_Layer: 0
-  m_Name: Ink blast
+  m_Name: Blast
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11136,7 +11136,7 @@ GameObject:
   - component: {fileID: 864483381198256867}
   - component: {fileID: 8604084903561421509}
   m_Layer: 0
-  m_Name: Hitbox spawner
+  m_Name: Hitbox Spawner
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11200,6 +11200,66 @@ MonoBehaviour:
     RefIds:
     - rid: -2
       type: {class: , ns: , asm: }
+    - rid: 3584454440075132965
+      type: {class: ObjectPoolSpawnObjectsWithOffsets, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        _prefab:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: {fileID: 1818290459705031702, guid: daf0e6bb0beae194597532b87e45e935, type: 3}
+          _isConstant: 1
+        _count:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 1
+          _isConstant: 1
+        _startPosition:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: {x: 0, y: 0, z: 0}
+          _isConstant: 1
+        _startRotation:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: {x: 0, y: 0, z: 0, w: 1}
+          _isConstant: 1
+        _offsetPosition:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: {x: -3.5, y: 0, z: 0}
+          _isConstant: 1
+        _offsetRotation:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: {x: 0, y: 0, z: 0, w: 1}
+          _isConstant: 1
+        _spawnedObjects:
+          _variable:
+            rid: -2
+          _isWriteOnly: 1
+        _setParent:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: {fileID: 6590809963391361902}
+          _isConstant: 1
+    - rid: 3584454440075132966
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 3584454440075132965
+        _fullTypeName: HutongGames.PlayMaker.Actions.ObjectPoolSpawnObjectsWithOffsets
     - rid: 5689093417069707513
       type: {class: FsmNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
       data:
@@ -11446,12 +11506,12 @@ MonoBehaviour:
         _actionList:
           _list:
           - rid: 5689093417069707525
-          - rid: 5689093417069707619
+          - rid: 3584454440075132965
           Expanded: 1
           _editorOnlyList:
             _items:
             - rid: 5689093417069707526
-            - rid: 5689093417069707620
+            - rid: 3584454440075132966
             _locked: 0
         _transitions:
         - _name: FINISHED
@@ -11643,45 +11703,3 @@ MonoBehaviour:
         _action:
           rid: 5689093417069707527
         _fullTypeName: HutongGames.PlayMaker.Actions.WaitForSeconds
-    - rid: 5689093417069707619
-      type: {class: ObjectPoolSpawnObjectAtPosition, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
-      data:
-        IsEnabled: 1
-        UpdateMode: 2
-        _expanded: 1
-        _customName: 
-        ShowDebugInfo: 0
-        _prefab:
-          _variable:
-            rid: -2
-          _isWriteOnly: 0
-          _value: {fileID: 6644350168234151597, guid: daf0e6bb0beae194597532b87e45e935, type: 3}
-          _isConstant: 1
-        _position:
-          _variable:
-            rid: -2
-          _isWriteOnly: 0
-          _value: {x: 0, y: 0, z: 0}
-          _isConstant: 1
-        _rotation:
-          _variable:
-            rid: -2
-          _isWriteOnly: 0
-          _value: {x: 0, y: 0, z: 0, w: 1}
-          _isConstant: 1
-        _spawnedObject:
-          _variable:
-            rid: -2
-          _isWriteOnly: 1
-        _setParent:
-          _variable:
-            rid: -2
-          _isWriteOnly: 0
-          _value: {fileID: 0}
-          _isConstant: 1
-    - rid: 5689093417069707620
-      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
-      data:
-        _action:
-          rid: 5689093417069707619
-        _fullTypeName: HutongGames.PlayMaker.Actions.ObjectPoolSpawnObjectAtPosition
