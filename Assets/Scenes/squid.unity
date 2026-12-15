@@ -772,7 +772,7 @@ MonoBehaviour:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: 0.05
+          _value: 0.01
           _isConstant: 1
         _maxSpeed:
           _variable:
