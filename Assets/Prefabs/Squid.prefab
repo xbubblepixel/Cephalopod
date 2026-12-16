@@ -8000,7 +8000,7 @@ MonoBehaviour:
           serializedVersion: 2
           x: -150.5
           y: -23
-          width: 545
+          width: 547.11
           height: 200
         _icon: {fileID: 0}
         _color:
@@ -8082,7 +8082,7 @@ MonoBehaviour:
           serializedVersion: 2
           x: -1
           y: 2
-          width: 544.5
+          width: 547.11
           height: 156
         _icon: {fileID: 0}
         _color:
@@ -8217,7 +8217,7 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 401.5
+          x: 404.11
           y: 66
           width: 108
           height: 22
@@ -8231,10 +8231,12 @@ MonoBehaviour:
         _attachedNodes: []
         _actionList:
           _list:
+          - rid: 780738293889761958
           - rid: 780738293889761651
           Expanded: 1
           _editorOnlyList:
             _items:
+            - rid: 780738293889761959
             - rid: 780738293889761652
             _locked: 0
         _transitions: []
@@ -8484,6 +8486,30 @@ MonoBehaviour:
         _baseEvent:
           rid: 780738293889761876
         _expanded: 0
+    - rid: 780738293889761958
+      type: {class: IntegerSetValue, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        Variable:
+          _variable:
+            rid: 780738293889761538
+          _isWriteOnly: 1
+        Value:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 5
+          _isConstant: 1
+    - rid: 780738293889761959
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 780738293889761958
+        _fullTypeName: HutongGames.PlayMaker.Actions.IntegerSetValue
 --- !u!1 &6487472593908114860
 GameObject:
   m_ObjectHideFlags: 0
