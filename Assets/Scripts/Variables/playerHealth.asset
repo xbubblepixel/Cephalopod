@@ -38,4 +38,4 @@ MonoBehaviour:
         _saveMode: 0
         _description: 
         _name: playerHealth
-        _value: 0
+        _value: 5
