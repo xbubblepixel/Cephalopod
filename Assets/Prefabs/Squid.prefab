@@ -6563,10 +6563,14 @@ MonoBehaviour:
         _actionList:
           _list:
           - rid: 780738245783454579
+          - rid: 780738245783454695
+          - rid: 780738245783454712
           Expanded: 1
           _editorOnlyList:
             _items:
             - rid: 780738245783454580
+            - rid: 780738245783454696
+            - rid: 780738245783454713
             _locked: 0
         _transitions:
         - _name: FINISHED
@@ -6615,7 +6619,7 @@ MonoBehaviour:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: 0.2
+          _value: 0.25
           _isConstant: 1
         UseRealtime:
           _variable:
@@ -6628,6 +6632,52 @@ MonoBehaviour:
       data:
         _action:
           rid: 780738245783454579
+        _fullTypeName: HutongGames.PlayMaker.Actions.WaitForSeconds
+    - rid: 780738245783454695
+      type: {class: GameObjectDeactivate, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        GameObject:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: {fileID: 977107859034998975}
+          _isConstant: 1
+    - rid: 780738245783454696
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 780738245783454695
+        _fullTypeName: HutongGames.PlayMaker.Actions.GameObjectDeactivate
+    - rid: 780738245783454712
+      type: {class: WaitForSeconds, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 515
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        Seconds:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 0.25
+          _isConstant: 1
+        UseRealtime:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 0
+          _isConstant: 1
+    - rid: 780738245783454713
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 780738245783454712
         _fullTypeName: HutongGames.PlayMaker.Actions.WaitForSeconds
     - rid: 5689093420865290385
       type: {class: FsmNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
