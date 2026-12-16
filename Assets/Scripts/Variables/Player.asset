@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1579423007, guid: af56af93b18e8464f9915f7a446a8088, type: 3}
+  m_Name: Player
+  m_EditorClassIdentifier: PlayMaker.Runtime.dll::HutongGames.PlayMaker.GlobalVariableAsset
+  _group: {fileID: 0}
+  _variable:
+    rid: 2070256524736069972
+  _changedEvent: {fileID: 0}
+  _savedDataType:
+    _typeName: UnityEngine.Object, UnityEngine.CoreModule
+  _savedVariableGuid:
+    _value0: 12305461663701920909
+    _value1: 15981893119600227771
+  _runtimeVariable:
+    rid: -2
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 2070256524736069972
+      type: {class: ObjectVariable, ns: HutongGames.PlayMaker, asm: HutongGames.PlayMaker}
+      data:
+        _guid:
+          _value0: 12305461663701920909
+          _value1: 15981893119600227771
+        _debug: 0
+        _saveMode: 0
+        _description: 
+        _name: Player
+        _value: {fileID: 0}
