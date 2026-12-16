@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 7060914775148044991}
   - component: {fileID: 4106757604839708685}
   - component: {fileID: 9018915157041139405}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Main Camera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
@@ -70,7 +70,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 6
+  orthographic size: 7
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -180,7 +180,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4118218161468010375}
   - component: {fileID: 5455634229846664276}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ToggleHitbox2
   m_TagString: Hitbox
   m_Icon: {fileID: 0}
@@ -248,11 +248,42 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 10, y: 1.25}
-      - {x: 5.03, y: 0.75}
-      - {x: 5.03, y: -0.75}
-      - {x: 10, y: -1.25}
+    - - {x: 9.71945, y: 0.74500924}
+      - {x: 5.3666606, y: 0.30111927}
+      - {x: 5.31055, y: -0.3011193}
+      - {x: 9.66334, y: -0.7450092}
   m_UseDelaunayMesh: 1
+--- !u!1 &1646599017117014305
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6269123582481712368}
+  m_Layer: 3
+  m_Name: Plane Transform 1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6269123582481712368
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1646599017117014305}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 10}
+  m_LocalScale: {x: -2, y: 2, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4694302432153381776}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2036897340405296258
 GameObject:
   m_ObjectHideFlags: 0
@@ -263,7 +294,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2333652392664217032}
   - component: {fileID: 2330898413280872250}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ToggleHitbox
   m_TagString: Hitbox
   m_Icon: {fileID: 0}
@@ -331,9 +362,9 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 5, y: -0.75}
+    - - {x: 4.9438906, y: -0.18889904}
       - {x: -2, y: 0}
-      - {x: 5, y: 0.75}
+      - {x: 5, y: 0.24500918}
   m_UseDelaunayMesh: 1
 --- !u!1 &4528016491512841990
 GameObject:
@@ -346,7 +377,7 @@ GameObject:
   - component: {fileID: 4694302432153381776}
   - component: {fileID: 4892232067473530792}
   - component: {fileID: 4745075515680217866}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Ink
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -368,6 +399,7 @@ Transform:
   m_Children:
   - {fileID: 4118218161468010375}
   - {fileID: 2333652392664217032}
+  - {fileID: 6269123582481712368}
   m_Father: {fileID: 5433626304321164627}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
 --- !u!198 &4892232067473530792
@@ -506,7 +538,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 3
-      scalar: 45
+      scalar: 40
       minScalar: 40
       maxCurve:
         serializedVersion: 2
@@ -940,7 +972,7 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     randomizeRotationDirection: 0
-    gravitySource: 0
+    gravitySource: 1
     maxNumParticles: 10000
     customEmitterVelocity: {x: 0, y: 0, z: 0}
     size3D: 0
@@ -1002,7 +1034,7 @@ ParticleSystem:
     serializedVersion: 6
     enabled: 1
     type: 4
-    angle: 5
+    angle: 1
     length: 5
     boxThickness: {x: 0, y: 0, z: 0}
     radiusThickness: 1
@@ -1088,7 +1120,7 @@ ParticleSystem:
     sphericalDirectionAmount: 0
     randomPositionAmount: 0.05
     radius:
-      value: 0.01
+      value: 0.06
       mode: 0
       spread: 0
       speed:
@@ -1207,7 +1239,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1000
+      scalar: 5000
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -3956,19 +3988,20 @@ ParticleSystem:
         m_NumAlphaKeys: 2
     range: {x: 0, y: 1}
   CollisionModule:
-    enabled: 0
+    enabled: 1
     serializedVersion: 4
-    type: 0
-    collisionMode: 0
+    type: 1
+    collisionMode: 1
     colliderForce: 0
     multiplyColliderForceByParticleSize: 0
     multiplyColliderForceByParticleSpeed: 0
     multiplyColliderForceByCollisionAngle: 1
-    m_Planes: []
+    m_Planes:
+    - {fileID: 6269123582481712368}
     m_Dampen:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 0
+      scalar: 0.8
       minScalar: 0
       maxCurve:
         serializedVersion: 2
@@ -4021,7 +4054,7 @@ ParticleSystem:
     m_Bounce:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1
+      scalar: 0.05
       minScalar: 1
       maxCurve:
         serializedVersion: 2
@@ -4129,8 +4162,8 @@ ParticleSystem:
     radiusScale: 1
     collidesWith:
       serializedVersion: 2
-      m_Bits: 4294967295
-    maxCollisionShapes: 256
+      m_Bits: 55
+    maxCollisionShapes: 2500
     quality: 0
     voxelSize: 0.5
     collisionMessages: 0
@@ -5183,7 +5216,7 @@ GameObject:
   m_Component:
   - component: {fileID: 703712586976644537}
   - component: {fileID: 1368201232977099043}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Isometric Diamond
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5280,7 +5313,7 @@ GameObject:
   - component: {fileID: 6403980592353319064}
   - component: {fileID: 3352804424277583671}
   - component: {fileID: 191930372757080639}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Squid
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -7922,7 +7955,7 @@ GameObject:
   - component: {fileID: 5022074235306445422}
   - component: {fileID: 3785734834633684542}
   - component: {fileID: 773877440387510317}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Blast
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7952,7 +7985,7 @@ ParticleSystem:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6487472593908114860}
   serializedVersion: 8
-  lengthInSec: 0.3
+  lengthInSec: 0.2
   simulationSpeed: 1
   stopAction: 0
   cullingMode: 0
@@ -8080,8 +8113,8 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 3
-      scalar: 14
-      minScalar: 7
+      scalar: 4
+      minScalar: 5.5
       maxCurve:
         serializedVersion: 2
         m_Curve:
@@ -8576,7 +8609,7 @@ ParticleSystem:
     serializedVersion: 6
     enabled: 1
     type: 4
-    angle: 15
+    angle: 25
     length: 5
     boxThickness: {x: 0, y: 0, z: 0}
     radiusThickness: 0.01
@@ -8660,7 +8693,7 @@ ParticleSystem:
     m_TextureBilinearFiltering: 0
     randomDirectionAmount: 1
     sphericalDirectionAmount: 0
-    randomPositionAmount: 0.01
+    randomPositionAmount: 0.1
     radius:
       value: 0.1
       mode: 0
@@ -11530,19 +11563,20 @@ ParticleSystem:
         m_NumAlphaKeys: 2
     range: {x: 0, y: 1}
   CollisionModule:
-    enabled: 0
+    enabled: 1
     serializedVersion: 4
-    type: 0
-    collisionMode: 0
+    type: 1
+    collisionMode: 1
     colliderForce: 0
     multiplyColliderForceByParticleSize: 0
     multiplyColliderForceByParticleSpeed: 0
     multiplyColliderForceByCollisionAngle: 1
-    m_Planes: []
+    m_Planes:
+    - {fileID: 0}
     m_Dampen:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 0
+      scalar: 0.1
       minScalar: 0
       maxCurve:
         serializedVersion: 2
@@ -11595,7 +11629,7 @@ ParticleSystem:
     m_Bounce:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1
+      scalar: 0.1
       minScalar: 1
       maxCurve:
         serializedVersion: 2
@@ -11703,7 +11737,7 @@ ParticleSystem:
     radiusScale: 1
     collidesWith:
       serializedVersion: 2
-      m_Bits: 4294967295
+      m_Bits: 55
     maxCollisionShapes: 256
     quality: 0
     voxelSize: 0.5
@@ -12757,7 +12791,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5433626304321164627}
   - component: {fileID: 3372004996366697801}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Sprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12839,5 +12873,5 @@ SpriteRenderer:
   m_Size: {x: 6.38, y: 2.16}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
