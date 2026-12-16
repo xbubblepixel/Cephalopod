@@ -75951,6 +75951,30 @@ PrefabInstance:
       propertyPath: orthographic size
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 4892232067473530792, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
+      propertyPath: lengthInSec
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4892232067473530792, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
+      propertyPath: ShapeModule.angle
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4892232067473530792, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
+      propertyPath: ShapeModule.arc.spread
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4892232067473530792, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
+      propertyPath: InitialModule.maxNumParticles
+      value: 5000
+      objectReference: {fileID: 0}
+    - target: {fileID: 4892232067473530792, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
+      propertyPath: ShapeModule.randomDirectionAmount
+      value: 0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 4892232067473530792, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
+      propertyPath: EmissionModule.rateOverTime.scalar
+      value: 2500
+      objectReference: {fileID: 0}
     - target: {fileID: 5726096227681640576, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
       propertyPath: m_Name
       value: Squid
