@@ -77101,6 +77101,22 @@ PrefabInstance:
       propertyPath: orthographic size
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 3755005042972879274, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 3755005042972879274, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3755005042972879274, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3755005042972879274, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.7071068
+      objectReference: {fileID: 0}
     - target: {fileID: 4892232067473530792, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
       propertyPath: lengthInSec
       value: 0.2
@@ -77143,7 +77159,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6941886290275483366, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: 6941886290275483366, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
       propertyPath: m_LocalRotation.x
@@ -77155,7 +77171,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6941886290275483366, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: 6941886290275483366, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -77167,7 +77183,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6941886290275483366, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
+      value: -90
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
