@@ -5313,6 +5313,7 @@ GameObject:
   - component: {fileID: 6403980592353319064}
   - component: {fileID: 3352804424277583671}
   - component: {fileID: 191930372757080639}
+  - component: {fileID: 6738425029262603394}
   m_Layer: 3
   m_Name: Squid
   m_TagString: Player
@@ -7944,6 +7945,545 @@ PolygonCollider2D:
       - {x: -0.012126088, y: -0.5141674}
       - {x: 1.5144563, y: 0.0053299665}
   m_UseDelaunayMesh: 1
+--- !u!114 &6738425029262603394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5726096227681640576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1388120899, guid: af56af93b18e8464f9915f7a446a8088, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: PlayMaker.Runtime.dll::HutongGames.PlayMaker.FsmComponent
+  _assetGuid:
+    _value0: 13049567792293358581
+    _value1: 13263733286904967753
+  _instanceGuid:
+    _value0: 0
+    _value1: 0
+  _assetOwnerGuid: 692ee76ed9900c640aca144c1fc3c76e
+  _fsm:
+    rid: 780738293889761519
+  _inputOverrides:
+    _overrides: []
+    _inputSyncMode: 0
+    Expanded: 0
+    Locked: 0
+    _editorOnlyList:
+      _items: []
+      _locked: 0
+  _outputVariables:
+    _outputs: []
+    Expanded: 0
+    Locked: 0
+    _editorOnlyList:
+      _items: []
+      _locked: 0
+  _disableLogging: 0
+  _disableVariableDiffs: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 780738293889761519
+      type: {class: FsmNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
+      data:
+        _name: Health
+        _guid:
+          _value0: 6322594456326728020
+          _value1: 3352138411606331193
+        _description: 
+        _position:
+          serializedVersion: 2
+          x: -150.5
+          y: -23
+          width: 545
+          height: 200
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+        IsLocked: 0
+        _fitContents: 0
+        _attachedNodeIds: []
+        _attachedNodes: []
+        _actionList:
+          _list: []
+          Expanded: 1
+          _editorOnlyList:
+            _items: []
+            _locked: 0
+        _transitions: []
+        _isEndState: 0
+        _isBreakpoint: 0
+        _regions:
+        - rid: 780738293889761520
+        EditorNodes: []
+        _variables:
+          _list:
+          - rid: 780738293889761538
+          _ownerValue:
+            rid: 780738293889761521
+          Expanded: 1
+          _editorOnlyList:
+            _items:
+            - rid: 780738293889761539
+            _locked: 0
+        _events:
+          _list:
+          - rid: 780738293889761543
+          - rid: 780738293889761669
+          - rid: 780738293889761784
+          - rid: 780738293889761876
+          Expanded: 1
+          Locked: 0
+          _editorOnlyList:
+            _items:
+            - rid: 780738293889761877
+            - rid: 780738293889761785
+            - rid: 780738293889761670
+            - rid: 780738293889761544
+            _locked: 0
+        _loopCountLimit: 0
+        _resetVariables: 0
+        _pauseMode: 0
+        _dataVersion: 3
+        _inputs:
+          _owner: {fileID: 6738425029262603394}
+          Expanded: 0
+          _editorOnlyList:
+            _items: []
+            _locked: 0
+        _outputs:
+          _owner: {fileID: 6738425029262603394}
+          Expanded: 0
+          _editorOnlyList:
+            _items: []
+            _locked: 0
+        _outEvents:
+          _owner: {fileID: 6738425029262603394}
+          Expanded: 0
+          _editorOnlyList:
+            _items: []
+            _locked: 0
+        _sharedActionReferencesRepaired: 1
+    - rid: 780738293889761520
+      type: {class: RegionNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
+      data:
+        _name: Region
+        _guid:
+          _value0: 17495434246760914750
+          _value1: 6067087671567609854
+        _description: 
+        _position:
+          serializedVersion: 2
+          x: -1
+          y: 2
+          width: 544.5
+          height: 156
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+        IsLocked: 0
+        _fitContents: 1
+        _attachedNodeIds: []
+        _attachedNodes: []
+        _disabled: 0
+        _substates:
+        - rid: 780738293889761522
+        - rid: 780738293889761546
+        - rid: 780738293889761716
+        _transitions: []
+        _startState:
+          rid: 780738293889761522
+        _historyNode:
+          rid: -2
+        EditorNodes: []
+    - rid: 780738293889761521
+      type: {class: OwnerValue, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _guid:
+          _value0: 16762824973248406341
+          _value1: 515701817877785757
+        _debug: 0
+        _saveMode: 0
+        _description: 
+        _name: 
+        _value: {fileID: 5726096227681640576}
+    - rid: 780738293889761522
+      type: {class: StateNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
+      data:
+        _name: Start
+        _guid:
+          _value0: 3392855995020427259
+          _value1: 1546204968547245474
+        _description: 
+        _position:
+          serializedVersion: 2
+          x: 55
+          y: 55
+          width: 121
+          height: 44
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+        IsLocked: 0
+        _fitContents: 1
+        _attachedNodeIds: []
+        _attachedNodes: []
+        _actionList:
+          _list:
+          - rid: 780738293889761775
+          Expanded: 1
+          _editorOnlyList:
+            _items:
+            - rid: 780738293889761776
+            _locked: 0
+        _transitions:
+        - _name: check
+          _guid:
+            _value0: 10654494909629130940
+            _value1: 10722834439255166949
+          _description: 
+          _position:
+            serializedVersion: 2
+            x: 0
+            y: 0
+            width: 0
+            height: 0
+          _icon: {fileID: 0}
+          _color:
+            serializedVersion: 2
+            rgba: 4286085240
+          IsLocked: 0
+          _fitContents: 1
+          _attachedNodeIds: []
+          _attachedNodes: []
+          _event:
+            rid: 780738293889761784
+          _eventDataGetter:
+            rid: -2
+          _eventSentByGetter:
+            rid: -2
+          _toState:
+            rid: 780738293889761716
+          _skipActiveState: 0
+          _linkStyle: 0
+          _linkRoute: 0
+          _linkEnd: 0
+          _attachToTarget: 0
+        _isEndState: 0
+        _isBreakpoint: 0
+    - rid: 780738293889761538
+      type: {class: GlobalVariable, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _asset: {fileID: 11400000, guid: 02da2c9c5e06fb948b4fdbb0b440d29c, type: 2}
+        _assetGuid: 02da2c9c5e06fb948b4fdbb0b440d29c
+    - rid: 780738293889761539
+      type: {class: VariableItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _variable:
+          rid: 780738293889761538
+    - rid: 780738293889761543
+      type: {class: LocalEvent, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _type: 1
+        _name: kill
+        _data:
+          rid: -2
+        _description: 
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+    - rid: 780738293889761544
+      type: {class: EventItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _baseEvent:
+          rid: 780738293889761543
+        _expanded: 0
+    - rid: 780738293889761546
+      type: {class: StateNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
+      data:
+        _name: Death
+        _guid:
+          _value0: 13286252960108233474
+          _value1: 8597322306362793320
+        _description: 
+        _position:
+          serializedVersion: 2
+          x: 401.5
+          y: 66
+          width: 108
+          height: 22
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+        IsLocked: 0
+        _fitContents: 1
+        _attachedNodeIds: []
+        _attachedNodes: []
+        _actionList:
+          _list:
+          - rid: 780738293889761651
+          Expanded: 1
+          _editorOnlyList:
+            _items:
+            - rid: 780738293889761652
+            _locked: 0
+        _transitions: []
+        _isEndState: 0
+        _isBreakpoint: 0
+    - rid: 780738293889761651
+      type: {class: SceneManagerLoadSceneByName__Parameters, ns: HutongGames.PlayMaker.Actions.SceneManagement, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        _sceneName:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: squidlvl1
+          _isConstant: 1
+        _parameters:
+          m_LoadSceneMode: 0
+          m_LocalPhysicsMode: 0
+        _result:
+          _variable:
+            rid: -2
+          _isWriteOnly: 1
+    - rid: 780738293889761652
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 780738293889761651
+        _fullTypeName: HutongGames.PlayMaker.Actions.SceneManagement.SceneManagerLoadSceneByName__Parameters
+    - rid: 780738293889761669
+      type: {class: FinishedEvent, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _type: 3
+        _name: FINISHED
+        _data:
+          rid: -2
+        _description: 
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+    - rid: 780738293889761670
+      type: {class: EventItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _baseEvent:
+          rid: 780738293889761669
+        _expanded: 0
+    - rid: 780738293889761716
+      type: {class: StateNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
+      data:
+        _name: Check
+        _guid:
+          _value0: 17568049797866215818
+          _value1: 7590751532912711321
+        _description: 
+        _position:
+          serializedVersion: 2
+          x: 228.5
+          y: 55
+          width: 132
+          height: 66
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+        IsLocked: 0
+        _fitContents: 1
+        _attachedNodeIds: []
+        _attachedNodes: []
+        _actionList:
+          _list:
+          - rid: 780738293889761728
+          Expanded: 1
+          _editorOnlyList:
+            _items:
+            - rid: 780738293889761729
+            _locked: 0
+        _transitions:
+        - _name: kill
+          _guid:
+            _value0: 13568519127316995120
+            _value1: 1799631431142953129
+          _description: 
+          _position:
+            serializedVersion: 2
+            x: 0
+            y: 0
+            width: 0
+            height: 0
+          _icon: {fileID: 0}
+          _color:
+            serializedVersion: 2
+            rgba: 4286085240
+          IsLocked: 0
+          _fitContents: 1
+          _attachedNodeIds: []
+          _attachedNodes: []
+          _event:
+            rid: 780738293889761543
+          _eventDataGetter:
+            rid: -2
+          _eventSentByGetter:
+            rid: -2
+          _toState:
+            rid: 780738293889761546
+          _skipActiveState: 0
+          _linkStyle: 0
+          _linkRoute: 0
+          _linkEnd: 0
+          _attachToTarget: 0
+        - _name: recheck
+          _guid:
+            _value0: 13292085139208952416
+            _value1: 18095199346112775946
+          _description: 
+          _position:
+            serializedVersion: 2
+            x: 0
+            y: 0
+            width: 0
+            height: 0
+          _icon: {fileID: 0}
+          _color:
+            serializedVersion: 2
+            rgba: 4286085240
+          IsLocked: 0
+          _fitContents: 1
+          _attachedNodeIds: []
+          _attachedNodes: []
+          _event:
+            rid: 780738293889761876
+          _eventDataGetter:
+            rid: -2
+          _eventSentByGetter:
+            rid: -2
+          _toState:
+            rid: 780738293889761522
+          _skipActiveState: 0
+          _linkStyle: 0
+          _linkRoute: 0
+          _linkEnd: 0
+          _attachToTarget: 0
+        _isEndState: 0
+        _isBreakpoint: 0
+    - rid: 780738293889761728
+      type: {class: IntCompare, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2050
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        Integer1:
+          _variable:
+            rid: 780738293889761538
+          _isWriteOnly: 0
+        Integer2:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 1
+          _isConstant: 1
+        LessThan:
+          _event:
+            rid: 780738293889761543
+          _eventDataSetter:
+            rid: -2
+        Equal:
+          _event:
+            rid: 780738293889761876
+          _eventDataSetter:
+            rid: -2
+        GreaterThan:
+          _event:
+            rid: 780738293889761876
+          _eventDataSetter:
+            rid: -2
+    - rid: 780738293889761729
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 780738293889761728
+        _fullTypeName: HutongGames.PlayMaker.Actions.IntCompare
+    - rid: 780738293889761775
+      type: {class: OnVariableValueChanged, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 16
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        _variable:
+          rid: 780738293889761777
+        _event:
+          _event:
+            rid: 780738293889761784
+          _eventDataSetter:
+            rid: -2
+    - rid: 780738293889761776
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 780738293889761775
+        _fullTypeName: HutongGames.PlayMaker.Actions.OnVariableValueChanged
+    - rid: 780738293889761777
+      type: {class: AnyVariableRef, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _variable:
+          rid: 780738293889761538
+        _isWriteOnly: 0
+    - rid: 780738293889761784
+      type: {class: LocalEvent, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _type: 1
+        _name: check
+        _data:
+          rid: -2
+        _description: 
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+    - rid: 780738293889761785
+      type: {class: EventItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _baseEvent:
+          rid: 780738293889761784
+        _expanded: 0
+    - rid: 780738293889761876
+      type: {class: LocalEvent, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _type: 1
+        _name: recheck
+        _data:
+          rid: -2
+        _description: 
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+    - rid: 780738293889761877
+      type: {class: EventItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _baseEvent:
+          rid: 780738293889761876
+        _expanded: 0
 --- !u!1 &6487472593908114860
 GameObject:
   m_ObjectHideFlags: 0
