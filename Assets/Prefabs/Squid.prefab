@@ -5657,7 +5657,7 @@ MonoBehaviour:
       type: {class: Rigidbody2DAddForce__XY, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
       data:
         IsEnabled: 1
-        UpdateMode: 2051
+        UpdateMode: 2053
         _expanded: 1
         _customName: 
         ShowDebugInfo: 0
@@ -5746,7 +5746,7 @@ MonoBehaviour:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: 1.5
+          _value: 10
           _isConstant: 1
     - rid: 780738245783454170
       type: {class: VariableOverrideItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
@@ -5826,7 +5826,7 @@ MonoBehaviour:
       type: {class: Rigidbody2DLookAtMouse, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
       data:
         IsEnabled: 1
-        UpdateMode: 2051
+        UpdateMode: 2053
         _expanded: 1
         _customName: 
         ShowDebugInfo: 0
