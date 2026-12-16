@@ -524,7 +524,7 @@ MonoBehaviour:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: {fileID: 1502128002598046165}
+          _value: {fileID: 1953478255976944064}
           _isConstant: 1
         Tag:
           _variable:
@@ -746,7 +746,7 @@ MonoBehaviour:
           x: -65.5
           y: -12
           width: 482
-          height: 223.08
+          height: 222.08
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -822,7 +822,7 @@ MonoBehaviour:
           x: -1
           y: 2
           width: 482
-          height: 199.08
+          height: 198.08
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -1029,8 +1029,8 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 314.27
-          y: 142.08
+          x: 306
+          y: 141.08
           width: 110
           height: 22
         _icon: {fileID: 0}
