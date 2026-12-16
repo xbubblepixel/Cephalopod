@@ -28,7 +28,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 644443418000174514}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -248,10 +248,10 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 9.71945, y: 0.5177193}
-      - {x: 5.3212028, y: 0.34657723}
-      - {x: 5.31055, y: -0.3011193}
-      - {x: 9.708798, y: -0.3813454}
+    - - {x: 9.71945, y: 0.20525411}
+      - {x: 5.056809, y: 0.25043407}
+      - {x: 5.0942283, y: -0.22901197}
+      - {x: 9.684762, y: -0.21309488}
   m_UseDelaunayMesh: 1
 --- !u!1 &1646599017117014305
 GameObject:
@@ -362,9 +362,9 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 4.9438906, y: -0.18889904}
-      - {x: -2, y: 0}
-      - {x: 5, y: 0.24500918}
+    - - {x: 5.136177, y: -0.21293476}
+      - {x: -2.0240355, y: 0}
+      - {x: 5.1201777, y: 0.24500918}
   m_UseDelaunayMesh: 1
 --- !u!1 &4528016491512841990
 GameObject:
@@ -973,7 +973,7 @@ ParticleSystem:
         m_RotationOrder: 4
     randomizeRotationDirection: 0
     gravitySource: 1
-    maxNumParticles: 10000
+    maxNumParticles: 5000
     customEmitterVelocity: {x: 0, y: 0, z: 0}
     size3D: 0
     rotation3D: 0
@@ -1034,7 +1034,7 @@ ParticleSystem:
     serializedVersion: 6
     enabled: 1
     type: 4
-    angle: 1
+    angle: 2
     length: 5
     boxThickness: {x: 0, y: 0, z: 0}
     radiusThickness: 0.01
@@ -1116,7 +1116,7 @@ ParticleSystem:
     m_TextureColorAffectsParticles: 1
     m_TextureAlphaAffectsParticles: 1
     m_TextureBilinearFiltering: 0
-    randomDirectionAmount: 0.01
+    randomDirectionAmount: 0.05
     sphericalDirectionAmount: 0
     randomPositionAmount: 0.05
     radius:
@@ -1179,7 +1179,7 @@ ParticleSystem:
     arc:
       value: 360
       mode: 0
-      spread: 0
+      spread: 0.5
       speed:
         serializedVersion: 2
         minMaxState: 0
@@ -1239,7 +1239,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 6600
+      scalar: 2500
       minScalar: 10
       maxCurve:
         serializedVersion: 2
