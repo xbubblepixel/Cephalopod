@@ -12,8 +12,6 @@ GameObject:
   - component: {fileID: 1819938594924475661}
   - component: {fileID: 6000848178034336812}
   - component: {fileID: 6679903899087262672}
-  - component: {fileID: 2912125791986566116}
-  - component: {fileID: 5876495927748783762}
   m_Layer: 0
   m_Name: squidEnemy
   m_TagString: Enemy
@@ -35,6 +33,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1842231270127712863}
+  - {fileID: 1930630192122104101}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!58 &1819938594924475661
@@ -246,6 +245,7 @@ MonoBehaviour:
         - rid: 780738245783454339
         - rid: 780738245783454380
         - rid: 2070256524736070453
+        - rid: 5689093444201611287
         _transitions: []
         _startState:
           rid: 780738245783454339
@@ -547,13 +547,113 @@ MonoBehaviour:
         _baseEvent:
           rid: 2070256524736070478
         _expanded: 0
---- !u!114 &2912125791986566116
+    - rid: 5689093444201611287
+      type: {class: StateNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
+      data:
+        _name: State (1)
+        _guid:
+          _value0: 1315184218182582838
+          _value1: 2792203104878992159
+        _description: 
+        _position:
+          serializedVersion: 2
+          x: 166.5
+          y: 131.08
+          width: 127
+          height: 22
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+        IsLocked: 0
+        _fitContents: 1
+        _attachedNodeIds: []
+        _attachedNodes: []
+        _actionList:
+          _list: []
+          Expanded: 1
+          _editorOnlyList:
+            _items: []
+            _locked: 0
+        _transitions: []
+        _isEndState: 0
+        _isBreakpoint: 0
+--- !u!1 &1953478255976944064
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1930630192122104101}
+  - component: {fileID: 1607368256664456555}
+  - component: {fileID: 1233607474444822364}
+  m_Layer: 0
+  m_Name: DetectZone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1930630192122104101
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1953478255976944064}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5005124219985780971}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!58 &1607368256664456555
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1953478255976944064}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 7.5
+--- !u!114 &1233607474444822364
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1502128002598046165}
+  m_GameObject: {fileID: 1953478255976944064}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: -1388120899, guid: af56af93b18e8464f9915f7a446a8088, type: 3}
@@ -652,19 +752,19 @@ MonoBehaviour:
         _pauseMode: 0
         _dataVersion: 3
         _inputs:
-          _owner: {fileID: 2912125791986566116}
+          _owner: {fileID: 1233607474444822364}
           Expanded: 0
           _editorOnlyList:
             _items: []
             _locked: 0
         _outputs:
-          _owner: {fileID: 2912125791986566116}
+          _owner: {fileID: 1233607474444822364}
           Expanded: 0
           _editorOnlyList:
             _items: []
             _locked: 0
         _outEvents:
-          _owner: {fileID: 2912125791986566116}
+          _owner: {fileID: 1233607474444822364}
           Expanded: 0
           _editorOnlyList:
             _items: []
@@ -717,7 +817,7 @@ MonoBehaviour:
         _saveMode: 0
         _description: 
         _name: 
-        _value: {fileID: 1502128002598046165}
+        _value: {fileID: 1953478255976944064}
     - rid: 2070256526623768608
       type: {class: VariableItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
       data:
@@ -997,10 +1097,10 @@ MonoBehaviour:
         ShowDebugInfo: 0
         _rigidbody2D:
           _variable:
-            rid: 2070256526623768607
+            rid: -2
           _isWriteOnly: 0
-          _value: {fileID: 0}
-          _isConstant: 0
+          _value: {fileID: 6000848178034336812}
+          _isConstant: 1
         _target:
           _variable:
             rid: -2
@@ -1011,19 +1111,19 @@ MonoBehaviour:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: 0.07
+          _value: 0
           _isConstant: 1
         _maxSpeed:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: 1
+          _value: 5.2
           _isConstant: 1
         _finishDistance:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: 0.01
+          _value: 0
           _isConstant: 1
         _finishedEvent:
           _event:
@@ -1036,42 +1136,6 @@ MonoBehaviour:
         _action:
           rid: 2070256526623769153
         _fullTypeName: HutongGames.PlayMaker.Actions.Rigidbody2DMoveTowardsTarget
---- !u!58 &5876495927748783762
-CircleCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1502128002598046165}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Radius: 7.5
 --- !u!1 &5708643140113260835
 GameObject:
   m_ObjectHideFlags: 0
