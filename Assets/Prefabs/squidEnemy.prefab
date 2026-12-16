@@ -689,7 +689,7 @@ MonoBehaviour:
     - rid: 2070256526623768604
       type: {class: FsmNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
       data:
-        _name: FSM
+        _name: detection
         _guid:
           _value0: 38230936371770021
           _value1: 1427204388541317657
@@ -945,10 +945,12 @@ MonoBehaviour:
         _actionList:
           _list:
           - rid: 2070256526623768653
+          - rid: 2070256526623769153
           Expanded: 1
           _editorOnlyList:
             _items:
             - rid: 2070256526623768654
+            - rid: 2070256526623769154
             _locked: 0
         _transitions:
         - _name: playerleave
@@ -1081,6 +1083,55 @@ MonoBehaviour:
         _action:
           rid: 2070256526623768976
         _fullTypeName: HutongGames.PlayMaker.Actions.OnTriggerStay2D
+    - rid: 2070256526623769153
+      type: {class: Rigidbody2DMoveTowardsTarget, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2053
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        _rigidbody2D:
+          _variable:
+            rid: 2070256526623768607
+          _isWriteOnly: 0
+          _value: {fileID: 0}
+          _isConstant: 0
+        _target:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: {fileID: 0}
+          _isConstant: 1
+        _smoothTime:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 0.07
+          _isConstant: 1
+        _maxSpeed:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 1
+          _isConstant: 1
+        _finishDistance:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 0.01
+          _isConstant: 1
+        _finishedEvent:
+          _event:
+            rid: -2
+          _eventDataSetter:
+            rid: -2
+    - rid: 2070256526623769154
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 2070256526623769153
+        _fullTypeName: HutongGames.PlayMaker.Actions.Rigidbody2DMoveTowardsTarget
 --- !u!1 &5708643140113260835
 GameObject:
   m_ObjectHideFlags: 0
