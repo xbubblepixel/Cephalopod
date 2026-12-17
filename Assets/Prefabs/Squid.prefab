@@ -5217,7 +5217,7 @@ GameObject:
   - component: {fileID: 703712586976644537}
   - component: {fileID: 1368201232977099043}
   m_Layer: 3
-  m_Name: Squid
+  m_Name: Squid sprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5436,8 +5436,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Size: {x: 2.7, y: 0.5}
+  m_Offset: {x: -0.0005419252, y: 0.002306104}
+  m_Size: {x: 3.1225195, y: 0.72122777}
   m_Direction: 1
 --- !u!114 &8966757978632131982
 MonoBehaviour:
@@ -5496,7 +5496,7 @@ MonoBehaviour:
           serializedVersion: 2
           x: 4.8
           y: -65
-          width: 210.4
+          width: 210.2
           height: 256
         _icon: {fileID: 0}
         _color:
@@ -5578,7 +5578,7 @@ MonoBehaviour:
           x: -0.8
           y: 58
           width: 210
-          height: 112.4
+          height: 112
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -5620,7 +5620,7 @@ MonoBehaviour:
           x: 55
           y: 55
           width: 100
-          height: 22.4
+          height: 22
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -5889,7 +5889,7 @@ MonoBehaviour:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: 0.05
+          _value: 0.1
           _isConstant: 1
         _maxSpeed:
           _variable:
