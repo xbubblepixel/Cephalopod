@@ -185,8 +185,8 @@ MonoBehaviour:
           serializedVersion: 2
           x: -54
           y: -12
-          width: 445
-          height: 418.24
+          width: 447
+          height: 511.24
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -221,10 +221,12 @@ MonoBehaviour:
           _list:
           - rid: 780738293889761322
           - rid: 780738293889761347
+          - rid: 7606199733502869661
           Expanded: 1
           Locked: 0
           _editorOnlyList:
             _items:
+            - rid: 7606199733502869662
             - rid: 780738293889761348
             - rid: 780738293889761323
             _locked: 0
@@ -263,8 +265,8 @@ MonoBehaviour:
           serializedVersion: 2
           x: -1
           y: 2
-          width: 445
-          height: 394.24
+          width: 447
+          height: 487.24
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -280,6 +282,7 @@ MonoBehaviour:
         - rid: 780738293889761341
         - rid: 780738293889761422
         - rid: 780738293889761485
+        - rid: 7606199733502869592
         _transitions: []
         _startState:
           rid: 780738293889761286
@@ -429,7 +432,7 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 269
+          x: 271
           y: 55
           width: 141
           height: 44
@@ -476,10 +479,10 @@ MonoBehaviour:
           _eventSentByGetter:
             rid: -2
           _toState:
-            rid: 780738293889761341
+            rid: 7606199733502869592
           _skipActiveState: 0
           _linkStyle: 0
-          _linkRoute: 0
+          _linkRoute: 3
           _linkEnd: 0
           _attachToTarget: 0
         _isEndState: 0
@@ -521,7 +524,7 @@ MonoBehaviour:
         _position:
           serializedVersion: 2
           x: 161.95
-          y: 144.05
+          y: 238.05
           width: 141
           height: 44
         _icon: {fileID: 0}
@@ -659,8 +662,8 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 157.95
-          y: 337.24
+          x: 161.95
+          y: 430.24
           width: 145
           height: 22
         _icon: {fileID: 0}
@@ -712,8 +715,8 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 142.95
-          y: 231.45
+          x: 144.95
+          y: 323.45
           width: 179
           height: 44
         _icon: {fileID: 0}
@@ -793,6 +796,128 @@ MonoBehaviour:
         _action:
           rid: 780738293889761493
         _fullTypeName: HutongGames.PlayMaker.Actions.WaitForSeconds
+    - rid: 7606199733502869592
+      type: {class: StateNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
+      data:
+        _name: Check Player
+        _guid:
+          _value0: 3010962922793301425
+          _value1: 16150973281857074435
+        _description: 
+        _position:
+          serializedVersion: 2
+          x: 152.95
+          y: 144
+          width: 163
+          height: 44
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+        IsLocked: 0
+        _fitContents: 1
+        _attachedNodeIds: []
+        _attachedNodes: []
+        _actionList:
+          _list:
+          - rid: 7606199733502869602
+          Expanded: 1
+          _editorOnlyList:
+            _items:
+            - rid: 7606199733502869603
+            _locked: 0
+        _transitions:
+        - _name: explode
+          _guid:
+            _value0: 10177883855263924013
+            _value1: 14581544152565973998
+          _description: 
+          _position:
+            serializedVersion: 2
+            x: 0
+            y: 0
+            width: 0
+            height: 0
+          _icon: {fileID: 0}
+          _color:
+            serializedVersion: 2
+            rgba: 4286085240
+          IsLocked: 0
+          _fitContents: 1
+          _attachedNodeIds: []
+          _attachedNodes: []
+          _event:
+            rid: 7606199733502869661
+          _eventDataGetter:
+            rid: -2
+          _eventSentByGetter:
+            rid: -2
+          _toState:
+            rid: 780738293889761341
+          _skipActiveState: 0
+          _linkStyle: 0
+          _linkRoute: 3
+          _linkEnd: 0
+          _attachToTarget: 0
+        _isEndState: 0
+        _isBreakpoint: 0
+    - rid: 7606199733502869602
+      type: {class: OnTriggerStay2D, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 18
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        GameObject:
+          _variable:
+            rid: 780738293889761285
+          _isWriteOnly: 0
+          _value: {fileID: 0}
+          _isConstant: 0
+        Tag:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: Player
+          _isConstant: 1
+        _sendEvent:
+          _event:
+            rid: 7606199733502869661
+          _eventDataSetter:
+            rid: -2
+        StoreCollider2DInfo:
+          _variable:
+            rid: -2
+          _isWriteOnly: 1
+        StoreGameObject:
+          _variable:
+            rid: -2
+          _isWriteOnly: 1
+    - rid: 7606199733502869603
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 7606199733502869602
+        _fullTypeName: HutongGames.PlayMaker.Actions.OnTriggerStay2D
+    - rid: 7606199733502869661
+      type: {class: LocalEvent, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _type: 1
+        _name: explode
+        _data:
+          rid: -2
+        _description: 
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+    - rid: 7606199733502869662
+      type: {class: EventItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _baseEvent:
+          rid: 7606199733502869661
+        _expanded: 0
 --- !u!1 &2780017471453365513
 GameObject:
   m_ObjectHideFlags: 0
