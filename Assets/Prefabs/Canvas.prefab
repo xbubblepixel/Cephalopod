@@ -454,9 +454,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: -336.3
+          x: -326.3
           y: -70.4
-          width: 817.44
+          width: 807.44
           height: 554.45
         _icon: {fileID: 0}
         _color:
@@ -546,7 +546,7 @@ MonoBehaviour:
           serializedVersion: 2
           x: -1
           y: 2
-          width: 817.44
+          width: 807.44
           height: 530.45
         _icon: {fileID: 0}
         _color:
@@ -593,7 +593,7 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 305.8
+          x: 295.8
           y: 179.4
           width: 141
           height: 176
@@ -907,7 +907,7 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 601.44
+          x: 591.44
           y: 90.55
           width: 141
           height: 44
@@ -1233,7 +1233,7 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 641.44
+          x: 631.44
           y: 234.4
           width: 141
           height: 44
@@ -1406,7 +1406,7 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 601.44
+          x: 591.44
           y: 440.45
           width: 141
           height: 44
@@ -1615,7 +1615,7 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 277.95
+          x: 267.95
           y: 451.45
           width: 141
           height: 44
@@ -1788,7 +1788,7 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 307.8
+          x: 297.8
           y: 35
           width: 141
           height: 44
@@ -2036,7 +2036,7 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 45
+          x: 35
           y: 366.4
           width: 141
           height: 44
@@ -2227,7 +2227,7 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 55
+          x: 45
           y: 112.55
           width: 121
           height: 44

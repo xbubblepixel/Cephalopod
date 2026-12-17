@@ -5524,11 +5524,13 @@ MonoBehaviour:
           - rid: 780738245783454141
           - rid: 780738245783454211
           - rid: 5906249139497992410
+          - rid: 7873240326318326318
           _ownerValue:
             rid: 780738245783453739
           Expanded: 1
           _editorOnlyList:
             _items:
+            - rid: 7873240326318326319
             - rid: 5906249139497992411
             - rid: 780738245783454064
             - rid: 780738245783454212
@@ -5637,6 +5639,7 @@ MonoBehaviour:
           - rid: 780738245783454245
           - rid: 780738245783454109
           - rid: 3584454422300459102
+          - rid: 7873240326318326296
           Expanded: 1
           _editorOnlyList:
             _items:
@@ -5646,6 +5649,7 @@ MonoBehaviour:
             - rid: 780738245783454246
             - rid: 780738245783454110
             - rid: 3584454422300459103
+            - rid: 7873240326318326297
             _locked: 0
         _transitions: []
         _isEndState: 0
@@ -5930,6 +5934,40 @@ MonoBehaviour:
       data:
         _variable:
           rid: 5906249139497992410
+    - rid: 7873240326318326296
+      type: {class: IntegerSetValue, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        Variable:
+          _variable:
+            rid: 7873240326318326318
+          _isWriteOnly: 1
+        Value:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 5
+          _isConstant: 1
+    - rid: 7873240326318326297
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 7873240326318326296
+        _fullTypeName: HutongGames.PlayMaker.Actions.IntegerSetValue
+    - rid: 7873240326318326318
+      type: {class: GlobalVariable, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _asset: {fileID: 11400000, guid: 02da2c9c5e06fb948b4fdbb0b440d29c, type: 2}
+        _assetGuid: 02da2c9c5e06fb948b4fdbb0b440d29c
+    - rid: 7873240326318326319
+      type: {class: VariableItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _variable:
+          rid: 7873240326318326318
 --- !u!114 &6108539088853197852
 MonoBehaviour:
   m_ObjectHideFlags: 0
