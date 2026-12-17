@@ -5308,11 +5308,11 @@ GameObject:
   - component: {fileID: 6941886290275483366}
   - component: {fileID: 6158218350734403576}
   - component: {fileID: 582121380065571493}
+  - component: {fileID: 4967687880815969975}
   - component: {fileID: 8966757978632131982}
   - component: {fileID: 6108539088853197852}
   - component: {fileID: 6403980592353319064}
   - component: {fileID: 3352804424277583671}
-  - component: {fileID: 191930372757080639}
   - component: {fileID: 6738425029262603394}
   m_Layer: 3
   m_Name: Squid
@@ -5399,8 +5399,45 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0051232576, y: 0.006430821}
-  m_Size: {x: 2.9915202, y: 0.28715414}
+  m_Offset: {x: 0, y: 0}
+  m_Size: {x: 2.7, y: 0.25}
+  m_Direction: 1
+--- !u!70 &4967687880815969975
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5726096227681640576}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Size: {x: 2.7, y: 0.5}
   m_Direction: 1
 --- !u!114 &8966757978632131982
 MonoBehaviour:
@@ -6043,7 +6080,7 @@ MonoBehaviour:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: {fileID: 191930372757080639}
+          _value: {fileID: 4967687880815969975}
           _isConstant: 1
         _setEnabled:
           _variable:
@@ -6069,7 +6106,7 @@ MonoBehaviour:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: {fileID: 191930372757080639}
+          _value: {fileID: 4967687880815969975}
           _isConstant: 1
         _setEnabled:
           _variable:
@@ -7894,57 +7931,6 @@ MonoBehaviour:
         _action:
           rid: 5689093420865290424
         _fullTypeName: HutongGames.PlayMaker.Actions.WaitForSeconds
---- !u!60 &191930372757080639
-PolygonCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5726096227681640576}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0, y: 0}
-    oldSize: {x: 0, y: 0}
-    newSize: {x: 0, y: 0}
-    adaptiveTilingThreshold: 0
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: -0.01404044, y: 0.5085837}
-      - {x: -1.5267155, y: 0.00012674928}
-      - {x: -0.012126088, y: -0.5141674}
-      - {x: 1.5144563, y: 0.0053299665}
-  m_UseDelaunayMesh: 1
 --- !u!114 &6738425029262603394
 MonoBehaviour:
   m_ObjectHideFlags: 0
