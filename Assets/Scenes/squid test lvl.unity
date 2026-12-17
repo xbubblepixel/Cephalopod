@@ -906,17 +906,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1233607474444822364, guid: d3c6001bd40725642934d8decf1d60c3, type: 3}
+      propertyPath: managedReferences[2070256526623769153]._target._value
+      value: 
+      objectReference: {fileID: 193500787}
     - target: {fileID: 1502128002598046165, guid: d3c6001bd40725642934d8decf1d60c3, type: 3}
       propertyPath: m_Name
       value: squidEnemy
       objectReference: {fileID: 0}
     - target: {fileID: 5005124219985780971, guid: d3c6001bd40725642934d8decf1d60c3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -11.03
+      value: -16.15
       objectReference: {fileID: 0}
     - target: {fileID: 5005124219985780971, guid: d3c6001bd40725642934d8decf1d60c3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 7.48
       objectReference: {fileID: 0}
     - target: {fileID: 5005124219985780971, guid: d3c6001bd40725642934d8decf1d60c3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -949,6 +953,10 @@ PrefabInstance:
     - target: {fileID: 5005124219985780971, guid: d3c6001bd40725642934d8decf1d60c3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6000848178034336812, guid: d3c6001bd40725642934d8decf1d60c3, type: 3}
+      propertyPath: m_Mass
+      value: 0.5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1200,6 +1208,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -66.11}
+--- !u!1001 &1956758994
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 7028357543333461850, guid: 5d1a43bc20317084685951c972036540, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -11.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 7028357543333461850, guid: 5d1a43bc20317084685951c972036540, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7028357543333461850, guid: 5d1a43bc20317084685951c972036540, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7028357543333461850, guid: 5d1a43bc20317084685951c972036540, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7028357543333461850, guid: 5d1a43bc20317084685951c972036540, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7028357543333461850, guid: 5d1a43bc20317084685951c972036540, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7028357543333461850, guid: 5d1a43bc20317084685951c972036540, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7028357543333461850, guid: 5d1a43bc20317084685951c972036540, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7028357543333461850, guid: 5d1a43bc20317084685951c972036540, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7028357543333461850, guid: 5d1a43bc20317084685951c972036540, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7725720055919384415, guid: 5d1a43bc20317084685951c972036540, type: 3}
+      propertyPath: m_Name
+      value: Global Volume
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5d1a43bc20317084685951c972036540, type: 3}
 --- !u!1001 &1618154800516426120
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1208,6 +1273,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5294305085205202830, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
+      propertyPath: m_Name
+      value: Squid sprite
+      objectReference: {fileID: 0}
     - target: {fileID: 5726096227681640576, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
       propertyPath: m_Name
       value: Squid
@@ -1329,3 +1398,4 @@ SceneRoots:
   - {fileID: 782224497}
   - {fileID: 1409235171}
   - {fileID: 9054174387697345999}
+  - {fileID: 1956758994}
