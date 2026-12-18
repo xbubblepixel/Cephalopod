@@ -67591,6 +67591,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6108539088853197852, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
+      propertyPath: managedReferences[3584454422554476875]._override._value.x
+      value: -20
+      objectReference: {fileID: 0}
     - target: {fileID: 6941886290275483366, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
