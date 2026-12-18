@@ -577,35 +577,21 @@ MonoBehaviour:
         _attachedNodes: []
         _actionList:
           _list:
-          - rid: 780738293889761455
+          - rid: 5689093483775918896
+          - rid: 5689093483775918887
+          - rid: 5689093485576585220
+          - rid: 5689093483775918980
           Expanded: 1
           _editorOnlyList:
             _items:
-            - rid: 780738293889761456
+            - rid: 5689093483775918897
+            - rid: 5689093483775918888
+            - rid: 5689093485576585221
+            - rid: 5689093483775918981
             _locked: 0
         _transitions: []
         _isEndState: 0
         _isBreakpoint: 0
-    - rid: 780738293889761455
-      type: {class: GameObjectDeactivate, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
-      data:
-        IsEnabled: 1
-        UpdateMode: 2
-        _expanded: 1
-        _customName: 
-        ShowDebugInfo: 0
-        GameObject:
-          _variable:
-            rid: 780738293889761285
-          _isWriteOnly: 0
-          _value: {fileID: 0}
-          _isConstant: 0
-    - rid: 780738293889761456
-      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
-      data:
-        _action:
-          rid: 780738293889761455
-        _fullTypeName: HutongGames.PlayMaker.Actions.GameObjectDeactivate
     - rid: 780738293889761485
       type: {class: StateNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
       data:
@@ -697,6 +683,98 @@ MonoBehaviour:
         _action:
           rid: 780738293889761493
         _fullTypeName: HutongGames.PlayMaker.Actions.WaitForSeconds
+    - rid: 5689093483775918887
+      type: {class: GameObjectDeactivate, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        GameObject:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: {fileID: 2780017471453365513}
+          _isConstant: 1
+    - rid: 5689093483775918888
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 5689093483775918887
+        _fullTypeName: HutongGames.PlayMaker.Actions.GameObjectDeactivate
+    - rid: 5689093483775918896
+      type: {class: GameObjectDeactivate, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        GameObject:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: {fileID: 6439398767338990243}
+          _isConstant: 1
+    - rid: 5689093483775918897
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 5689093483775918896
+        _fullTypeName: HutongGames.PlayMaker.Actions.GameObjectDeactivate
+    - rid: 5689093483775918980
+      type: {class: Collider2DSetEnabled, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        _collider2D:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: {fileID: 1765291138848024933}
+          _isConstant: 1
+        _setEnabled:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 0
+          _isConstant: 1
+    - rid: 5689093483775918981
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 5689093483775918980
+        _fullTypeName: HutongGames.PlayMaker.Actions.Collider2DSetEnabled
+    - rid: 5689093485576585220
+      type: {class: Collider2DSetEnabled, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        _collider2D:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: {fileID: 7264177022684298848}
+          _isConstant: 1
+        _setEnabled:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 0
+          _isConstant: 1
+    - rid: 5689093485576585221
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 5689093485576585220
+        _fullTypeName: HutongGames.PlayMaker.Actions.Collider2DSetEnabled
     - rid: 7606199733502869592
       type: {class: StateNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
       data:
