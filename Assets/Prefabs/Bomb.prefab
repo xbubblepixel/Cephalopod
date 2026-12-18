@@ -73,7 +73,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 0.25
+  m_Radius: 0.47
 --- !u!58 &7264177022684298848
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -833,7 +833,7 @@ MonoBehaviour:
       type: {class: GlobalEvent, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
       data:
         _type: 2
-        _name: starttimer
+        _name: MISSING
         _data:
           rid: -2
         _description: 
@@ -853,7 +853,7 @@ MonoBehaviour:
       type: {class: GlobalEvent, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
       data:
         _type: 2
-        _name: finished
+        _name: MISSING
         _data:
           rid: -2
         _description: 
@@ -1575,10 +1575,10 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.039215688}
+  m_Color: {r: 1, g: 0, b: 0, a: 0.039215688}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1613,9 +1613,9 @@ Transform:
   m_GameObject: {fileID: 6439398767338990243}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalPosition: {x: 0, y: 0.09, z: 0}
+  m_LocalScale: {x: 2.47, y: 2.47, z: 4.94}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 7213396274183571868}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1666,9 +1666,9 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
+  m_Sprite: {fileID: -2613247888821195678, guid: d24f998d23918fc46abd380d43cb120d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
