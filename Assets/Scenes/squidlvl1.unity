@@ -22830,8 +22830,6 @@ GameObject:
   - component: {fileID: 731806710}
   - component: {fileID: 731806712}
   - component: {fileID: 731806711}
-  - component: {fileID: 731806714}
-  - component: {fileID: 731806713}
   m_Layer: 0
   m_Name: Square
   m_TagString: Untagged
@@ -23097,11 +23095,11 @@ MonoBehaviour:
         _attachedNodes: []
         _actionList:
           _list:
-          - rid: 5689093486051066236
+          - rid: 5689093486051066300
           Expanded: 1
           _editorOnlyList:
             _items:
-            - rid: 5689093486051066237
+            - rid: 5689093486051066301
             _locked: 0
         _transitions:
         - _name: FINISHED
@@ -23138,45 +23136,6 @@ MonoBehaviour:
           _attachToTarget: 0
         _isEndState: 0
         _isBreakpoint: 0
-    - rid: 5689093486051066236
-      type: {class: OnCollisionEnter, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
-      data:
-        IsEnabled: 1
-        UpdateMode: 18
-        _expanded: 1
-        _customName: 
-        ShowDebugInfo: 0
-        GameObject:
-          _variable:
-            rid: 5689093486051066180
-          _isWriteOnly: 0
-          _value: {fileID: 0}
-          _isConstant: 0
-        Tag:
-          _variable:
-            rid: -2
-          _isWriteOnly: 0
-          _value: Player
-          _isConstant: 1
-        _sendEvent:
-          _event:
-            rid: 5689093486051066242
-          _eventDataSetter:
-            rid: -2
-        StoreCollisionInfo:
-          _variable:
-            rid: -2
-          _isWriteOnly: 1
-        StoreGameObject:
-          _variable:
-            rid: -2
-          _isWriteOnly: 1
-    - rid: 5689093486051066237
-      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
-      data:
-        _action:
-          rid: 5689093486051066236
-        _fullTypeName: HutongGames.PlayMaker.Actions.OnCollisionEnter
     - rid: 5689093486051066242
       type: {class: FinishedEvent, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
       data:
@@ -23255,6 +23214,45 @@ MonoBehaviour:
         _action:
           rid: 5689093486051066253
         _fullTypeName: HutongGames.PlayMaker.Actions.SceneManagement.SceneManagerLoadSceneByIndex__Parameters
+    - rid: 5689093486051066300
+      type: {class: OnCollisionEnter2D, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 18
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        GameObject:
+          _variable:
+            rid: 5689093486051066180
+          _isWriteOnly: 0
+          _value: {fileID: 0}
+          _isConstant: 0
+        Tag:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: Player
+          _isConstant: 1
+        _sendEvent:
+          _event:
+            rid: 5689093486051066242
+          _eventDataSetter:
+            rid: -2
+        StoreCollision2DInfo:
+          _variable:
+            rid: -2
+          _isWriteOnly: 1
+        StoreGameObject:
+          _variable:
+            rid: -2
+          _isWriteOnly: 1
+    - rid: 5689093486051066301
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 5689093486051066300
+        _fullTypeName: HutongGames.PlayMaker.Actions.OnCollisionEnter2D
 --- !u!61 &731806712
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -23289,7 +23287,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.13329875, y: -0.0016006827}
+  m_Offset: {x: -0.0044029355, y: -0.083758876}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -23299,99 +23297,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.05382485, y: 0.32656878}
-  m_EdgeRadius: 0
---- !u!61 &731806713
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 731806708}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: -0.13210025, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.32, y: 0.32}
-    newSize: {x: 1, y: 1}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 0.06364733, y: 0.32}
-  m_EdgeRadius: 0
---- !u!61 &731806714
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 731806708}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.32, y: 0.32}
-    newSize: {x: 1, y: 1}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 0.32, y: 0.32}
+  m_Size: {x: 0.32922822, y: 0.1622524}
   m_EdgeRadius: 0
 --- !u!1001 &735739616
 PrefabInstance:
@@ -67687,7 +67593,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6941886290275483366, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6941886290275483366, guid: 692ee76ed9900c640aca144c1fc3c76e, type: 3}
       propertyPath: m_LocalPosition.y
