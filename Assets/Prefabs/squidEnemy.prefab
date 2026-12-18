@@ -732,7 +732,7 @@ MonoBehaviour:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: 5
+          _value: 4
           _isConstant: 1
         _finishDistance:
           _variable:
