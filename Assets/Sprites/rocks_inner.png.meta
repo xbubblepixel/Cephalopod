@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 0880f69e4712f9f42b43b44b74ff3d04
+guid: f18a84b9839f40542af4691c06a44028
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2705597995764985619
-    second: rocks_0
+      213: 8746078997519288883
+    second: rocks_inner_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: rocks_0
+      name: rocks_inner_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 32
-        height: 31
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: de05b6d25f8c37ad0800000000000000
-      internalID: -2705597995764985619
+      spriteID: 33a44a07280506970800000000000000
+      internalID: 8746078997519288883
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      rocks_0: -2705597995764985619
+      rocks_inner_0: 8746078997519288883
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
